@@ -36,7 +36,7 @@ const STORAGE_KEY = "leepi-settings-v2";
 const LEGACY_STORAGE_KEY = "telugu-reading-settings-v1";
 
 function readSettingsRaw(): string | null {
-    const raw = readSettingsRaw();
+    const raw = localStorage.getItem(STORAGE_KEY);
     if (raw !== null) return raw;
     const legacy = localStorage.getItem(LEGACY_STORAGE_KEY);
     if (legacy !== null) localStorage.setItem(STORAGE_KEY, legacy);
