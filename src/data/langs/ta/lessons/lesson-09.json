@@ -1,0 +1,4193 @@
+{
+  "id": "ta-l09",
+  "number": 9,
+  "title": "Real Tamil Conversation, Directions & Useful Phrases",
+  "videoId": "TAAgbW5RVeY",
+  "durationSec": 2649,
+  "summary": "Revises prepositions, where/here/there, time words and weekdays, then walks through a real conversation where Arun introduces his friend Vinay to Anil. It adds essential words (they, me, your, much/less, the four directions, front/behind), \"have to\" with -ணும், பண்ணு with English verbs and the fruit names. Afterwards you can greet, introduce a friend, ask the time and day, say what you must do and describe where things are.",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Shall we go? — recap of in, inside, outside, above, below",
+      "startSec": 5,
+      "recap": [
+        "போ (po) = go; போகலாம் (pogalaam) = we shall / may go; add -ஆ to ask: போகலாமா? (pogalaamaa?) = shall we go?",
+        "In fast everyday speech போகலாமா shrinks to போலாமா? (polaamaa?) — \"Lesson polaamaa?\" = shall we go to the lesson?",
+        "Formal இல் (il) \"in / at\" becomes ல (la) in speech: வீட்டுல (veettula) = at home → நான் வீட்டுல இருக்கேன் (naan veettula irukken) = I am at home.",
+        "Inside: written உள்ளே (ulle) → spoken உள்ள (ulla): வீட்டுக்கு உள்ள இருக்கேன் (veettukku ulla irukken) = I am inside the house.",
+        "Outside = வெளியே (veliye): வீட்டுக்கு வெளியே இருக்கேன் (veettukku veliye irukken) = I am outside the house.",
+        "Above / on top: written மேலே (mele) → spoken மேல (mela); below / under: written கீழே (keezhe) → spoken கீழ (keezha).",
+        "உள்ள / வெளியே follow a noun with -க்கு: வீட்டுக்கு உள்ள, பெட்டிக்கு உள்ள."
+      ],
+      "vocab": [
+        {
+          "native": "போ",
+          "roman": "po",
+          "english": "go (base verb)"
+        },
+        {
+          "native": "போகலாம்",
+          "roman": "pogalaam",
+          "english": "we shall / we may go"
+        },
+        {
+          "native": "போகலாமா?",
+          "roman": "pogalaamaa?",
+          "english": "shall we go?"
+        },
+        {
+          "native": "போலாமா?",
+          "roman": "polaamaa?",
+          "english": "shall we go? (casual, shortened)",
+          "note": "everyday shortening of போகலாமா"
+        },
+        {
+          "native": "ல",
+          "roman": "la",
+          "english": "in / at (suffix)",
+          "note": "formal: இல் (il)"
+        },
+        {
+          "native": "வீட்டுல",
+          "roman": "veettula",
+          "english": "at home / in the house"
+        },
+        {
+          "native": "உள்ள",
+          "roman": "ulla",
+          "english": "inside",
+          "note": "written: உள்ளே (ulle)"
+        },
+        {
+          "native": "வெளியே",
+          "roman": "veliye",
+          "english": "outside"
+        },
+        {
+          "native": "மேல",
+          "roman": "mela",
+          "english": "above / on top",
+          "note": "written: மேலே (mele)"
+        },
+        {
+          "native": "கீழ",
+          "roman": "keezha",
+          "english": "below / under",
+          "note": "written: கீழே (keezhe)"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Where, here, there & the verb இரு (iru)",
+      "startSec": 150,
+      "recap": [
+        "எங்க (enga) = where: நீங்க எங்க வேலை செய்றீங்க? (neenga enga velai seyreenga?) = where are you working?",
+        "இங்க (inga) = here: இங்க ரொம்ப சூடா இருக்கு (inga romba soodaa irukku) = it is very hot here.",
+        "அங்க (anga) = there: அங்க எப்படி இருக்கு? (anga eppadi irukku?) = how is it there?",
+        "Add -உம் (-um) for \"too / also\": இங்கயும் (ingayum) = here too → இங்கயும் சூடா இருக்கு = it is hot here too.",
+        "இரு (iru) = be / stay — the root, used for commands: இங்க இரு (inga iru) = stay here.",
+        "இருக்கு (irukku) = is / there is — the present form, used in statements."
+      ],
+      "vocab": [
+        {
+          "native": "எங்க",
+          "roman": "enga",
+          "english": "where",
+          "note": "written: எங்கே (enge)"
+        },
+        {
+          "native": "இங்க",
+          "roman": "inga",
+          "english": "here",
+          "note": "written: இங்கே (inge)"
+        },
+        {
+          "native": "அங்க",
+          "roman": "anga",
+          "english": "there",
+          "note": "written: அங்கே (ange)"
+        },
+        {
+          "native": "இங்கயும்",
+          "roman": "ingayum",
+          "english": "here too"
+        },
+        {
+          "native": "சூடா",
+          "roman": "soodaa",
+          "english": "hot (as in \"it is hot\")"
+        },
+        {
+          "native": "நீங்க எங்க வேலை செய்றீங்க?",
+          "roman": "neenga enga velai seyreenga?",
+          "english": "Where are you working?"
+        },
+        {
+          "native": "இங்க ரொம்ப சூடா இருக்கு",
+          "roman": "inga romba soodaa irukku",
+          "english": "It is very hot here."
+        },
+        {
+          "native": "அங்க எப்படி இருக்கு?",
+          "roman": "anga eppadi irukku?",
+          "english": "How is it there?"
+        },
+        {
+          "native": "இரு",
+          "roman": "iru",
+          "english": "be / stay (root; used in commands)"
+        },
+        {
+          "native": "இருக்கு",
+          "roman": "irukku",
+          "english": "is / there is (statements)"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Prepositions in questions and answers",
+      "startSec": 294,
+      "recap": [
+        "Pattern: [place + preposition] என்ன இருக்கு? (enna irukku?) = what is [there]?",
+        "உன் கையில என்ன இருக்கு? (un kaiyila enna irukku?) = what is in your hand? → என் கையில பேனா இருக்கு (en kaiyila penaa irukku) = a pen is in my hand.",
+        "Ask \"where is X?\" with X எங்க இருக்கு? → பேனா எங்க இருக்கு? → பேனா என் கையில இருக்கு.",
+        "பெட்டிக்கு உள்ள பந்து இருக்கு (pettikku ulla pandhu irukku) = a ball is inside the box → பந்து பெட்டிக்கு உள்ள இருக்கு = the ball is inside the box.",
+        "மேசை மேல கணினி இருக்கு (mesai mela kanini irukku) = a computer is on the table.",
+        "மரத்துக்குக் கீழ பூனை இருக்கு (maraththukku keezha poonai irukku) = there is a cat under the tree.",
+        "Tamil prepositions come after the noun (postpositions), and the verb இருக்கு stays at the end."
+      ],
+      "vocab": [
+        {
+          "native": "கையில",
+          "roman": "kaiyila",
+          "english": "in the hand",
+          "note": "கை (kai) = hand"
+        },
+        {
+          "native": "என்ன இருக்கு?",
+          "roman": "enna irukku?",
+          "english": "what is there?"
+        },
+        {
+          "native": "பேனா",
+          "roman": "penaa",
+          "english": "pen"
+        },
+        {
+          "native": "பெட்டி",
+          "roman": "petti",
+          "english": "box"
+        },
+        {
+          "native": "பந்து",
+          "roman": "pandhu",
+          "english": "ball"
+        },
+        {
+          "native": "மேசை",
+          "roman": "mesai",
+          "english": "table"
+        },
+        {
+          "native": "கணினி",
+          "roman": "kanini",
+          "english": "computer",
+          "note": "people also just say கம்ப்யூட்டர் (kampyoottar)"
+        },
+        {
+          "native": "மரம்",
+          "roman": "maram",
+          "english": "tree",
+          "note": "மரத்துக்குக் கீழ = under the tree"
+        },
+        {
+          "native": "பூனை",
+          "roman": "poonai",
+          "english": "cat"
+        },
+        {
+          "native": "பொம்மை",
+          "roman": "bommai",
+          "english": "doll"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Time units, parts of the day & day words",
+      "startSec": 570,
+      "recap": [
+        "நொடி (nodi) = second; நிமிஷம் (nimisham) = minute → ஒரு நிமிஷத்துல வரேன் (oru nimishaththula varen) = I will come in a minute.",
+        "மணி நேரம் (mani neram) = hour (duration); மணி (mani) alone = o'clock / the time.",
+        "கிழமை (kizhamai) = day of the week only; நாள் (naal) = day / date, also a special day (birthday, festival).",
+        "வாரம் (vaaram) = week, மாசம் (maasam) = month, வருஷம் (varusham) = year.",
+        "காலை (kaalai) morning, மதியம் (madhiyam) noon, சாயங்காலம் (saayangaalam) evening, ராத்திரி (raaththiri) night, நடு ராத்திரி (nadu raaththiri) midnight.",
+        "காலையில என்ன சாப்பிட்ட? (kaalaiyila enna saappitta?) = what did you eat in the morning?",
+        "நேத்து (neththu) yesterday, இன்னைக்கு (innaikku) today, நாளைக்கு (naalaikku) tomorrow, நாளன்னைக்கு (naalannaikku) day after tomorrow."
+      ],
+      "vocab": [
+        {
+          "native": "நொடி",
+          "roman": "nodi",
+          "english": "second"
+        },
+        {
+          "native": "நிமிஷம்",
+          "roman": "nimisham",
+          "english": "minute"
+        },
+        {
+          "native": "ஒரு நிமிஷத்துல வரேன்",
+          "roman": "oru nimishaththula varen",
+          "english": "I will come in a minute."
+        },
+        {
+          "native": "மணி நேரம்",
+          "roman": "mani neram",
+          "english": "hour (duration)"
+        },
+        {
+          "native": "மணி",
+          "roman": "mani",
+          "english": "o'clock / time (on the clock)"
+        },
+        {
+          "native": "கிழமை",
+          "roman": "kizhamai",
+          "english": "day of the week"
+        },
+        {
+          "native": "நாள்",
+          "roman": "naal",
+          "english": "day / date; special day"
+        },
+        {
+          "native": "வாரம்",
+          "roman": "vaaram",
+          "english": "week"
+        },
+        {
+          "native": "மாசம்",
+          "roman": "maasam",
+          "english": "month",
+          "note": "written: மாதம் (maadham)"
+        },
+        {
+          "native": "வருஷம்",
+          "roman": "varusham",
+          "english": "year",
+          "note": "written: வருடம் (varudam)"
+        },
+        {
+          "native": "காலை",
+          "roman": "kaalai",
+          "english": "morning"
+        },
+        {
+          "native": "காலையில என்ன சாப்பிட்ட?",
+          "roman": "kaalaiyila enna saappitta?",
+          "english": "What did you eat in the morning?"
+        },
+        {
+          "native": "மதியம்",
+          "roman": "madhiyam",
+          "english": "noon / afternoon"
+        },
+        {
+          "native": "சாயங்காலம்",
+          "roman": "saayangaalam",
+          "english": "evening"
+        },
+        {
+          "native": "ராத்திரி",
+          "roman": "raaththiri",
+          "english": "night"
+        },
+        {
+          "native": "நடு ராத்திரி",
+          "roman": "nadu raaththiri",
+          "english": "midnight"
+        },
+        {
+          "native": "நேத்து",
+          "roman": "neththu",
+          "english": "yesterday"
+        },
+        {
+          "native": "இன்னைக்கு",
+          "roman": "innaikku",
+          "english": "today"
+        },
+        {
+          "native": "நாளைக்கு",
+          "roman": "naalaikku",
+          "english": "tomorrow"
+        },
+        {
+          "native": "நாளன்னைக்கு",
+          "roman": "naalannaikku",
+          "english": "day after tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Asking the time, the day and the date",
+      "startSec": 750,
+      "recap": [
+        "இப்போ மணி என்ன? (ippo mani enna?) = what is the time now? → இப்போ மணி பத்தரை (ippo mani paththarai) = it is 10:30 now.",
+        "எவ்வளவு நேரம் ஆகும்? (evvalavu neram aagum?) = how long will it take? → ரெண்டு மணி நேரம் ஆகும் (rendu mani neram aagum) = it will take two hours.",
+        "இன்னைக்கு என்ன கிழமை? (innaikku enna kizhamai?) or இன்னைக்கு என்ன நாள்? (innaikku enna naal?) = what day is today? — both work.",
+        "இன்னைக்கு சனிக்கிழமை (innaikku sanikkizhamai) = today is Saturday.",
+        "For a special day use நாள்: இன்னைக்கு என் பிறந்த நாள் (innaikku en pirandha naal) = today is my birthday.",
+        "நாளைக்கு என்ன தேதி? (naalaikku enna thedhi?) = what is the date tomorrow? → நாளைக்கு பத்தாம் தேதி (naalaikku paththaam thedhi) = tomorrow is the 10th.",
+        "Weekdays: ஞாயிறு, திங்கள், செவ்வாய், புதன், வியாழன், வெள்ளி, சனி — add கிழமை: திங்கக்கிழமை, வெள்ளிக்கிழமை…"
+      ],
+      "vocab": [
+        {
+          "native": "இப்போ மணி என்ன?",
+          "roman": "ippo mani enna?",
+          "english": "What is the time now?"
+        },
+        {
+          "native": "பத்தரை",
+          "roman": "paththarai",
+          "english": "ten thirty (10:30)"
+        },
+        {
+          "native": "எவ்வளவு நேரம் ஆகும்?",
+          "roman": "evvalavu neram aagum?",
+          "english": "How long will it take?"
+        },
+        {
+          "native": "ரெண்டு மணி நேரம் ஆகும்",
+          "roman": "rendu mani neram aagum",
+          "english": "It will take two hours."
+        },
+        {
+          "native": "இன்னைக்கு என்ன கிழமை?",
+          "roman": "innaikku enna kizhamai?",
+          "english": "What day (of the week) is today?"
+        },
+        {
+          "native": "இன்னைக்கு என் பிறந்த நாள்",
+          "roman": "innaikku en pirandha naal",
+          "english": "Today is my birthday."
+        },
+        {
+          "native": "நாளைக்கு என்ன தேதி?",
+          "roman": "naalaikku enna thedhi?",
+          "english": "What is the date tomorrow?"
+        },
+        {
+          "native": "பத்தாம் தேதி",
+          "roman": "paththaam thedhi",
+          "english": "the 10th (date)"
+        },
+        {
+          "native": "ஞாயிற்றுக்கிழமை",
+          "roman": "nyaayitrukkizhamai",
+          "english": "Sunday"
+        },
+        {
+          "native": "திங்கக்கிழமை",
+          "roman": "thingakkizhamai",
+          "english": "Monday",
+          "note": "written: திங்கட்கிழமை"
+        },
+        {
+          "native": "செவ்வாய்க்கிழமை",
+          "roman": "sevvaaikkizhamai",
+          "english": "Tuesday"
+        },
+        {
+          "native": "புதன்கிழமை",
+          "roman": "budhankizhamai",
+          "english": "Wednesday"
+        },
+        {
+          "native": "வியாழக்கிழமை",
+          "roman": "viyaazhakkizhamai",
+          "english": "Thursday"
+        },
+        {
+          "native": "வெள்ளிக்கிழமை",
+          "roman": "vellikkizhamai",
+          "english": "Friday"
+        },
+        {
+          "native": "சனிக்கிழமை",
+          "roman": "sanikkizhamai",
+          "english": "Saturday"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Conversation: Arun introduces his friend Vinay to Anil",
+      "startSec": 872,
+      "recap": [
+        "Arun: காலை வணக்கம்! எப்படி இருக்கீங்க? (kaalai vanakkam! eppadi irukkeenga?) = good morning, how are you?",
+        "Anil: நான் நல்லா இருக்கேன். நீங்க? (naan nallaa irukken. neenga?) — Arun: நானும் நல்லா இருக்கேன் (naanum…) = I am also fine.",
+        "Arun: இவர் என் நண்பர் வினய் (ivar en nanbar Vinay) = this is my friend Vinay.",
+        "Anil: வணக்கம், உங்களைப் பார்த்ததுல சந்தோஷம் (ungalaip paarththadhula santhosham) = happy to see you — பார் (paar) = see; பார்த்தது = having seen.",
+        "Vinay: நன்றி, எனக்கும் சந்தோஷம் (nandri, enakkum santhosham) = thank you, I am delighted too.",
+        "நீங்க என்ன செய்றீங்க? (neenga enna seyreenga?) = what do you do? (செய் sey = do) → நான் … ல வேலை செய்றேன் / படிக்கிறேன் = I work / study in …",
+        "நீங்க எங்கிருந்து வரீங்க? (neenga engirundhu vareenga?) = where do you come from? (வா vaa = come) → நான் இந்தியாவிலிருந்து வரேன் (naan indhiyaavilirundhu varen).",
+        "இங்க எங்க இருக்கீங்க? (inga enga irukkeenga?) = where do you live here?",
+        "ஒரு நாள் வீட்டுக்கு வாங்க (oru naal veettukku vaanga) = come home one day — வாங்க is respectful, வா (vaa) is without respect.",
+        "சரி, வரேன் (sari, varen) = OK, I will come; அப்புறம் பார்க்கலாம் (appuram paakkalaam) = see you later."
+      ],
+      "vocab": [
+        {
+          "native": "காலை வணக்கம்",
+          "roman": "kaalai vanakkam",
+          "english": "Good morning"
+        },
+        {
+          "native": "எப்படி இருக்கீங்க?",
+          "roman": "eppadi irukkeenga?",
+          "english": "How are you? (respectful)"
+        },
+        {
+          "native": "நான் நல்லா இருக்கேன்",
+          "roman": "naan nallaa irukken",
+          "english": "I am fine."
+        },
+        {
+          "native": "நீங்க?",
+          "roman": "neenga?",
+          "english": "And you?"
+        },
+        {
+          "native": "நானும் நல்லா இருக்கேன்",
+          "roman": "naanum nallaa irukken",
+          "english": "I am also fine."
+        },
+        {
+          "native": "இவர் என் நண்பர்",
+          "roman": "ivar en nanbar",
+          "english": "This (he) is my friend (respectful)"
+        },
+        {
+          "native": "உங்களைப் பார்த்ததுல சந்தோஷம்",
+          "roman": "ungalaip paarththadhula santhosham",
+          "english": "Happy to see you."
+        },
+        {
+          "native": "பார்",
+          "roman": "paar",
+          "english": "see (base verb)"
+        },
+        {
+          "native": "எனக்கும் சந்தோஷம்",
+          "roman": "enakkum santhosham",
+          "english": "I am delighted too."
+        },
+        {
+          "native": "நீங்க என்ன செய்றீங்க?",
+          "roman": "neenga enna seyreenga?",
+          "english": "What do you do?"
+        },
+        {
+          "native": "செய்",
+          "roman": "sey",
+          "english": "do (base verb)"
+        },
+        {
+          "native": "வேலை செய்றேன்",
+          "roman": "velai seyren",
+          "english": "I am working"
+        },
+        {
+          "native": "படிக்கிறேன்",
+          "roman": "padikkiren",
+          "english": "I am studying"
+        },
+        {
+          "native": "நீங்க எங்கிருந்து வரீங்க?",
+          "roman": "neenga engirundhu vareenga?",
+          "english": "Where do you come from?"
+        },
+        {
+          "native": "வா",
+          "roman": "vaa",
+          "english": "come (base verb; also informal \"come!\")"
+        },
+        {
+          "native": "நான் இந்தியாவிலிருந்து வரேன்",
+          "roman": "naan indhiyaavilirundhu varen",
+          "english": "I come from India."
+        },
+        {
+          "native": "இங்க எங்க இருக்கீங்க?",
+          "roman": "inga enga irukkeenga?",
+          "english": "Where do you live here?"
+        },
+        {
+          "native": "ஒரு நாள் வீட்டுக்கு வாங்க",
+          "roman": "oru naal veettukku vaanga",
+          "english": "Come home one day (respectful)."
+        },
+        {
+          "native": "சரி, வரேன்",
+          "roman": "sari, varen",
+          "english": "OK, I will come."
+        },
+        {
+          "native": "அப்புறம் பார்க்கலாம்",
+          "roman": "appuram paakkalaam",
+          "english": "See you later."
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Conversation revision & key words",
+      "startSec": 1170,
+      "recap": [
+        "The whole dialogue is replayed: greeting → \"how are you?\" → introducing a friend → \"happy to see you\" → job, home town, where you live → invitation → goodbye.",
+        "Welcome a guest with வாங்க (vaanga) = come in / welcome.",
+        "சந்தோஷம் (santhosham) = happy / delighted.",
+        "சந்தி (sandhi) = meet; சந்திச்சது (sandhichchadhu) = having met → உங்களைச் சந்திச்சதுல சந்தோஷம் = happy to have met you.",
+        "வா (vaa) = come, பார் (paar) = see, நீங்க (neenga) = you (respectful), ஒரு நாள் (oru naal) = one day.",
+        "மறுபடியும் (marupadiyum) = again; திரும்பத் திரும்ப சொல்றேன் (thirumbath thirumba solren) = I am saying it again and again.",
+        "நன்றி (nandri) = thank you."
+      ],
+      "vocab": [
+        {
+          "native": "வாங்க",
+          "roman": "vaanga",
+          "english": "welcome / please come"
+        },
+        {
+          "native": "சந்தோஷம்",
+          "roman": "santhosham",
+          "english": "happy / delighted"
+        },
+        {
+          "native": "சந்தி",
+          "roman": "sandhi",
+          "english": "meet (base verb)"
+        },
+        {
+          "native": "சந்திச்சது",
+          "roman": "sandhichchadhu",
+          "english": "having met"
+        },
+        {
+          "native": "உங்களைச் சந்திச்சதுல சந்தோஷம்",
+          "roman": "ungalaich sandhichchadhula santhosham",
+          "english": "Happy to have met you."
+        },
+        {
+          "native": "நீங்க",
+          "roman": "neenga",
+          "english": "you (respectful / plural)"
+        },
+        {
+          "native": "ஒரு நாள்",
+          "roman": "oru naal",
+          "english": "one day"
+        },
+        {
+          "native": "மறுபடியும்",
+          "roman": "marupadiyum",
+          "english": "again"
+        },
+        {
+          "native": "திரும்பத் திரும்ப",
+          "roman": "thirumbath thirumba",
+          "english": "again and again"
+        },
+        {
+          "native": "நன்றி",
+          "roman": "nandri",
+          "english": "thank you"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Exercises: build sentences & describe the pictures",
+      "startSec": 1412,
+      "recap": [
+        "Re-make the model sentences: பந்து பெட்டிக்கு உள்ள இருக்கு = the ball is inside the box.",
+        "பை (pai) = bag; plural பைகள் (paigal) → அவ கையில பைகள் இருக்கு (ava kaiyila paigal irukku) = there are bags in her hand.",
+        "நான் தமிழ் கத்துக்கிறேன் (naan thamizh kaththukkiren) = I am learning Tamil; மறுபடியும் சந்திப்போம் (marupadiyum sandhippom) = we will meet again; பார்க்கலாம் (paakkalaam) = see you.",
+        "செய்தி (seidhi) = news + தாள் (thaal) = paper → செய்தித்தாள் (seidhiththaal) = newspaper.",
+        "Picture words: கூடை (koodai) basket, பழங்கள் (pazhangal) fruits, பூச்சாடி (poochchaadi) flower vase, புத்தகம் (puththagam) book, coffee mug.",
+        "Describe with இது / அது: அது ஒரு மரம் (adhu oru maram) = that is a tree; என் வீட்டுல ஒரு மரம் இருக்கு = there is a tree in my house.",
+        "இது ஒரு பொண்ணு (idhu oru ponnu) = this is a girl; அவ தலை மேல கண்ணாடி இருக்கு (ava thalai mela kannaadi irukku) = there are spectacles on her head.",
+        "அவன் ஜான் (avan John) = he is John — no word for \"is\" is needed."
+      ],
+      "vocab": [
+        {
+          "native": "பை",
+          "roman": "pai",
+          "english": "bag"
+        },
+        {
+          "native": "பைகள்",
+          "roman": "paigal",
+          "english": "bags"
+        },
+        {
+          "native": "நான் தமிழ் கத்துக்கிறேன்",
+          "roman": "naan thamizh kaththukkiren",
+          "english": "I am learning Tamil."
+        },
+        {
+          "native": "மறுபடியும் சந்திப்போம்",
+          "roman": "marupadiyum sandhippom",
+          "english": "We will meet again."
+        },
+        {
+          "native": "பார்க்கலாம்",
+          "roman": "paakkalaam",
+          "english": "see you (lit. we may see)"
+        },
+        {
+          "native": "செய்தி",
+          "roman": "seidhi",
+          "english": "news"
+        },
+        {
+          "native": "தாள்",
+          "roman": "thaal",
+          "english": "paper / sheet"
+        },
+        {
+          "native": "செய்தித்தாள்",
+          "roman": "seidhiththaal",
+          "english": "newspaper"
+        },
+        {
+          "native": "கூடை",
+          "roman": "koodai",
+          "english": "basket"
+        },
+        {
+          "native": "பழங்கள்",
+          "roman": "pazhangal",
+          "english": "fruits"
+        },
+        {
+          "native": "பூச்சாடி",
+          "roman": "poochchaadi",
+          "english": "flower vase"
+        },
+        {
+          "native": "புத்தகம்",
+          "roman": "puththagam",
+          "english": "book"
+        },
+        {
+          "native": "அது ஒரு மரம்",
+          "roman": "adhu oru maram",
+          "english": "That is a tree."
+        },
+        {
+          "native": "இது ஒரு பொண்ணு",
+          "roman": "idhu oru ponnu",
+          "english": "This is a girl."
+        },
+        {
+          "native": "கண்ணாடி",
+          "roman": "kannaadi",
+          "english": "spectacles / glasses"
+        },
+        {
+          "native": "தலை",
+          "roman": "thalai",
+          "english": "head"
+        },
+        {
+          "native": "அவன் ஜான்",
+          "roman": "avan John",
+          "english": "He is John."
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Essential words: they, me, your, much/less & directions",
+      "startSec": 2070,
+      "recap": [
+        "அவங்க (avanga) = they (also \"he/she\" respectfully).",
+        "என்னை (ennai) = me; என்னால (ennaala) = because of me / by me; எனக்கு (enakku) = to me / for me.",
+        "உங்க (unga) = your (respectful): உங்க பேனா (unga penaa) = your pen.",
+        "நிறைய (niraiya) = much / a lot; கம்மி (kammi) = less; ரொம்ப (romba) = very.",
+        "வடக்கு (vadakku) north, தெற்கு (therku) south, கிழக்கு (kizhakku) east, மேற்கு (merku) west.",
+        "முன்னாடி (munnaadi) = in front; பின்னாடி (pinnaadi) = behind."
+      ],
+      "vocab": [
+        {
+          "native": "அவங்க",
+          "roman": "avanga",
+          "english": "they"
+        },
+        {
+          "native": "என்னை",
+          "roman": "ennai",
+          "english": "me"
+        },
+        {
+          "native": "என்னால",
+          "roman": "ennaala",
+          "english": "because of me / by me"
+        },
+        {
+          "native": "எனக்கு",
+          "roman": "enakku",
+          "english": "to me / for me"
+        },
+        {
+          "native": "உங்க",
+          "roman": "unga",
+          "english": "your (respectful)",
+          "note": "informal: உன் (un)"
+        },
+        {
+          "native": "உங்க பேனா",
+          "roman": "unga penaa",
+          "english": "your pen"
+        },
+        {
+          "native": "நிறைய",
+          "roman": "niraiya",
+          "english": "much / a lot"
+        },
+        {
+          "native": "கம்மி",
+          "roman": "kammi",
+          "english": "less",
+          "note": "written: குறைவு (kuraivu)"
+        },
+        {
+          "native": "ரொம்ப",
+          "roman": "romba",
+          "english": "very"
+        },
+        {
+          "native": "வடக்கு",
+          "roman": "vadakku",
+          "english": "north"
+        },
+        {
+          "native": "தெற்கு",
+          "roman": "therku",
+          "english": "south"
+        },
+        {
+          "native": "கிழக்கு",
+          "roman": "kizhakku",
+          "english": "east"
+        },
+        {
+          "native": "மேற்கு",
+          "roman": "merku",
+          "english": "west"
+        },
+        {
+          "native": "முன்னாடி",
+          "roman": "munnaadi",
+          "english": "in front"
+        },
+        {
+          "native": "பின்னாடி",
+          "roman": "pinnaadi",
+          "english": "behind"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "\"Have to\" with -ணும் (-anum) & everyday expressions",
+      "startSec": 2160,
+      "recap": [
+        "Verb stem + -ணும் (-anum) = have to / must: வா → வரணும் (varanum) = have to come → நான் வரணும் = I have to come.",
+        "போகணும் (poganum) = have to go → நான் வீட்டுக்குப் போகணும் (naan veettukkup poganum) = I have to go home.",
+        "செய்யணும் (seyyanum) have to do, பார்க்கணும் (paakkanum) have to see, நடக்கணும் (nadakkanum) have to walk, பாடணும் (paadanum) have to sing, சாப்பிடணும் (saappidanum) have to eat.",
+        "இருக்கணும் (irukkanum) = have to be (there); கத்துக்கணும் (kaththukkanum) or படிக்கணும் (padikkanum) = have to learn — படி (padi) = read / study.",
+        "உடம்பு (udambu) = body, சரி (sari) = right → உடம்பு சரியில்ல (udambu sariyilla) = I am not feeling well (lit. body is not right).",
+        "என்ன ஆச்சு? (enna aachu?) = what happened? → உனக்கு என்ன ஆச்சு? (unakku enna aachu?) = what happened to you? — ask when someone looks dull.",
+        "பிரச்சனை (prachanai) = problem → பிரச்சனை இல்ல (prachanai illa) = no problem."
+      ],
+      "vocab": [
+        {
+          "native": "வரணும்",
+          "roman": "varanum",
+          "english": "have to come"
+        },
+        {
+          "native": "நான் வரணும்",
+          "roman": "naan varanum",
+          "english": "I have to come."
+        },
+        {
+          "native": "போகணும்",
+          "roman": "poganum",
+          "english": "have to go"
+        },
+        {
+          "native": "நான் வீட்டுக்குப் போகணும்",
+          "roman": "naan veettukkup poganum",
+          "english": "I have to go home."
+        },
+        {
+          "native": "செய்யணும்",
+          "roman": "seyyanum",
+          "english": "have to do"
+        },
+        {
+          "native": "பார்க்கணும்",
+          "roman": "paakkanum",
+          "english": "have to see"
+        },
+        {
+          "native": "நடக்கணும்",
+          "roman": "nadakkanum",
+          "english": "have to walk"
+        },
+        {
+          "native": "பாடணும்",
+          "roman": "paadanum",
+          "english": "have to sing"
+        },
+        {
+          "native": "சாப்பிடணும்",
+          "roman": "saappidanum",
+          "english": "have to eat"
+        },
+        {
+          "native": "இருக்கணும்",
+          "roman": "irukkanum",
+          "english": "have to be (there)"
+        },
+        {
+          "native": "கத்துக்கணும்",
+          "roman": "kaththukkanum",
+          "english": "have to learn"
+        },
+        {
+          "native": "படிக்கணும்",
+          "roman": "padikkanum",
+          "english": "have to study / learn"
+        },
+        {
+          "native": "படி",
+          "roman": "padi",
+          "english": "read / study"
+        },
+        {
+          "native": "உடம்பு",
+          "roman": "udambu",
+          "english": "body"
+        },
+        {
+          "native": "சரி",
+          "roman": "sari",
+          "english": "right / OK"
+        },
+        {
+          "native": "உடம்பு சரியில்ல",
+          "roman": "udambu sariyilla",
+          "english": "I am not feeling well."
+        },
+        {
+          "native": "என்ன ஆச்சு?",
+          "roman": "enna aachu?",
+          "english": "What happened?"
+        },
+        {
+          "native": "உனக்கு என்ன ஆச்சு?",
+          "roman": "unakku enna aachu?",
+          "english": "What happened to you?"
+        },
+        {
+          "native": "பிரச்சனை",
+          "roman": "prachanai",
+          "english": "problem"
+        },
+        {
+          "native": "பிரச்சனை இல்ல",
+          "roman": "prachanai illa",
+          "english": "No problem."
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "பண்ணு (pannu) — \"do\" with English words",
+      "startSec": 2340,
+      "recap": [
+        "பண்ணு (pannu) = do; spoken Tamil puts it after borrowed English verbs.",
+        "டிவி ஆன் பண்ணு (TV on pannu) = switch on the TV; லைட் ஆன் பண்ணு (light on pannu) = switch on the light; கம்ப்யூட்டர் ஆன் பண்ணு = switch on the computer.",
+        "டிரைவ் பண்ணு (drive pannu) = drive; க்ளீன் பண்ணு (clean pannu) = clean.",
+        "ட்ரை பண்ணுங்க (try pannunga) = please try (respectful); யூஸ் பண்ணு (use pannu) = use.",
+        "பண்ணு is the everyday partner of English words; செய் (sey) is the native \"do\"."
+      ],
+      "vocab": [
+        {
+          "native": "பண்ணு",
+          "roman": "pannu",
+          "english": "do (used with English words)"
+        },
+        {
+          "native": "டிவி ஆன் பண்ணு",
+          "roman": "TV on pannu",
+          "english": "Switch on the TV."
+        },
+        {
+          "native": "லைட் ஆன் பண்ணு",
+          "roman": "light on pannu",
+          "english": "Switch on the light."
+        },
+        {
+          "native": "டிரைவ் பண்ணு",
+          "roman": "drive pannu",
+          "english": "Drive."
+        },
+        {
+          "native": "க்ளீன் பண்ணு",
+          "roman": "clean pannu",
+          "english": "Clean (it)."
+        },
+        {
+          "native": "ட்ரை பண்ணுங்க",
+          "roman": "try pannunga",
+          "english": "Please try."
+        },
+        {
+          "native": "யூஸ் பண்ணு",
+          "roman": "use pannu",
+          "english": "Use (it)."
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "Fruits in spoken Tamil",
+      "startSec": 2430,
+      "recap": [
+        "பழம் (pazham) = fruit; most fruit names are \"[name] + பழம்\": வாழைப்பழம் (vaazhaippazham) = banana.",
+        "Apple is just ஆப்பிள் பழம் (aappil pazham) — Tamil has a native name, but it is hardly used in speech.",
+        "ஆரஞ்சுப் பழம் orange, திராட்சைப் பழம் grapes, கொய்யாப் பழம் guava, அன்னாசிப் பழம் pineapple, பலாப்பழம் jackfruit, பப்பாளிப் பழம் papaya.",
+        "மாதுளம் பழம் pomegranate, புளியம் பழம் tamarind, அத்திப் பழம் figs, எலுமிச்சம் பழம் lemon, பேரீச்சம் பழம் dates, முலாம் பழம் muskmelon.",
+        "No பழம் for these two: தர்பூசணி (tharboosani) = watermelon, தேங்காய் (thengaai) = coconut."
+      ],
+      "vocab": [
+        {
+          "native": "பழம்",
+          "roman": "pazham",
+          "english": "fruit"
+        },
+        {
+          "native": "வாழைப்பழம்",
+          "roman": "vaazhaippazham",
+          "english": "banana"
+        },
+        {
+          "native": "ஆப்பிள் பழம்",
+          "roman": "aappil pazham",
+          "english": "apple"
+        },
+        {
+          "native": "ஆரஞ்சுப் பழம்",
+          "roman": "aaranjup pazham",
+          "english": "orange"
+        },
+        {
+          "native": "திராட்சைப் பழம்",
+          "roman": "thiraatchaip pazham",
+          "english": "grapes"
+        },
+        {
+          "native": "கொய்யாப் பழம்",
+          "roman": "koyyaap pazham",
+          "english": "guava"
+        },
+        {
+          "native": "அன்னாசிப் பழம்",
+          "roman": "annaasip pazham",
+          "english": "pineapple"
+        },
+        {
+          "native": "பலாப்பழம்",
+          "roman": "palaappazham",
+          "english": "jackfruit"
+        },
+        {
+          "native": "பப்பாளிப் பழம்",
+          "roman": "pappaalip pazham",
+          "english": "papaya"
+        },
+        {
+          "native": "மாதுளம் பழம்",
+          "roman": "maadhulam pazham",
+          "english": "pomegranate"
+        },
+        {
+          "native": "புளியம் பழம்",
+          "roman": "puliyam pazham",
+          "english": "tamarind"
+        },
+        {
+          "native": "அத்திப் பழம்",
+          "roman": "aththip pazham",
+          "english": "figs"
+        },
+        {
+          "native": "தர்பூசணி",
+          "roman": "tharboosani",
+          "english": "watermelon"
+        },
+        {
+          "native": "எலுமிச்சம் பழம்",
+          "roman": "elumichcham pazham",
+          "english": "lemon"
+        },
+        {
+          "native": "பேரீச்சம் பழம்",
+          "roman": "pereechcham pazham",
+          "english": "dates"
+        },
+        {
+          "native": "தேங்காய்",
+          "roman": "thengaai",
+          "english": "coconut"
+        },
+        {
+          "native": "முலாம் பழம்",
+          "roman": "mulaam pazham",
+          "english": "muskmelon"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ta-l09-q001",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "What does this mean?",
+      "promptNative": "போலாமா?",
+      "promptRoman": "polaamaa?",
+      "options": [
+        {
+          "text": "We went."
+        },
+        {
+          "text": "Shall we eat?"
+        },
+        {
+          "text": "Where are you going?"
+        },
+        {
+          "text": "Shall we go?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "போலாமா? (polaamaa?) = Shall we go?",
+        "why": "போ (go) + -லாம் (shall/may) + -ஆ (question) — the casual form of போகலாமா.",
+        "remember": "-ஆ at the end turns a statement into a question."
+      }
+    },
+    {
+      "id": "ta-l09-q002",
+      "sectionId": "s1",
+      "type": "vocab",
+      "prompt": "Which word means \"we shall / we may go\"?",
+      "options": [
+        {
+          "text": "போனோம்",
+          "roman": "ponom"
+        },
+        {
+          "text": "போகலாம்",
+          "roman": "pogalaam"
+        },
+        {
+          "text": "போறேன்",
+          "roman": "poren"
+        },
+        {
+          "text": "வரலாம்",
+          "roman": "varalaam"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "போகலாம் (pogalaam) = we shall / may go",
+        "why": "-லாம் (-laam) expresses \"shall / may\"; போனோம் is \"we went\", போறேன் \"I am going\", வரலாம் \"we may come\".",
+        "remember": "po + galaam = \"let's go\"."
+      }
+    },
+    {
+      "id": "ta-l09-q003",
+      "sectionId": "s1",
+      "type": "grammar",
+      "prompt": "In spoken Tamil, the formal ending இல் (il) \"in / at\" usually becomes…",
+      "options": [
+        {
+          "text": "ல",
+          "roman": "la"
+        },
+        {
+          "text": "கு",
+          "roman": "ku"
+        },
+        {
+          "text": "ஓட",
+          "roman": "oda"
+        },
+        {
+          "text": "மேல",
+          "roman": "mela"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இல் → ல (la)",
+        "why": "வீட்டில் (formal) is said வீட்டுல (veettula); கு means \"to\", மேல means \"on\".",
+        "remember": "Formal il, spoken la."
+      }
+    },
+    {
+      "id": "ta-l09-q004",
+      "sectionId": "s1",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I am at home.\"",
+      "options": [
+        {
+          "text": "நான் வீட்டுக்குப் போறேன்",
+          "roman": "naan veettukkup poren"
+        },
+        {
+          "text": "நான் வீட்டுக்கு வெளியே இருக்கேன்",
+          "roman": "naan veettukku veliye irukken"
+        },
+        {
+          "text": "நான் வீட்டுல இருக்கேன்",
+          "roman": "naan veettula irukken"
+        },
+        {
+          "text": "நான் வீட்டுக்கு வரேன்",
+          "roman": "naan veettukku varen"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் வீட்டுல இருக்கேன் = I am at home",
+        "why": "வீடு + ல = at home; the others mean going home, outside the house, coming home.",
+        "remember": "veettula irukken = at home I am."
+      }
+    },
+    {
+      "id": "ta-l09-q005",
+      "sectionId": "s1",
+      "type": "vocab",
+      "prompt": "What is the spoken word for \"inside\"?",
+      "options": [
+        {
+          "text": "வெளியே",
+          "roman": "veliye"
+        },
+        {
+          "text": "உள்ள",
+          "roman": "ulla"
+        },
+        {
+          "text": "மேல",
+          "roman": "mela"
+        },
+        {
+          "text": "கீழ",
+          "roman": "keezha"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உள்ள (ulla) = inside",
+        "why": "Written உள்ளே (ulle) shortens to உள்ள in speech; வெளியே is outside.",
+        "remember": "ulla = in, veliye = out."
+      }
+    },
+    {
+      "id": "ta-l09-q006",
+      "sectionId": "s1",
+      "type": "fill-blank",
+      "prompt": "Complete: \"I am outside the house.\"",
+      "promptNative": "நான் வீட்டுக்கு ___ இருக்கேன்",
+      "promptRoman": "naan veettukku ___ irukken",
+      "options": [
+        {
+          "text": "உள்ள",
+          "roman": "ulla"
+        },
+        {
+          "text": "மேல",
+          "roman": "mela"
+        },
+        {
+          "text": "வெளியே",
+          "roman": "veliye"
+        },
+        {
+          "text": "ல",
+          "roman": "la"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் வீட்டுக்கு வெளியே இருக்கேன்",
+        "why": "வெளியே (veliye) = outside; உள்ள would mean inside.",
+        "remember": "veliye = \"way out\"."
+      }
+    },
+    {
+      "id": "ta-l09-q007",
+      "sectionId": "s1",
+      "type": "grammar",
+      "prompt": "The written form மேலே (mele) \"above\" is said in speech as…",
+      "options": [
+        {
+          "text": "மேசை",
+          "roman": "mesai"
+        },
+        {
+          "text": "கீழ",
+          "roman": "keezha"
+        },
+        {
+          "text": "மேற்கு",
+          "roman": "merku"
+        },
+        {
+          "text": "மேல",
+          "roman": "mela"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மேலே → மேல (mela)",
+        "why": "Spoken Tamil drops the long final -ஏ: மேலே → மேல, கீழே → கீழ.",
+        "remember": "mela = up, keezha = down."
+      }
+    },
+    {
+      "id": "ta-l09-q008",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "Which word means \"there\"?",
+      "options": [
+        {
+          "text": "அங்க",
+          "roman": "anga"
+        },
+        {
+          "text": "இங்க",
+          "roman": "inga"
+        },
+        {
+          "text": "எங்க",
+          "roman": "enga"
+        },
+        {
+          "text": "இங்கயும்",
+          "roman": "ingayum"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அங்க (anga) = there",
+        "why": "a- marks distance: அங்க, அது, அவன்.",
+        "remember": "anga = \"away\"."
+      }
+    },
+    {
+      "id": "ta-l09-q009",
+      "sectionId": "s2",
+      "type": "translate-to-tamil",
+      "prompt": "Ask a colleague: \"Where are you working?\"",
+      "options": [
+        {
+          "text": "நீங்க என்ன வேலை செய்றீங்க?",
+          "roman": "neenga enna velai seyreenga?"
+        },
+        {
+          "text": "நீங்க எங்க இருக்கீங்க?",
+          "roman": "neenga enga irukkeenga?"
+        },
+        {
+          "text": "நீங்க எங்க வேலை செய்றீங்க?",
+          "roman": "neenga enga velai seyreenga?"
+        },
+        {
+          "text": "நீங்க எங்கிருந்து வரீங்க?",
+          "roman": "neenga engirundhu vareenga?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நீங்க எங்க வேலை செய்றீங்க?",
+        "why": "எங்க = where; என்ன வேலை asks \"what job\", the others ask where you are / where you come from.",
+        "remember": "enga + velai seyreenga = where + you work."
+      }
+    },
+    {
+      "id": "ta-l09-q010",
+      "sectionId": "s2",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இங்க ரொம்ப சூடா இருக்கு",
+      "promptRoman": "inga romba soodaa irukku",
+      "options": [
+        {
+          "text": "It is hot there too."
+        },
+        {
+          "text": "It is very hot here."
+        },
+        {
+          "text": "How is it there?"
+        },
+        {
+          "text": "Stay here."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இங்க ரொம்ப சூடா இருக்கு = It is very hot here.",
+        "why": "இங்க = here, ரொம்ப = very, சூடா இருக்கு = is hot.",
+        "remember": "romba = very."
+      }
+    },
+    {
+      "id": "ta-l09-q011",
+      "sectionId": "s2",
+      "type": "usage",
+      "prompt": "Your friend on the phone asks அங்க எப்படி இருக்கு? (how is it there?). It is hot where you are too. What would you reply?",
+      "options": [
+        {
+          "text": "அங்க எப்படி இருக்கு?",
+          "roman": "anga eppadi irukku?"
+        },
+        {
+          "text": "இங்க இரு",
+          "roman": "inga iru"
+        },
+        {
+          "text": "நான் வீட்டுக்கு வெளியே இருக்கேன்",
+          "roman": "naan veettukku veliye irukken"
+        },
+        {
+          "text": "இங்கயும் சூடா இருக்கு",
+          "roman": "ingayum soodaa irukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இங்கயும் சூடா இருக்கு = it is hot here too",
+        "why": "இங்க + -உம் = here too; repeating the question or \"stay here\" does not answer it.",
+        "remember": "-um = too / also."
+      }
+    },
+    {
+      "id": "ta-l09-q012",
+      "sectionId": "s2",
+      "type": "grammar",
+      "prompt": "Which form of \"be\" is used in statements like \"a pen is in my hand\"?",
+      "options": [
+        {
+          "text": "இருக்கு",
+          "roman": "irukku"
+        },
+        {
+          "text": "இரு",
+          "roman": "iru"
+        },
+        {
+          "text": "இருங்க",
+          "roman": "irunga"
+        },
+        {
+          "text": "இருக்கணும்",
+          "roman": "irukkanum"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இருக்கு (irukku) = is / there is",
+        "why": "இரு (iru) is the root used for commands (\"stay!\"); இருக்கு is the present statement form.",
+        "remember": "iru = order, irukku = fact."
+      }
+    },
+    {
+      "id": "ta-l09-q013",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "Using the root இரு (iru) as a command, what does this mean?",
+      "promptNative": "இங்க இரு",
+      "promptRoman": "inga iru",
+      "options": [
+        {
+          "text": "It is here."
+        },
+        {
+          "text": "Stay here."
+        },
+        {
+          "text": "Where is it?"
+        },
+        {
+          "text": "Come here."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இங்க இரு = Stay here.",
+        "why": "The bare root இரு works as a command \"be / stay\".",
+        "remember": "Root alone = command."
+      }
+    },
+    {
+      "id": "ta-l09-q014",
+      "sectionId": "s3",
+      "type": "translate-to-tamil",
+      "prompt": "Ask: \"What is in your hand?\"",
+      "options": [
+        {
+          "text": "உன் கை எங்க இருக்கு?",
+          "roman": "un kai enga irukku?"
+        },
+        {
+          "text": "என் கையில பேனா இருக்கு",
+          "roman": "en kaiyila penaa irukku"
+        },
+        {
+          "text": "உன் கையில பேனா இருக்கா?",
+          "roman": "un kaiyila penaa irukkaa?"
+        },
+        {
+          "text": "உன் கையில என்ன இருக்கு?",
+          "roman": "un kaiyila enna irukku?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உன் கையில என்ன இருக்கு?",
+        "why": "கையில = in the hand, என்ன இருக்கு = what is there.",
+        "remember": "kaiyila = kai (hand) + la (in)."
+      }
+    },
+    {
+      "id": "ta-l09-q015",
+      "sectionId": "s3",
+      "type": "usage",
+      "prompt": "Someone asks பேனா எங்க இருக்கு? while you are holding it. What would you reply?",
+      "options": [
+        {
+          "text": "பேனா என் கையில இருக்கு",
+          "roman": "penaa en kaiyila irukku"
+        },
+        {
+          "text": "பேனா மேசை மேல இருக்கு",
+          "roman": "penaa mesai mela irukku"
+        },
+        {
+          "text": "உன் கையில என்ன இருக்கு?",
+          "roman": "un kaiyila enna irukku?"
+        },
+        {
+          "text": "பேனா பெட்டிக்கு உள்ள இருக்கு",
+          "roman": "penaa pettikku ulla irukku"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "பேனா என் கையில இருக்கு = the pen is in my hand",
+        "why": "The pen is in your hand, so கையில; the others put it on the table or in the box.",
+        "remember": "Answer \"where\" with the place word in the same slot."
+      }
+    },
+    {
+      "id": "ta-l09-q016",
+      "sectionId": "s3",
+      "type": "usage",
+      "prompt": "Asked பந்து எங்க இருக்கு? (where is the ball?), what is the right answer from the lesson?",
+      "options": [
+        {
+          "text": "பெட்டிக்கு உள்ள என்ன இருக்கு?",
+          "roman": "pettikku ulla enna irukku?"
+        },
+        {
+          "text": "பந்து எங்க இருக்கு?",
+          "roman": "pandhu enga irukku?"
+        },
+        {
+          "text": "பந்து பெட்டிக்கு உள்ள இருக்கு",
+          "roman": "pandhu pettikku ulla irukku"
+        },
+        {
+          "text": "பெட்டி பந்துக்கு உள்ள இருக்கு",
+          "roman": "petti pandhukku ulla irukku"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பந்து பெட்டிக்கு உள்ள இருக்கு = the ball is inside the box",
+        "why": "Subject first (பந்து), then place (பெட்டிக்கு உள்ள), verb last; the last option says the box is inside the ball.",
+        "remember": "Thing → place → irukku."
+      }
+    },
+    {
+      "id": "ta-l09-q017",
+      "sectionId": "s3",
+      "type": "translate-to-tamil",
+      "prompt": "Ask: \"What is on the table?\"",
+      "options": [
+        {
+          "text": "மேசைக்குக் கீழ என்ன இருக்கு?",
+          "roman": "mesaikkuk keezha enna irukku?"
+        },
+        {
+          "text": "மேசை எங்க இருக்கு?",
+          "roman": "mesai enga irukku?"
+        },
+        {
+          "text": "மேசை மேல கணினி இருக்கு",
+          "roman": "mesai mela kanini irukku"
+        },
+        {
+          "text": "மேசை மேல என்ன இருக்கு?",
+          "roman": "mesai mela enna irukku?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மேசை மேல என்ன இருக்கு?",
+        "why": "மேல = on; கீழ would be under; the last option is the answer, not the question.",
+        "remember": "mesai mela = on the table."
+      }
+    },
+    {
+      "id": "ta-l09-q018",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "What is the Tamil word for \"computer\" taught here?",
+      "options": [
+        {
+          "text": "கணினி",
+          "roman": "kanini"
+        },
+        {
+          "text": "கண்ணாடி",
+          "roman": "kannaadi"
+        },
+        {
+          "text": "பெட்டி",
+          "roman": "petti"
+        },
+        {
+          "text": "மேசை",
+          "roman": "mesai"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கணினி (kanini) = computer",
+        "why": "கண்ணாடி = glasses, பெட்டி = box, மேசை = table.",
+        "remember": "kanini ~ \"compute-ini\"."
+      }
+    },
+    {
+      "id": "ta-l09-q019",
+      "sectionId": "s3",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"The cat is under the tree.\"",
+      "options": [
+        {
+          "text": "பூனை மரத்துக்கு மேல இருக்கு",
+          "roman": "poonai maraththukku mela irukku"
+        },
+        {
+          "text": "மரம் பூனைக்குக் கீழ இருக்கு",
+          "roman": "maram poonaikku keezha irukku"
+        },
+        {
+          "text": "பூனை மரத்துக்குக் கீழ இருக்கு",
+          "roman": "poonai maraththukku keezha irukku"
+        },
+        {
+          "text": "மரத்துக்குக் கீழ என்ன இருக்கு?",
+          "roman": "maraththukku keezha enna irukku?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பூனை மரத்துக்குக் கீழ இருக்கு",
+        "why": "கீழ = under; மேல = on top; option 3 swaps cat and tree; option 4 is the question.",
+        "remember": "poonai (cat) + keezha (under)."
+      }
+    },
+    {
+      "id": "ta-l09-q020",
+      "sectionId": "s3",
+      "type": "meaning",
+      "prompt": "What is பொம்மை (bommai)?",
+      "options": [
+        {
+          "text": "ball"
+        },
+        {
+          "text": "doll"
+        },
+        {
+          "text": "box"
+        },
+        {
+          "text": "cat"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பொம்மை (bommai) = doll",
+        "why": "பந்து = ball, பெட்டி = box, பூனை = cat.",
+        "remember": "bommai ~ \"baby doll\"."
+      }
+    },
+    {
+      "id": "ta-l09-q021",
+      "sectionId": "s4",
+      "type": "meaning",
+      "prompt": "What is நொடி (nodi)?",
+      "options": [
+        {
+          "text": "minute"
+        },
+        {
+          "text": "second"
+        },
+        {
+          "text": "hour"
+        },
+        {
+          "text": "day"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நொடி (nodi) = second",
+        "why": "நிமிஷம் = minute, மணி நேரம் = hour.",
+        "remember": "nodi = a blink."
+      }
+    },
+    {
+      "id": "ta-l09-q022",
+      "sectionId": "s4",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I will come in a minute.\"",
+      "options": [
+        {
+          "text": "ஒரு நொடியில போறேன்",
+          "roman": "oru nodiyila poren"
+        },
+        {
+          "text": "ஒரு மணி நேரம் ஆகும்",
+          "roman": "oru mani neram aagum"
+        },
+        {
+          "text": "ஒரு நிமிஷத்துல வரேன்",
+          "roman": "oru nimishaththula varen"
+        },
+        {
+          "text": "ஒரு நாள் வீட்டுக்கு வாங்க",
+          "roman": "oru naal veettukku vaanga"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ஒரு நிமிஷத்துல வரேன்",
+        "why": "நிமிஷம் + ல = within a minute; வரேன் = I will come.",
+        "remember": "nimishaththula = in a minute."
+      }
+    },
+    {
+      "id": "ta-l09-q023",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "What is the difference between கிழமை (kizhamai) and நாள் (naal)?",
+      "options": [
+        {
+          "text": "kizhamai is a date; naal is a weekday"
+        },
+        {
+          "text": "They mean exactly the same in all uses"
+        },
+        {
+          "text": "kizhamai means week; naal means month"
+        },
+        {
+          "text": "kizhamai is only a weekday; naal is a day/date and also a special day"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "கிழமை = day of the week; நாள் = day, also special days",
+        "why": "You say சனிக்கிழமை for Saturday but பிறந்த நாள் for birthday.",
+        "remember": "kizhamai on the calendar row; naal for the occasion."
+      }
+    },
+    {
+      "id": "ta-l09-q024",
+      "sectionId": "s4",
+      "type": "meaning",
+      "prompt": "What does வருஷம் (varusham) mean?",
+      "options": [
+        {
+          "text": "year"
+        },
+        {
+          "text": "month"
+        },
+        {
+          "text": "week"
+        },
+        {
+          "text": "day"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "வருஷம் (varusham) = year",
+        "why": "மாசம் (maasam) is month; formal வருடம் / மாதம்.",
+        "remember": "Puthu varusham = New Year."
+      }
+    },
+    {
+      "id": "ta-l09-q025",
+      "sectionId": "s4",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "காலையில என்ன சாப்பிட்ட?",
+      "promptRoman": "kaalaiyila enna saappitta?",
+      "options": [
+        {
+          "text": "What will you eat tonight?"
+        },
+        {
+          "text": "Where did you eat yesterday?"
+        },
+        {
+          "text": "What is the time in the morning?"
+        },
+        {
+          "text": "What did you eat in the morning?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "காலையில என்ன சாப்பிட்ட? = What did you eat in the morning?",
+        "why": "காலை + ல = in the morning; சாப்பிட்ட = (you) ate.",
+        "remember": "kaalai = morning."
+      }
+    },
+    {
+      "id": "ta-l09-q026",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "Which word means \"evening\"?",
+      "options": [
+        {
+          "text": "மதியம்",
+          "roman": "madhiyam"
+        },
+        {
+          "text": "காலை",
+          "roman": "kaalai"
+        },
+        {
+          "text": "சாயங்காலம்",
+          "roman": "saayangaalam"
+        },
+        {
+          "text": "ராத்திரி",
+          "roman": "raaththiri"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "சாயங்காலம் (saayangaalam) = evening",
+        "why": "மதியம் = noon, காலை = morning, ராத்திரி = night.",
+        "remember": "saayangaalam ~ sunset time."
+      }
+    },
+    {
+      "id": "ta-l09-q027",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "Say \"midnight\".",
+      "options": [
+        {
+          "text": "ராத்திரி",
+          "roman": "raaththiri"
+        },
+        {
+          "text": "நடு ராத்திரி",
+          "roman": "nadu raaththiri"
+        },
+        {
+          "text": "மதியம்",
+          "roman": "madhiyam"
+        },
+        {
+          "text": "சாயங்காலம்",
+          "roman": "saayangaalam"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நடு ராத்திரி = midnight",
+        "why": "நடு = middle + ராத்திரி = night.",
+        "remember": "nadu = middle."
+      }
+    },
+    {
+      "id": "ta-l09-q028",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "Which word means \"day after tomorrow\"?",
+      "options": [
+        {
+          "text": "நாளன்னைக்கு",
+          "roman": "naalannaikku"
+        },
+        {
+          "text": "நாளைக்கு",
+          "roman": "naalaikku"
+        },
+        {
+          "text": "இன்னைக்கு",
+          "roman": "innaikku"
+        },
+        {
+          "text": "நேத்து",
+          "roman": "neththu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நாளன்னைக்கு = day after tomorrow",
+        "why": "It builds on நாளை (tomorrow) + அன்னைக்கு (that day).",
+        "remember": "naalai → naalannaikku = one step further."
+      }
+    },
+    {
+      "id": "ta-l09-q029",
+      "sectionId": "s4",
+      "type": "fill-blank",
+      "prompt": "Fill in \"today\":",
+      "promptNative": "___ என்ன கிழமை?",
+      "promptRoman": "___ enna kizhamai?",
+      "options": [
+        {
+          "text": "நேத்து",
+          "roman": "neththu"
+        },
+        {
+          "text": "நாளைக்கு",
+          "roman": "naalaikku"
+        },
+        {
+          "text": "இன்னைக்கு",
+          "roman": "innaikku"
+        },
+        {
+          "text": "ராத்திரி",
+          "roman": "raaththiri"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இன்னைக்கு என்ன கிழமை? = what day is today?",
+        "why": "இன்னைக்கு = today; நேத்து = yesterday, நாளைக்கு = tomorrow.",
+        "remember": "innaikku = \"in this day\"."
+      }
+    },
+    {
+      "id": "ta-l09-q030",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "Ask \"What is the time now?\"",
+      "options": [
+        {
+          "text": "இப்போ மணி என்ன?",
+          "roman": "ippo mani enna?"
+        },
+        {
+          "text": "எவ்வளவு நேரம் ஆகும்?",
+          "roman": "evvalavu neram aagum?"
+        },
+        {
+          "text": "இன்னைக்கு என்ன கிழமை?",
+          "roman": "innaikku enna kizhamai?"
+        },
+        {
+          "text": "நாளைக்கு என்ன தேதி?",
+          "roman": "naalaikku enna thedhi?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இப்போ மணி என்ன?",
+        "why": "இப்போ = now, மணி = time; the others ask duration, day, date.",
+        "remember": "ippo mani enna — now, time, what."
+      }
+    },
+    {
+      "id": "ta-l09-q031",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "Someone asks இப்போ மணி என்ன? and it is 10:30. What would you reply?",
+      "options": [
+        {
+          "text": "ரெண்டு மணி நேரம் ஆகும்",
+          "roman": "rendu mani neram aagum"
+        },
+        {
+          "text": "நாளைக்கு பத்தாம் தேதி",
+          "roman": "naalaikku paththaam thedhi"
+        },
+        {
+          "text": "பத்து நிமிஷத்துல வரேன்",
+          "roman": "paththu nimishaththula varen"
+        },
+        {
+          "text": "இப்போ மணி பத்தரை",
+          "roman": "ippo mani paththarai"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இப்போ மணி பத்தரை = it is 10:30 now",
+        "why": "பத்து (10) + அரை (half) = பத்தரை.",
+        "remember": "arai = half."
+      }
+    },
+    {
+      "id": "ta-l09-q032",
+      "sectionId": "s5",
+      "type": "meaning",
+      "prompt": "What does this question mean?",
+      "promptNative": "எவ்வளவு நேரம் ஆகும்?",
+      "promptRoman": "evvalavu neram aagum?",
+      "options": [
+        {
+          "text": "What time is it?"
+        },
+        {
+          "text": "How long will it take?"
+        },
+        {
+          "text": "How much is it?"
+        },
+        {
+          "text": "When will you come?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எவ்வளவு நேரம் ஆகும்? = How long will it take?",
+        "why": "எவ்வளவு = how much, நேரம் = time, ஆகும் = will become/take.",
+        "remember": "evvalavu neram = how much time."
+      }
+    },
+    {
+      "id": "ta-l09-q033",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "Asked எவ்வளவு நேரம் ஆகும்?, how do you say \"It will take two hours\"?",
+      "options": [
+        {
+          "text": "இப்போ மணி ரெண்டு",
+          "roman": "ippo mani rendu"
+        },
+        {
+          "text": "ரெண்டு நாள் ஆச்சு",
+          "roman": "rendu naal aachu"
+        },
+        {
+          "text": "ரெண்டு மணிக்கு வரேன்",
+          "roman": "rendu manikku varen"
+        },
+        {
+          "text": "ரெண்டு மணி நேரம் ஆகும்",
+          "roman": "rendu mani neram aagum"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ரெண்டு மணி நேரம் ஆகும்",
+        "why": "Duration needs மணி நேரம்; இப்போ மணி ரெண்டு means \"it is two o'clock\".",
+        "remember": "mani neram = hours long."
+      }
+    },
+    {
+      "id": "ta-l09-q034",
+      "sectionId": "s5",
+      "type": "vocab",
+      "prompt": "Say \"Saturday\".",
+      "options": [
+        {
+          "text": "ஞாயிற்றுக்கிழமை",
+          "roman": "nyaayitrukkizhamai"
+        },
+        {
+          "text": "வெள்ளிக்கிழமை",
+          "roman": "vellikkizhamai"
+        },
+        {
+          "text": "சனிக்கிழமை",
+          "roman": "sanikkizhamai"
+        },
+        {
+          "text": "திங்கக்கிழமை",
+          "roman": "thingakkizhamai"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "சனிக்கிழமை = Saturday",
+        "why": "ஞாயிறு = Sunday, வெள்ளி = Friday, திங்கள் = Monday.",
+        "remember": "Sani = Saturn = Saturday."
+      }
+    },
+    {
+      "id": "ta-l09-q035",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "Which sentence correctly says \"Today is my birthday\"?",
+      "options": [
+        {
+          "text": "இன்னைக்கு என் பிறந்த நாள்",
+          "roman": "innaikku en pirandha naal"
+        },
+        {
+          "text": "இன்னைக்கு என் பிறந்த கிழமை",
+          "roman": "innaikku en pirandha kizhamai"
+        },
+        {
+          "text": "நாளைக்கு என் பிறந்த நாள்",
+          "roman": "naalaikku en pirandha naal"
+        },
+        {
+          "text": "இன்னைக்கு சனிக்கிழமை",
+          "roman": "innaikku sanikkizhamai"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இன்னைக்கு என் பிறந்த நாள்",
+        "why": "A special day takes நாள், never கிழமை; நாளைக்கு would be tomorrow.",
+        "remember": "pirandha naal = born day."
+      }
+    },
+    {
+      "id": "ta-l09-q036",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "Ask \"What is the date tomorrow?\"",
+      "options": [
+        {
+          "text": "நாளைக்கு என்ன கிழமை?",
+          "roman": "naalaikku enna kizhamai?"
+        },
+        {
+          "text": "நாளைக்கு என்ன தேதி?",
+          "roman": "naalaikku enna thedhi?"
+        },
+        {
+          "text": "இன்னைக்கு என்ன தேதி?",
+          "roman": "innaikku enna thedhi?"
+        },
+        {
+          "text": "நேத்து என்ன தேதி?",
+          "roman": "neththu enna thedhi?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நாளைக்கு என்ன தேதி?",
+        "why": "தேதி = date; கிழமை asks the weekday; இன்னைக்கு / நேத்து are today / yesterday.",
+        "remember": "thedhi = date."
+      }
+    },
+    {
+      "id": "ta-l09-q037",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "Asked நாளைக்கு என்ன தேதி?, how do you say \"Tomorrow is the 10th\"?",
+      "options": [
+        {
+          "text": "நாளைக்கு பத்தாம் தேதி",
+          "roman": "naalaikku paththaam thedhi"
+        },
+        {
+          "text": "நாளைக்கு பத்து மணி",
+          "roman": "naalaikku paththu mani"
+        },
+        {
+          "text": "நாளைக்கு பத்து நாள்",
+          "roman": "naalaikku paththu naal"
+        },
+        {
+          "text": "இன்னைக்கு பத்தாம் தேதி",
+          "roman": "innaikku paththaam thedhi"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நாளைக்கு பத்தாம் தேதி",
+        "why": "-ஆம் makes the ordinal: பத்து → பத்தாம் (10th).",
+        "remember": "paththaam thedhi = the tenth."
+      }
+    },
+    {
+      "id": "ta-l09-q038",
+      "sectionId": "s5",
+      "type": "vocab",
+      "prompt": "Which is \"Tuesday\"?",
+      "options": [
+        {
+          "text": "புதன்கிழமை",
+          "roman": "budhankizhamai"
+        },
+        {
+          "text": "வியாழக்கிழமை",
+          "roman": "viyaazhakkizhamai"
+        },
+        {
+          "text": "செவ்வாய்க்கிழமை",
+          "roman": "sevvaaikkizhamai"
+        },
+        {
+          "text": "திங்கக்கிழமை",
+          "roman": "thingakkizhamai"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "செவ்வாய்க்கிழமை = Tuesday",
+        "why": "செவ்வாய் = Mars; புதன் = Wednesday, வியாழன் = Thursday.",
+        "remember": "Sevvaai = red planet = Tuesday."
+      }
+    },
+    {
+      "id": "ta-l09-q039",
+      "sectionId": "s5",
+      "type": "reading",
+      "prompt": "Read this weekday and pick its meaning:",
+      "promptNative": "ஞாயிற்றுக்கிழமை",
+      "promptRoman": "nyaayitrukkizhamai",
+      "options": [
+        {
+          "text": "Saturday"
+        },
+        {
+          "text": "Sunday"
+        },
+        {
+          "text": "Monday"
+        },
+        {
+          "text": "Thursday"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "ஞாயிற்றுக்கிழமை (nyaayitrukkizhamai) = Sunday",
+        "why": "ஞாயிறு = the sun.",
+        "remember": "Nyaayiru = sun = Sunday."
+      }
+    },
+    {
+      "id": "ta-l09-q040",
+      "sectionId": "s5",
+      "type": "meaning",
+      "prompt": "Which day comes right after புதன்கிழமை (Wednesday)?",
+      "options": [
+        {
+          "text": "செவ்வாய்க்கிழமை",
+          "roman": "sevvaaikkizhamai"
+        },
+        {
+          "text": "வெள்ளிக்கிழமை",
+          "roman": "vellikkizhamai"
+        },
+        {
+          "text": "திங்கக்கிழமை",
+          "roman": "thingakkizhamai"
+        },
+        {
+          "text": "வியாழக்கிழமை",
+          "roman": "viyaazhakkizhamai"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "வியாழக்கிழமை = Thursday",
+        "why": "Order: ஞாயிறு, திங்கள், செவ்வாய், புதன், வியாழன், வெள்ளி, சனி.",
+        "remember": "Viyaazhan = Jupiter = Thursday."
+      }
+    },
+    {
+      "id": "ta-l09-q041",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Arun asks you எப்படி இருக்கீங்க? What would you reply?",
+      "options": [
+        {
+          "text": "நீங்க எங்கிருந்து வரீங்க?",
+          "roman": "neenga engirundhu vareenga?"
+        },
+        {
+          "text": "சரி, வரேன்",
+          "roman": "sari, varen"
+        },
+        {
+          "text": "நான் நல்லா இருக்கேன். நீங்க?",
+          "roman": "naan nallaa irukken. neenga?"
+        },
+        {
+          "text": "உடம்பு சரியில்ல, பிரச்சனை இல்ல",
+          "roman": "udambu sariyilla, prachanai illa"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் நல்லா இருக்கேன். நீங்க? = I am fine. And you?",
+        "why": "எப்படி இருக்கீங்க = how are you; answer நல்லா இருக்கேன் and return the question with நீங்க?",
+        "remember": "nallaa = well."
+      }
+    },
+    {
+      "id": "ta-l09-q042",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Anil answers \"I'm fine. நீங்க?\" What would Arun reply?",
+      "options": [
+        {
+          "text": "எனக்கும் சந்தோஷம்",
+          "roman": "enakkum santhosham"
+        },
+        {
+          "text": "நானும் நல்லா இருக்கேன்",
+          "roman": "naanum nallaa irukken"
+        },
+        {
+          "text": "இவர் என் நண்பர்",
+          "roman": "ivar en nanbar"
+        },
+        {
+          "text": "நீங்க என்ன செய்றீங்க?",
+          "roman": "neenga enna seyreenga?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நானும் நல்லா இருக்கேன் = I am also fine",
+        "why": "நான் + -உம் = me too.",
+        "remember": "naanum = me too."
+      }
+    },
+    {
+      "id": "ta-l09-q043",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Introduce Vinay: \"This is my friend Vinay.\"",
+      "options": [
+        {
+          "text": "இவர் என் நண்பர் வினய்",
+          "roman": "ivar en nanbar Vinay"
+        },
+        {
+          "text": "அவர் உங்க நண்பர் வினய்",
+          "roman": "avar unga nanbar Vinay"
+        },
+        {
+          "text": "நான் வினய் நண்பர்",
+          "roman": "naan Vinay nanbar"
+        },
+        {
+          "text": "வினய் எங்க இருக்கார்?",
+          "roman": "Vinay enga irukkaar?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இவர் என் நண்பர் வினய்",
+        "why": "இவர் = this person (respectful, near), என் = my, நண்பர் = friend.",
+        "remember": "ivar = this (respected) person."
+      }
+    },
+    {
+      "id": "ta-l09-q044",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Arun has just introduced Vinay to you. What would you say to Vinay?",
+      "options": [
+        {
+          "text": "அப்புறம் பார்க்கலாம்",
+          "roman": "appuram paakkalaam"
+        },
+        {
+          "text": "உனக்கு என்ன ஆச்சு?",
+          "roman": "unakku enna aachu?"
+        },
+        {
+          "text": "நானும் நல்லா இருக்கேன்",
+          "roman": "naanum nallaa irukken"
+        },
+        {
+          "text": "வணக்கம், உங்களைப் பார்த்ததுல சந்தோஷம்",
+          "roman": "vanakkam, ungalaip paarththadhula santhosham"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உங்களைப் பார்த்ததுல சந்தோஷம் = happy to see you",
+        "why": "Greet a new person with வணக்கம் and say seeing them makes you happy; the others are a goodbye, a worried question and a reply.",
+        "remember": "paarththadhula santhosham = happy at having seen."
+      }
+    },
+    {
+      "id": "ta-l09-q045",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "In உங்களைப் பார்த்ததுல சந்தோஷம், which base verb is used and what does பார்த்தது express?",
+      "options": [
+        {
+          "text": "paar (see); \"will see\""
+        },
+        {
+          "text": "paar (see); \"having seen\""
+        },
+        {
+          "text": "vaa (come); \"having come\""
+        },
+        {
+          "text": "sandhi (meet); \"will meet\""
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பார் = see; பார்த்தது = having seen",
+        "why": "The video explains: having seen you gives me happiness — பார்த்தது works like a participle.",
+        "remember": "paar → paarththadhu (having seen) → paarththadhula (in having seen)."
+      }
+    },
+    {
+      "id": "ta-l09-q046",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Anil says he is happy to see Vinay. What does Vinay reply?",
+      "options": [
+        {
+          "text": "நன்றி, எனக்கும் சந்தோஷம்",
+          "roman": "nandri, enakkum santhosham"
+        },
+        {
+          "text": "நன்றி, நானும் நல்லா இருக்கேன்",
+          "roman": "nandri, naanum nallaa irukken"
+        },
+        {
+          "text": "சரி, வரேன்",
+          "roman": "sari, varen"
+        },
+        {
+          "text": "பிரச்சனை இல்ல",
+          "roman": "prachanai illa"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நன்றி, எனக்கும் சந்தோஷம் = Thank you, I am delighted too",
+        "why": "எனக்கு + -உம் = to me too; happiness is \"to me\" in Tamil.",
+        "remember": "enakkum santhosham = me too, happy."
+      }
+    },
+    {
+      "id": "ta-l09-q047",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked நீங்க என்ன செய்றீங்க?, how does Vinay say \"I am studying in Chennai\"?",
+      "options": [
+        {
+          "text": "நான் சென்னையிலிருந்து வரேன்",
+          "roman": "naan chennaiyilirundhu varen"
+        },
+        {
+          "text": "நான் சென்னைக்குப் போகணும்",
+          "roman": "naan chennaikkup poganum"
+        },
+        {
+          "text": "நான் சென்னையில படிக்கிறேன்",
+          "roman": "naan chennaiyila padikkiren"
+        },
+        {
+          "text": "நான் சென்னையில வேலை செய்யணும்",
+          "roman": "naan chennaiyila velai seyyanum"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் சென்னையில படிக்கிறேன்",
+        "why": "படிக்கிறேன் = I am studying; the others mean \"I come from\", \"I have to go\", \"I have to work\".",
+        "remember": "padikkiren = studying, velai seyren = working."
+      }
+    },
+    {
+      "id": "ta-l09-q048",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Ask Vinay \"Where do you come from?\"",
+      "options": [
+        {
+          "text": "இங்க எங்க இருக்கீங்க?",
+          "roman": "inga enga irukkeenga?"
+        },
+        {
+          "text": "நீங்க என்ன செய்றீங்க?",
+          "roman": "neenga enna seyreenga?"
+        },
+        {
+          "text": "நீங்க எங்க போறீங்க?",
+          "roman": "neenga enga poreenga?"
+        },
+        {
+          "text": "நீங்க எங்கிருந்து வரீங்க?",
+          "roman": "neenga engirundhu vareenga?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நீங்க எங்கிருந்து வரீங்க?",
+        "why": "எங்கிருந்து = from where; வா (come) → வரீங்க (you come).",
+        "remember": "engirundhu = where-from."
+      }
+    },
+    {
+      "id": "ta-l09-q049",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked நீங்க எங்கிருந்து வரீங்க?, what would you reply?",
+      "options": [
+        {
+          "text": "நான் இந்தியாவுக்குப் போறேன்",
+          "roman": "naan indhiyaavukkup poren"
+        },
+        {
+          "text": "நான் இங்க வேலை செய்றேன்",
+          "roman": "naan inga velai seyren"
+        },
+        {
+          "text": "நான் இந்தியாவிலிருந்து வரேன்",
+          "roman": "naan indhiyaavilirundhu varen"
+        },
+        {
+          "text": "நான் நல்லா இருக்கேன்",
+          "roman": "naan nallaa irukken"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் இந்தியாவிலிருந்து வரேன் = I come from India",
+        "why": "-இலிருந்து = from; போறேன் would be \"going to\".",
+        "remember": "from = -ilirundhu."
+      }
+    },
+    {
+      "id": "ta-l09-q050",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Invite Vinay politely: \"Come home one day.\"",
+      "options": [
+        {
+          "text": "ஒரு நாள் வீட்டுக்குப் போங்க",
+          "roman": "oru naal veettukkup ponga"
+        },
+        {
+          "text": "ஒரு நிமிஷத்துல வரேன்",
+          "roman": "oru nimishaththula varen"
+        },
+        {
+          "text": "நாளைக்கு வீட்டுல இருக்கேன்",
+          "roman": "naalaikku veettula irukken"
+        },
+        {
+          "text": "ஒரு நாள் வீட்டுக்கு வாங்க",
+          "roman": "oru naal veettukku vaanga"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ஒரு நாள் வீட்டுக்கு வாங்க",
+        "why": "வாங்க = (please) come, respectful; போங்க = go.",
+        "remember": "vaanga = come (with respect)."
+      }
+    },
+    {
+      "id": "ta-l09-q051",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Anil invites you: ஒரு நாள் வீட்டுக்கு வாங்க. What would you reply?",
+      "options": [
+        {
+          "text": "சரி, வாங்க",
+          "roman": "sari, vaanga"
+        },
+        {
+          "text": "சரி, வரேன்",
+          "roman": "sari, varen"
+        },
+        {
+          "text": "எனக்கும் சந்தோஷம்",
+          "roman": "enakkum santhosham"
+        },
+        {
+          "text": "என்ன ஆச்சு?",
+          "roman": "enna aachu?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "சரி, வரேன் = OK, I will come",
+        "why": "Accept with வரேன் (I will come); வாங்க would invite them back.",
+        "remember": "varen = I'll come."
+      }
+    },
+    {
+      "id": "ta-l09-q052",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"See you later\" when leaving?",
+      "options": [
+        {
+          "text": "அப்புறம் பார்க்கலாம்",
+          "roman": "appuram paakkalaam"
+        },
+        {
+          "text": "காலை வணக்கம்",
+          "roman": "kaalai vanakkam"
+        },
+        {
+          "text": "உங்களைப் பார்த்ததுல சந்தோஷம்",
+          "roman": "ungalaip paarththadhula santhosham"
+        },
+        {
+          "text": "நான் போகணும்",
+          "roman": "naan poganum"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அப்புறம் பார்க்கலாம் = See you later",
+        "why": "அப்புறம் = later + பார்க்கலாம் = we may see.",
+        "remember": "appuram = afterwards."
+      }
+    },
+    {
+      "id": "ta-l09-q053",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "How does வா (vaa) differ from வாங்க (vaanga)?",
+      "options": [
+        {
+          "text": "vaa is past tense; vaanga is present"
+        },
+        {
+          "text": "vaa means go; vaanga means come"
+        },
+        {
+          "text": "vaa is \"come\" without respect; vaanga is respectful / plural"
+        },
+        {
+          "text": "There is no difference"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "வா = come (informal); வாங்க = come (respectful)",
+        "why": "The video notes the invitation without respect would use வா; -ங்க adds respect.",
+        "remember": "-nga = respect (vaanga, irunga, pannunga)."
+      }
+    },
+    {
+      "id": "ta-l09-q054",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "What do you say to welcome a guest at the door?",
+      "options": [
+        {
+          "text": "வாங்க",
+          "roman": "vaanga"
+        },
+        {
+          "text": "போங்க",
+          "roman": "ponga"
+        },
+        {
+          "text": "இரு",
+          "roman": "iru"
+        },
+        {
+          "text": "பார்",
+          "roman": "paar"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "வாங்க (vaanga) = welcome / please come",
+        "why": "A guest is welcomed with \"please come\"; போங்க means \"please go\".",
+        "remember": "Welcome = vaanga."
+      }
+    },
+    {
+      "id": "ta-l09-q055",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "Which base verb means \"meet\"?",
+      "options": [
+        {
+          "text": "பார்",
+          "roman": "paar"
+        },
+        {
+          "text": "சந்தி",
+          "roman": "sandhi"
+        },
+        {
+          "text": "வா",
+          "roman": "vaa"
+        },
+        {
+          "text": "செய்",
+          "roman": "sey"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "சந்தி (sandhi) = meet",
+        "why": "பார் = see, வா = come, செய் = do.",
+        "remember": "sandhi ~ junction where people meet."
+      }
+    },
+    {
+      "id": "ta-l09-q056",
+      "sectionId": "s7",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"Happy to have met you.\"",
+      "options": [
+        {
+          "text": "உங்களை மறுபடியும் சந்திப்போம்",
+          "roman": "ungalai marupadiyum sandhippom"
+        },
+        {
+          "text": "உங்களுக்கு என்ன ஆச்சு?",
+          "roman": "ungalukku enna aachu?"
+        },
+        {
+          "text": "உங்களைச் சந்திக்கணும்",
+          "roman": "ungalaich sandhikkanum"
+        },
+        {
+          "text": "உங்களைச் சந்திச்சதுல சந்தோஷம்",
+          "roman": "ungalaich sandhichchadhula santhosham"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உங்களைச் சந்திச்சதுல சந்தோஷம்",
+        "why": "சந்திச்சது = having met; same frame as பார்த்ததுல சந்தோஷம்.",
+        "remember": "sandhichchadhula = in having met."
+      }
+    },
+    {
+      "id": "ta-l09-q057",
+      "sectionId": "s7",
+      "type": "meaning",
+      "prompt": "What does மறுபடியும் (marupadiyum) mean?",
+      "options": [
+        {
+          "text": "later"
+        },
+        {
+          "text": "again"
+        },
+        {
+          "text": "one day"
+        },
+        {
+          "text": "also"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மறுபடியும் = again",
+        "why": "அப்புறம் = later, ஒரு நாள் = one day.",
+        "remember": "marupadiyum = \"re-\"."
+      }
+    },
+    {
+      "id": "ta-l09-q058",
+      "sectionId": "s7",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "திரும்பத் திரும்ப சொல்றேன்",
+      "promptRoman": "thirumbath thirumba solren",
+      "options": [
+        {
+          "text": "I am saying it again and again."
+        },
+        {
+          "text": "I will come again tomorrow."
+        },
+        {
+          "text": "Say it one more time."
+        },
+        {
+          "text": "I said it yesterday."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "திரும்பத் திரும்ப சொல்றேன் = I am saying it again and again",
+        "why": "Doubling திரும்ப gives \"again and again\"; சொல்றேன் = I am saying.",
+        "remember": "thirumba thirumba = over and over."
+      }
+    },
+    {
+      "id": "ta-l09-q059",
+      "sectionId": "s7",
+      "type": "fill-blank",
+      "prompt": "Fill in \"one day\":",
+      "promptNative": "___ வீட்டுக்கு வாங்க",
+      "promptRoman": "___ veettukku vaanga",
+      "options": [
+        {
+          "text": "ஒரு நிமிஷம்",
+          "roman": "oru nimisham"
+        },
+        {
+          "text": "நாளைக்கு",
+          "roman": "naalaikku"
+        },
+        {
+          "text": "ஒரு நாள்",
+          "roman": "oru naal"
+        },
+        {
+          "text": "ஒரு வாரம்",
+          "roman": "oru vaaram"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ஒரு நாள் வீட்டுக்கு வாங்க",
+        "why": "ஒரு = one + நாள் = day; நாளைக்கு is \"tomorrow\", not \"one day\".",
+        "remember": "oru naal = someday."
+      }
+    },
+    {
+      "id": "ta-l09-q060",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What is பை (pai)?",
+      "options": [
+        {
+          "text": "book"
+        },
+        {
+          "text": "basket"
+        },
+        {
+          "text": "box"
+        },
+        {
+          "text": "bag"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பை (pai) = bag",
+        "why": "புத்தகம் = book, கூடை = basket, பெட்டி = box.",
+        "remember": "pai = bag (think \"pie in a bag\")."
+      }
+    },
+    {
+      "id": "ta-l09-q061",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"There are bags in her hand.\"",
+      "options": [
+        {
+          "text": "அவ கையில பைகள் இருக்கு",
+          "roman": "ava kaiyila paigal irukku"
+        },
+        {
+          "text": "அவ கையில பை இருக்கு",
+          "roman": "ava kaiyila pai irukku"
+        },
+        {
+          "text": "அவன் கையில பைகள் இருக்கு",
+          "roman": "avan kaiyila paigal irukku"
+        },
+        {
+          "text": "அவ தலை மேல பைகள் இருக்கு",
+          "roman": "ava thalai mela paigal irukku"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவ கையில பைகள் இருக்கு",
+        "why": "பைகள் = bags (plural -கள்), அவ = she; அவன் = he; தலை மேல = on the head.",
+        "remember": "-gal = plural."
+      }
+    },
+    {
+      "id": "ta-l09-q062",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I am learning Tamil.\"",
+      "options": [
+        {
+          "text": "நான் தமிழ் கத்துக்கணும்",
+          "roman": "naan thamizh kaththukkanum"
+        },
+        {
+          "text": "நான் தமிழ் கத்துக்கிறேன்",
+          "roman": "naan thamizh kaththukkiren"
+        },
+        {
+          "text": "நான் தமிழ் பேசுறேன்",
+          "roman": "naan thamizh pesuren"
+        },
+        {
+          "text": "நான் தமிழ்நாட்டுல இருக்கேன்",
+          "roman": "naan thamizhnaattula irukken"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நான் தமிழ் கத்துக்கிறேன்",
+        "why": "-கிறேன் = I am (doing); -கணும் = I have to.",
+        "remember": "kaththukkiren = learning now."
+      }
+    },
+    {
+      "id": "ta-l09-q063",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does this goodbye mean?",
+      "promptNative": "மறுபடியும் சந்திப்போம்",
+      "promptRoman": "marupadiyum sandhippom",
+      "options": [
+        {
+          "text": "We met yesterday."
+        },
+        {
+          "text": "Have you met him?"
+        },
+        {
+          "text": "We will meet again."
+        },
+        {
+          "text": "I have to meet you."
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "மறுபடியும் சந்திப்போம் = We will meet again",
+        "why": "மறுபடியும் = again, சந்திப்போம் = we will meet.",
+        "remember": "-ppom = we will."
+      }
+    },
+    {
+      "id": "ta-l09-q064",
+      "sectionId": "s8",
+      "type": "grammar",
+      "prompt": "செய்தித்தாள் (newspaper) is built from which two words?",
+      "options": [
+        {
+          "text": "sey (do) + thaal (paper)"
+        },
+        {
+          "text": "seidhi (news) + thalai (head)"
+        },
+        {
+          "text": "sandhi (meet) + thaal (paper)"
+        },
+        {
+          "text": "seidhi (news) + thaal (paper)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "செய்தி + தாள் = செய்தித்தாள்",
+        "why": "The video breaks it down: செய்தி = news, தாள் = paper.",
+        "remember": "news + paper = newspaper, same as English."
+      }
+    },
+    {
+      "id": "ta-l09-q065",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "In the picture exercise, what is பூச்சாடி (poochchaadi)?",
+      "options": [
+        {
+          "text": "flower vase"
+        },
+        {
+          "text": "coffee mug"
+        },
+        {
+          "text": "pencil holder"
+        },
+        {
+          "text": "fruit basket"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "பூச்சாடி = flower vase",
+        "why": "பூ = flower + சாடி = jar/vase.",
+        "remember": "poo = flower."
+      }
+    },
+    {
+      "id": "ta-l09-q066",
+      "sectionId": "s8",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "என் வீட்டுல ஒரு மரம் இருக்கு",
+      "promptRoman": "en veettula oru maram irukku",
+      "options": [
+        {
+          "text": "That is a tree."
+        },
+        {
+          "text": "The cat is under the tree."
+        },
+        {
+          "text": "There is a tree in my house."
+        },
+        {
+          "text": "My house is near a tree."
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "என் வீட்டுல ஒரு மரம் இருக்கு = There is a tree in my house",
+        "why": "வீட்டுல = in the house, ஒரு மரம் இருக்கு = there is a tree.",
+        "remember": "irukku = there is."
+      }
+    },
+    {
+      "id": "ta-l09-q067",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "Describe the picture: \"There are spectacles on her head.\"",
+      "options": [
+        {
+          "text": "அவ கையில கண்ணாடி இருக்கு",
+          "roman": "ava kaiyila kannaadi irukku"
+        },
+        {
+          "text": "அவ தலைக்குக் கீழ கண்ணாடி இருக்கு",
+          "roman": "ava thalaikkuk keezha kannaadi irukku"
+        },
+        {
+          "text": "அது ஒரு கண்ணாடி",
+          "roman": "adhu oru kannaadi"
+        },
+        {
+          "text": "அவ தலை மேல கண்ணாடி இருக்கு",
+          "roman": "ava thalai mela kannaadi irukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அவ தலை மேல கண்ணாடி இருக்கு",
+        "why": "தலை = head, மேல = on, கண்ணாடி = glasses.",
+        "remember": "thalai mela = on the head."
+      }
+    },
+    {
+      "id": "ta-l09-q068",
+      "sectionId": "s8",
+      "type": "usage",
+      "prompt": "Pointing at a girl in the picture, how do you say \"This is a girl\"?",
+      "options": [
+        {
+          "text": "அது ஒரு மரம்",
+          "roman": "adhu oru maram"
+        },
+        {
+          "text": "இது ஒரு பொண்ணு",
+          "roman": "idhu oru ponnu"
+        },
+        {
+          "text": "அவன் ஜான்",
+          "roman": "avan John"
+        },
+        {
+          "text": "இவர் என் நண்பர்",
+          "roman": "ivar en nanbar"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இது ஒரு பொண்ணு = This is a girl",
+        "why": "இது = this (near); no \"is\" word is needed.",
+        "remember": "idhu = this, adhu = that."
+      }
+    },
+    {
+      "id": "ta-l09-q069",
+      "sectionId": "s8",
+      "type": "grammar",
+      "prompt": "In அவன் ஜான் (He is John) and அது ஒரு மரம் (That is a tree), what is special?",
+      "options": [
+        {
+          "text": "No word for \"is\" is needed"
+        },
+        {
+          "text": "The verb comes first"
+        },
+        {
+          "text": "avan and adhu are plurals"
+        },
+        {
+          "text": "A question marker is missing"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "No \"is\" verb in X = Y sentences",
+        "why": "Tamil just puts the two nouns side by side: அவன் ஜான்.",
+        "remember": "Noun + noun = \"is\"."
+      }
+    },
+    {
+      "id": "ta-l09-q070",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What is பழங்கள் (pazhangal)?",
+      "options": [
+        {
+          "text": "flowers"
+        },
+        {
+          "text": "fruits"
+        },
+        {
+          "text": "bags"
+        },
+        {
+          "text": "books"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பழங்கள் = fruits",
+        "why": "பழம் = fruit + -கள் plural.",
+        "remember": "pazham → pazhangal."
+      }
+    },
+    {
+      "id": "ta-l09-q071",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What does அவங்க (avanga) mean?",
+      "options": [
+        {
+          "text": "we"
+        },
+        {
+          "text": "you"
+        },
+        {
+          "text": "they"
+        },
+        {
+          "text": "me"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அவங்க (avanga) = they",
+        "why": "Also used as a respectful \"he/she\".",
+        "remember": "avan/ava → avanga (many / respect)."
+      }
+    },
+    {
+      "id": "ta-l09-q072",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "Which word means \"because of me\"?",
+      "options": [
+        {
+          "text": "எனக்கு",
+          "roman": "enakku"
+        },
+        {
+          "text": "என்னை",
+          "roman": "ennai"
+        },
+        {
+          "text": "என்",
+          "roman": "en"
+        },
+        {
+          "text": "என்னால",
+          "roman": "ennaala"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "என்னால (ennaala) = because of me",
+        "why": "எனக்கு = to me, என்னை = me (object), என் = my.",
+        "remember": "-aala = because of / by."
+      }
+    },
+    {
+      "id": "ta-l09-q073",
+      "sectionId": "s9",
+      "type": "fill-blank",
+      "prompt": "Fill in \"to me\": ___ சந்தோஷம் (I am happy).",
+      "promptNative": "___ சந்தோஷம்",
+      "promptRoman": "___ santhosham",
+      "options": [
+        {
+          "text": "என்னை",
+          "roman": "ennai"
+        },
+        {
+          "text": "எனக்கு",
+          "roman": "enakku"
+        },
+        {
+          "text": "என்னால",
+          "roman": "ennaala"
+        },
+        {
+          "text": "உங்க",
+          "roman": "unga"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எனக்கு சந்தோஷம் = I am happy (lit. to me, happiness)",
+        "why": "Feelings go with the \"to\" form எனக்கு.",
+        "remember": "enakku = to me."
+      }
+    },
+    {
+      "id": "ta-l09-q074",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"your pen\" (respectfully).",
+      "options": [
+        {
+          "text": "என் பேனா",
+          "roman": "en penaa"
+        },
+        {
+          "text": "அவங்க பேனா",
+          "roman": "avanga penaa"
+        },
+        {
+          "text": "உங்களுக்கு பேனா",
+          "roman": "ungalukku penaa"
+        },
+        {
+          "text": "உங்க பேனா",
+          "roman": "unga penaa"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உங்க பேனா = your pen",
+        "why": "உங்க = your (respectful); என் = my, அவங்க = their.",
+        "remember": "unga = your."
+      }
+    },
+    {
+      "id": "ta-l09-q075",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "Which word means \"much / a lot\"?",
+      "options": [
+        {
+          "text": "கம்மி",
+          "roman": "kammi"
+        },
+        {
+          "text": "ரொம்ப",
+          "roman": "romba"
+        },
+        {
+          "text": "நிறைய",
+          "roman": "niraiya"
+        },
+        {
+          "text": "சரி",
+          "roman": "sari"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நிறைய (niraiya) = much / a lot",
+        "why": "கம்மி = less; ரொம்ப = very (intensifies an adjective).",
+        "remember": "niraiya = \"near-full\"."
+      }
+    },
+    {
+      "id": "ta-l09-q076",
+      "sectionId": "s9",
+      "type": "usage",
+      "prompt": "Which word goes before an adjective to mean \"very\", as in ___ சூடா இருக்கு?",
+      "options": [
+        {
+          "text": "ரொம்ப",
+          "roman": "romba"
+        },
+        {
+          "text": "நிறைய",
+          "roman": "niraiya"
+        },
+        {
+          "text": "கம்மி",
+          "roman": "kammi"
+        },
+        {
+          "text": "மேல",
+          "roman": "mela"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "ரொம்ப சூடா இருக்கு = it is very hot",
+        "why": "ரொம்ப intensifies: ரொம்ப நன்றி, ரொம்ப சந்தோஷம்.",
+        "remember": "romba = very."
+      }
+    },
+    {
+      "id": "ta-l09-q077",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "Which direction is வடக்கு (vadakku)?",
+      "options": [
+        {
+          "text": "south"
+        },
+        {
+          "text": "east"
+        },
+        {
+          "text": "north"
+        },
+        {
+          "text": "west"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "வடக்கு = north",
+        "why": "தெற்கு = south, கிழக்கு = east, மேற்கு = west.",
+        "remember": "Vada-kku = top of the map."
+      }
+    },
+    {
+      "id": "ta-l09-q078",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "Which direction is கிழக்கு (kizhakku)?",
+      "options": [
+        {
+          "text": "east"
+        },
+        {
+          "text": "west"
+        },
+        {
+          "text": "north"
+        },
+        {
+          "text": "south"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கிழக்கு = east",
+        "why": "The sun rises in the கிழக்கு; மேற்கு = west.",
+        "remember": "kizhakku ~ sunrise; don't mix with கீழ (below)."
+      }
+    },
+    {
+      "id": "ta-l09-q079",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "Which word is \"west\"?",
+      "options": [
+        {
+          "text": "மேல",
+          "roman": "mela"
+        },
+        {
+          "text": "கிழக்கு",
+          "roman": "kizhakku"
+        },
+        {
+          "text": "தெற்கு",
+          "roman": "therku"
+        },
+        {
+          "text": "மேற்கு",
+          "roman": "merku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மேற்கு (merku) = west",
+        "why": "மேல = above (looks similar, different meaning).",
+        "remember": "merku = west, kizhakku = east."
+      }
+    },
+    {
+      "id": "ta-l09-q080",
+      "sectionId": "s9",
+      "type": "fill-blank",
+      "prompt": "Complete \"The cat is behind the house\":",
+      "promptNative": "பூனை வீட்டுக்குப் ___ இருக்கு",
+      "promptRoman": "poonai veettukkup ___ irukku",
+      "options": [
+        {
+          "text": "முன்னாடி",
+          "roman": "munnaadi"
+        },
+        {
+          "text": "பின்னாடி",
+          "roman": "pinnaadi"
+        },
+        {
+          "text": "உள்ள",
+          "roman": "ulla"
+        },
+        {
+          "text": "மேல",
+          "roman": "mela"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பூனை வீட்டுக்குப் பின்னாடி இருக்கு",
+        "why": "பின்னாடி = behind; முன்னாடி = in front.",
+        "remember": "pinnaadi = behind."
+      }
+    },
+    {
+      "id": "ta-l09-q081",
+      "sectionId": "s10",
+      "type": "grammar",
+      "prompt": "Which ending turns a verb into \"have to / must\" in spoken Tamil?",
+      "options": [
+        {
+          "text": "-ணும்",
+          "roman": "-anum"
+        },
+        {
+          "text": "-லாம்",
+          "roman": "-laam"
+        },
+        {
+          "text": "-றேன்",
+          "roman": "-ren"
+        },
+        {
+          "text": "-ஆ",
+          "roman": "-aa"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "-ணும் (-anum) = have to",
+        "why": "-லாம் = shall/may, -றேன் = I am doing, -ஆ = question.",
+        "remember": "varanum, poganum, seyyanum."
+      }
+    },
+    {
+      "id": "ta-l09-q082",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I have to come.\"",
+      "options": [
+        {
+          "text": "நான் வரேன்",
+          "roman": "naan varen"
+        },
+        {
+          "text": "நான் வரலாமா?",
+          "roman": "naan varalaamaa?"
+        },
+        {
+          "text": "நான் போகணும்",
+          "roman": "naan poganum"
+        },
+        {
+          "text": "நான் வரணும்",
+          "roman": "naan varanum"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நான் வரணும் = I have to come",
+        "why": "வா → வரணும்; வரேன் = I will come, போகணும் = have to go.",
+        "remember": "varanum = must come."
+      }
+    },
+    {
+      "id": "ta-l09-q083",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I have to go home.\"",
+      "options": [
+        {
+          "text": "நான் வீட்டுல இருக்கணும்",
+          "roman": "naan veettula irukkanum"
+        },
+        {
+          "text": "நான் வீட்டுக்குப் போறேன்",
+          "roman": "naan veettukkup poren"
+        },
+        {
+          "text": "நான் வீட்டுக்குப் போகணும்",
+          "roman": "naan veettukkup poganum"
+        },
+        {
+          "text": "ஒரு நாள் வீட்டுக்கு வாங்க",
+          "roman": "oru naal veettukku vaanga"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் வீட்டுக்குப் போகணும்",
+        "why": "வீட்டுக்கு = to home, போகணும் = have to go.",
+        "remember": "poganum = must go."
+      }
+    },
+    {
+      "id": "ta-l09-q084",
+      "sectionId": "s10",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "நான் நடக்கணும்",
+      "promptRoman": "naan nadakkanum",
+      "options": [
+        {
+          "text": "I have to sing."
+        },
+        {
+          "text": "I have to walk."
+        },
+        {
+          "text": "I am walking."
+        },
+        {
+          "text": "I have to eat."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நான் நடக்கணும் = I have to walk",
+        "why": "நட (walk) + -க்கணும்; பாடணும் is sing, சாப்பிடணும் is eat.",
+        "remember": "nada = walk."
+      }
+    },
+    {
+      "id": "ta-l09-q085",
+      "sectionId": "s10",
+      "type": "fill-blank",
+      "prompt": "Complete \"I have to eat\":",
+      "promptNative": "நான் ___",
+      "promptRoman": "naan ___",
+      "options": [
+        {
+          "text": "சாப்பிட்ட",
+          "roman": "saappitta"
+        },
+        {
+          "text": "செய்யணும்",
+          "roman": "seyyanum"
+        },
+        {
+          "text": "இருக்கணும்",
+          "roman": "irukkanum"
+        },
+        {
+          "text": "சாப்பிடணும்",
+          "roman": "saappidanum"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நான் சாப்பிடணும்",
+        "why": "சாப்பிடு (eat) + -ணும்; சாப்பிட்ட = ate.",
+        "remember": "saappidanum = must eat."
+      }
+    },
+    {
+      "id": "ta-l09-q086",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I have to be there.\"",
+      "options": [
+        {
+          "text": "நான் அங்க இருக்கணும்",
+          "roman": "naan anga irukkanum"
+        },
+        {
+          "text": "நான் அங்க இருக்கேன்",
+          "roman": "naan anga irukken"
+        },
+        {
+          "text": "நான் அங்க போறேன்",
+          "roman": "naan anga poren"
+        },
+        {
+          "text": "அங்க எப்படி இருக்கு?",
+          "roman": "anga eppadi irukku?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நான் அங்க இருக்கணும்",
+        "why": "இரு + -க்கணும் = have to be; இருக்கேன் = I am there now.",
+        "remember": "irukkanum = must be."
+      }
+    },
+    {
+      "id": "ta-l09-q087",
+      "sectionId": "s10",
+      "type": "vocab",
+      "prompt": "Which two words both mean \"have to learn\"?",
+      "options": [
+        {
+          "text": "paakkanum and paadanum"
+        },
+        {
+          "text": "poganum and varanum"
+        },
+        {
+          "text": "kaththukkanum and padikkanum"
+        },
+        {
+          "text": "seyyanum and irukkanum"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "கத்துக்கணும் (kaththukkanum) / படிக்கணும் (padikkanum) = have to learn",
+        "why": "படி (padi) means read / study, so படிக்கணும் is also used.",
+        "remember": "padi = read/study."
+      }
+    },
+    {
+      "id": "ta-l09-q088",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "You wake up sick. Say \"I am not feeling well.\"",
+      "options": [
+        {
+          "text": "பிரச்சனை இல்ல",
+          "roman": "prachanai illa"
+        },
+        {
+          "text": "உடம்பு சரியில்ல",
+          "roman": "udambu sariyilla"
+        },
+        {
+          "text": "என்ன ஆச்சு?",
+          "roman": "enna aachu?"
+        },
+        {
+          "text": "சரி, வரேன்",
+          "roman": "sari, varen"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உடம்பு சரியில்ல = I am not feeling well",
+        "why": "உடம்பு = body, சரி = right, இல்ல = not → the body is not right.",
+        "remember": "udambu + sari + illa."
+      }
+    },
+    {
+      "id": "ta-l09-q089",
+      "sectionId": "s10",
+      "type": "usage",
+      "prompt": "Your friend looks dull and tired. What would you ask?",
+      "options": [
+        {
+          "text": "உனக்கு என்ன ஆச்சு?",
+          "roman": "unakku enna aachu?"
+        },
+        {
+          "text": "உன் கையில என்ன இருக்கு?",
+          "roman": "un kaiyila enna irukku?"
+        },
+        {
+          "text": "நீ எங்கிருந்து வர?",
+          "roman": "nee engirundhu vara?"
+        },
+        {
+          "text": "இப்போ மணி என்ன?",
+          "roman": "ippo mani enna?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "உனக்கு என்ன ஆச்சு? = What happened to you?",
+        "why": "என்ன ஆச்சு = what happened; உனக்கு = to you.",
+        "remember": "aachu = happened."
+      }
+    },
+    {
+      "id": "ta-l09-q090",
+      "sectionId": "s10",
+      "type": "usage",
+      "prompt": "A friend apologises for being late. Reply \"No problem.\"",
+      "options": [
+        {
+          "text": "உடம்பு சரியில்ல",
+          "roman": "udambu sariyilla"
+        },
+        {
+          "text": "என்ன ஆச்சு?",
+          "roman": "enna aachu?"
+        },
+        {
+          "text": "பிரச்சனை இல்ல",
+          "roman": "prachanai illa"
+        },
+        {
+          "text": "எனக்கும் சந்தோஷம்",
+          "roman": "enakkum santhosham"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பிரச்சனை இல்ல = No problem",
+        "why": "பிரச்சனை = problem + இல்ல = no / not.",
+        "remember": "illa = not there."
+      }
+    },
+    {
+      "id": "ta-l09-q091",
+      "sectionId": "s11",
+      "type": "grammar",
+      "prompt": "When spoken Tamil borrows an English verb (switch on, drive, clean), which word follows it?",
+      "options": [
+        {
+          "text": "போ",
+          "roman": "po"
+        },
+        {
+          "text": "இரு",
+          "roman": "iru"
+        },
+        {
+          "text": "வா",
+          "roman": "vaa"
+        },
+        {
+          "text": "பண்ணு",
+          "roman": "pannu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பண்ணு (pannu) = do",
+        "why": "English word + பண்ணு: drive பண்ணு, clean பண்ணு.",
+        "remember": "English + pannu."
+      }
+    },
+    {
+      "id": "ta-l09-q092",
+      "sectionId": "s11",
+      "type": "translate-to-tamil",
+      "prompt": "Tell your brother \"Switch on the TV.\"",
+      "options": [
+        {
+          "text": "டிவி பார்க்கணும்",
+          "roman": "TV paakkanum"
+        },
+        {
+          "text": "டிவி ஆன் பண்ணு",
+          "roman": "TV on pannu"
+        },
+        {
+          "text": "டிவி எங்க இருக்கு?",
+          "roman": "TV enga irukku?"
+        },
+        {
+          "text": "லைட் ஆன் பண்ணு",
+          "roman": "light on pannu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "டிவி ஆன் பண்ணு = Switch on the TV",
+        "why": "on + பண்ணு = switch on; the last option is the light.",
+        "remember": "on pannu = switch on."
+      }
+    },
+    {
+      "id": "ta-l09-q093",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "What does this mean?",
+      "promptNative": "ட்ரை பண்ணுங்க",
+      "promptRoman": "try pannunga",
+      "options": [
+        {
+          "text": "Please clean."
+        },
+        {
+          "text": "Please try."
+        },
+        {
+          "text": "Please use it."
+        },
+        {
+          "text": "Please drive."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "ட்ரை பண்ணுங்க = Please try",
+        "why": "try + பண்ணுங்க (respectful \"do\").",
+        "remember": "pannunga = please do."
+      }
+    },
+    {
+      "id": "ta-l09-q094",
+      "sectionId": "s11",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"Clean (it).\"",
+      "options": [
+        {
+          "text": "க்ளீன் பண்ணு",
+          "roman": "clean pannu"
+        },
+        {
+          "text": "யூஸ் பண்ணு",
+          "roman": "use pannu"
+        },
+        {
+          "text": "டிரைவ் பண்ணு",
+          "roman": "drive pannu"
+        },
+        {
+          "text": "ட்ரை பண்ணுங்க",
+          "roman": "try pannunga"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "க்ளீன் பண்ணு = Clean (it)",
+        "why": "clean + பண்ணு.",
+        "remember": "Any English verb + pannu."
+      }
+    },
+    {
+      "id": "ta-l09-q095",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "What is the common word for \"fruit\"?",
+      "options": [
+        {
+          "text": "பூ",
+          "roman": "poo"
+        },
+        {
+          "text": "மரம்",
+          "roman": "maram"
+        },
+        {
+          "text": "காய்",
+          "roman": "kaai"
+        },
+        {
+          "text": "பழம்",
+          "roman": "pazham"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பழம் (pazham) = fruit",
+        "why": "Most fruit names end in பழம்.",
+        "remember": "name + pazham."
+      }
+    },
+    {
+      "id": "ta-l09-q096",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "How do you say \"banana\"?",
+      "options": [
+        {
+          "text": "பலாப்பழம்",
+          "roman": "palaappazham"
+        },
+        {
+          "text": "பப்பாளிப் பழம்",
+          "roman": "pappaalip pazham"
+        },
+        {
+          "text": "வாழைப்பழம்",
+          "roman": "vaazhaippazham"
+        },
+        {
+          "text": "ஆப்பிள் பழம்",
+          "roman": "aappil pazham"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "வாழைப்பழம் = banana",
+        "why": "பலா = jackfruit, பப்பாளி = papaya.",
+        "remember": "vaazhai = banana plant."
+      }
+    },
+    {
+      "id": "ta-l09-q097",
+      "sectionId": "s12",
+      "type": "grammar",
+      "prompt": "Why is apple just ஆப்பிள் பழம் (aappil pazham) in this lesson?",
+      "options": [
+        {
+          "text": "Tamil has no word for apple at all"
+        },
+        {
+          "text": "Apples are never eaten in Tamil Nadu"
+        },
+        {
+          "text": "pazham is only used for imported fruit"
+        },
+        {
+          "text": "Tamil has a native name, but it is hardly used in speech"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "Spoken Tamil uses ஆப்பிள் பழம்",
+        "why": "The teacher says a specific Tamil name exists but people hardly use it.",
+        "remember": "Spoken: English name + pazham."
+      }
+    },
+    {
+      "id": "ta-l09-q098",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "Which fruit is ஆரஞ்சுப் பழம் (aaranjup pazham)?",
+      "options": [
+        {
+          "text": "lemon"
+        },
+        {
+          "text": "orange"
+        },
+        {
+          "text": "papaya"
+        },
+        {
+          "text": "guava"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "ஆரஞ்சுப் பழம் = orange",
+        "why": "எலுமிச்சம் பழம் = lemon, கொய்யா = guava.",
+        "remember": "aaranju = orange."
+      }
+    },
+    {
+      "id": "ta-l09-q099",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"grapes\"?",
+      "options": [
+        {
+          "text": "திராட்சைப் பழம்",
+          "roman": "thiraatchaip pazham"
+        },
+        {
+          "text": "மாதுளம் பழம்",
+          "roman": "maadhulam pazham"
+        },
+        {
+          "text": "அத்திப் பழம்",
+          "roman": "aththip pazham"
+        },
+        {
+          "text": "பேரீச்சம் பழம்",
+          "roman": "pereechcham pazham"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "திராட்சைப் பழம் = grapes",
+        "why": "மாதுளம் = pomegranate, அத்தி = fig, பேரீச்சம் = dates.",
+        "remember": "thiraatchai = grape."
+      }
+    },
+    {
+      "id": "ta-l09-q100",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "What is கொய்யாப் பழம் (koyyaap pazham)?",
+      "options": [
+        {
+          "text": "pineapple"
+        },
+        {
+          "text": "muskmelon"
+        },
+        {
+          "text": "guava"
+        },
+        {
+          "text": "jackfruit"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "கொய்யாப் பழம் = guava",
+        "why": "அன்னாசி = pineapple, முலாம் = muskmelon, பலா = jackfruit.",
+        "remember": "koyyaa = guava."
+      }
+    },
+    {
+      "id": "ta-l09-q101",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"pineapple\"?",
+      "options": [
+        {
+          "text": "அன்னாசிப் பழம்",
+          "roman": "annaasip pazham"
+        },
+        {
+          "text": "கொய்யாப் பழம்",
+          "roman": "koyyaap pazham"
+        },
+        {
+          "text": "பலாப்பழம்",
+          "roman": "palaappazham"
+        },
+        {
+          "text": "முலாம் பழம்",
+          "roman": "mulaam pazham"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அன்னாசிப் பழம் = pineapple",
+        "why": "கொய்யா = guava, பலா = jackfruit, முலாம் = muskmelon.",
+        "remember": "annaasi ~ ananas."
+      }
+    },
+    {
+      "id": "ta-l09-q102",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "Which fruit is பலாப்பழம் (palaappazham)?",
+      "options": [
+        {
+          "text": "banana"
+        },
+        {
+          "text": "jackfruit"
+        },
+        {
+          "text": "papaya"
+        },
+        {
+          "text": "coconut"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பலாப்பழம் = jackfruit",
+        "why": "வாழை = banana, பப்பாளி = papaya, தேங்காய் = coconut.",
+        "remember": "pala = jackfruit (one of the three Tamil \"mukkani\")."
+      }
+    },
+    {
+      "id": "ta-l09-q103",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "How do you say \"papaya\"?",
+      "options": [
+        {
+          "text": "பலாப்பழம்",
+          "roman": "palaappazham"
+        },
+        {
+          "text": "புளியம் பழம்",
+          "roman": "puliyam pazham"
+        },
+        {
+          "text": "வாழைப்பழம்",
+          "roman": "vaazhaippazham"
+        },
+        {
+          "text": "பப்பாளிப் பழம்",
+          "roman": "pappaalip pazham"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பப்பாளிப் பழம் = papaya",
+        "why": "Sounds like the English; புளி = tamarind.",
+        "remember": "pappaali ~ papaya."
+      }
+    },
+    {
+      "id": "ta-l09-q104",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"tamarind\"?",
+      "options": [
+        {
+          "text": "எலுமிச்சம் பழம்",
+          "roman": "elumichcham pazham"
+        },
+        {
+          "text": "பேரீச்சம் பழம்",
+          "roman": "pereechcham pazham"
+        },
+        {
+          "text": "புளியம் பழம்",
+          "roman": "puliyam pazham"
+        },
+        {
+          "text": "அத்திப் பழம்",
+          "roman": "aththip pazham"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "புளியம் பழம் = tamarind",
+        "why": "புளி also means sour; எலுமிச்சம் = lemon.",
+        "remember": "puli = sour."
+      }
+    },
+    {
+      "id": "ta-l09-q105",
+      "sectionId": "s12",
+      "type": "usage",
+      "prompt": "Which fruit name does NOT take பழம் in spoken Tamil?",
+      "options": [
+        {
+          "text": "எலுமிச்சம் பழம்",
+          "roman": "elumichcham pazham"
+        },
+        {
+          "text": "முலாம் பழம்",
+          "roman": "mulaam pazham"
+        },
+        {
+          "text": "தர்பூசணி",
+          "roman": "tharboosani"
+        },
+        {
+          "text": "கொய்யாப் பழம்",
+          "roman": "koyyaap pazham"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "தர்பூசணி (tharboosani) = watermelon",
+        "why": "Watermelon (and coconut) are said without பழம்.",
+        "remember": "Tharboosani and thengaai stand alone."
+      }
+    },
+    {
+      "id": "ta-l09-q106",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"lemon\"?",
+      "options": [
+        {
+          "text": "எலுமிச்சம் பழம்",
+          "roman": "elumichcham pazham"
+        },
+        {
+          "text": "ஆரஞ்சுப் பழம்",
+          "roman": "aaranjup pazham"
+        },
+        {
+          "text": "புளியம் பழம்",
+          "roman": "puliyam pazham"
+        },
+        {
+          "text": "மாதுளம் பழம்",
+          "roman": "maadhulam pazham"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "எலுமிச்சம் பழம் = lemon",
+        "why": "ஆரஞ்சு = orange, புளி = tamarind.",
+        "remember": "elumichchai = lemon."
+      }
+    },
+    {
+      "id": "ta-l09-q107",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "How do you say \"coconut\"?",
+      "options": [
+        {
+          "text": "தர்பூசணி",
+          "roman": "tharboosani"
+        },
+        {
+          "text": "தேங்காய்",
+          "roman": "thengaai"
+        },
+        {
+          "text": "பலாப்பழம்",
+          "roman": "palaappazham"
+        },
+        {
+          "text": "முலாம் பழம்",
+          "roman": "mulaam pazham"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "தேங்காய் (thengaai) = coconut",
+        "why": "No பழம் — it ends in காய்.",
+        "remember": "thennai (coconut tree) → thengaai."
+      }
+    }
+  ]
+}

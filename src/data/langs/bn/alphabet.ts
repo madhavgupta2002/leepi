@@ -6,6 +6,12 @@ import type { AlphabetData } from "@/lib/alphabet-types";
 //   unpronounced final inherent vowel dropped (কলম = kalam).
 // - phonetic: how Bengali actually sounds — the inherent vowel অ is "o"
 //   (কলম = kolom), ঐ = "oi", ঔ = "ou", য = "j".
+//   ও / ো is also phonetic "o" (ভালো = bhalo), so ক and কো are both "ko" in
+//   phonetic. This is deliberate: it is how Bengali is commonly romanized and
+//   it matches the word list (ঘর = ghor, দোলা = dola); an ASCII-only spelling
+//   that splits them ("aw", "oh") would read worse in every word. The ISO
+//   scheme keeps them apart (ka / ko), and the quiz never offers two options
+//   that share either romanization (src/lib/quiz.ts).
 // Dotted letters ড় ঢ় য় are stored in NFC form (base + ় U+09BC), as in real text.
 // Ids follow the shared scheme (v-a, c-ka, mod-anusvara, conj-tra) — do not rename.
 export const ALPHABET: AlphabetData = {
@@ -85,7 +91,8 @@ export const ALPHABET: AlphabetData = {
     labels: {
         vowels: "স্বরবর্ণ (Vowels)",
         consonants: "ব্যঞ্জনবর্ণ (Consonants)",
-        combinations: "কারচিহ্ন (Vowel signs)",
+        // কার-যুক্ত বর্ণ = letters joined with a কার (vowel sign): ক কা কি কী … (no single standard primer term; কার / কারচিহ্ন alone means the vowel signs themselves).
+        combinations: "কার-যুক্ত বর্ণ (Combinations)",
         conjuncts: "যুক্তবর্ণ (Conjuncts)",
         matraExample: "ক",
     },

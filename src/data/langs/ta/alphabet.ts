@@ -18,10 +18,10 @@ export const ALPHABET: AlphabetData = {
         { id: "v-u", native: "உ", sign: "ு", iso: "u", phonetic: "u", example: { native: "உப்பு", iso: "uppu", phonetic: "uppu", english: "salt" } },
         { id: "v-uu", native: "ஊ", sign: "ூ", iso: "ū", phonetic: "oo", example: { native: "ஊஞ்சல்", iso: "ūñcal", phonetic: "oonjal", english: "swing" } },
         { id: "v-e", native: "எ", sign: "ெ", iso: "e", phonetic: "e", example: { native: "எலி", iso: "eli", phonetic: "eli", english: "rat" } },
-        { id: "v-ee", native: "ஏ", sign: "ே", iso: "ē", phonetic: "ae", example: { native: "ஏணி", iso: "ēṇi", phonetic: "aeni", english: "ladder" } },
+        { id: "v-ee", native: "ஏ", sign: "ே", iso: "ē", phonetic: "e", example: { native: "ஏணி", iso: "ēṇi", phonetic: "eni", english: "ladder" } },
         { id: "v-ai", native: "ஐ", sign: "ை", iso: "ai", phonetic: "ai", example: { native: "ஐந்து", iso: "aintu", phonetic: "aindhu", english: "five" } },
         { id: "v-o", native: "ஒ", sign: "ொ", iso: "o", phonetic: "o", example: { native: "ஒட்டகம்", iso: "oṭṭakam", phonetic: "ottagam", english: "camel" } },
-        { id: "v-oo", native: "ஓ", sign: "ோ", iso: "ō", phonetic: "oo", example: { native: "ஓநாய்", iso: "ōnāy", phonetic: "oonaay", english: "wolf" } },
+        { id: "v-oo", native: "ஓ", sign: "ோ", iso: "ō", phonetic: "o", example: { native: "ஓநாய்", iso: "ōnāy", phonetic: "onaay", english: "wolf" } },
         { id: "v-au", native: "ஔ", sign: "ௌ", iso: "au", phonetic: "au", example: { native: "ஔவை", iso: "auvai", phonetic: "auvai", english: "Auvaiyar (Tamil poet)" } },
     ],
     // மெய் எழுத்துக்கள் — consonants (வல்லினம், மெல்லினம், இடையினம்) + Grantha

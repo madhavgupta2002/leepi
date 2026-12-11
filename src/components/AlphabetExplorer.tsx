@@ -4,13 +4,16 @@ import { useMemo, useState } from "react";
 import { CardBrowser } from "@/components/CardBrowser";
 import { NativeText } from "@/components/NativeText";
 import { useLanguage } from "@/lib/language-context";
+import { useSettings } from "@/lib/romanization";
 import {
     conjunctCards,
     consonantCards,
     gunintamFor,
+    inherentVowel,
     matraExampleConsonant,
     matraRows,
     modifierCards,
+    nativePartOf,
     vowelCards,
 } from "@/lib/alphabet";
 
@@ -19,6 +22,7 @@ type Tab = (typeof TABS)[number];
 
 export function AlphabetExplorer() {
     const { alphabet, language } = useLanguage();
+    const { pickRoman } = useSettings();
     const [tab, setTab] = useState<Tab>("Vowels");
     const vowels = useMemo(() => vowelCards(alphabet), [alphabet]);
     const consonants = useMemo(() => consonantCards(alphabet), [alphabet]);
@@ -29,6 +33,7 @@ export function AlphabetExplorer() {
     }
 
     const firstConsonant = consonants[0];
+    const inherent = pickRoman(inherentVowel(alphabet));
 
     return (
         <div>
@@ -59,11 +64,11 @@ export function AlphabetExplorer() {
                 <>
                     <SectionNote>
                         <strong>{alphabet.labels.consonants}</strong> — each consonant already carries an inherent
-                        “a” sound
+                        “{inherent}” sound
                         {firstConsonant && (
                             <>
                                 {" "}
-                                (<NativeText>{firstConsonant.native}</NativeText> = “{firstConsonant.roman.phonetic}”)
+                                (<NativeText>{firstConsonant.native}</NativeText> = “{pickRoman(firstConsonant.roman)}”)
                             </>
                         )}
                         .
@@ -79,8 +84,11 @@ export function AlphabetExplorer() {
             {tab === "Special" && (
                 <>
                     <SectionNote>
-                        Modifiers change a sound; conjuncts (<strong>{alphabet.labels.conjuncts}</strong>) join two
-                        or more consonants.
+                        Modifiers change a sound; conjuncts (
+                        <NativeText className="font-semibold text-foreground">
+                            {nativePartOf(alphabet.labels.conjuncts)}
+                        </NativeText>
+                        ) join two or more consonants.
                     </SectionNote>
                     {special.length ? (
                         <CardBrowser cards={special} categories={["modifier", "conjunct"]} />
@@ -129,6 +137,8 @@ function Combinations() {
 
 function MatraTable() {
     const { alphabet } = useLanguage();
+    const { scheme, pickRoman } = useSettings();
+    const inherent = pickRoman(inherentVowel(alphabet));
     const example = matraExampleConsonant(alphabet);
     const rows = matraRows(alphabet);
 
@@ -136,7 +146,7 @@ function MatraTable() {
         <div>
             <SectionNote>
                 Vowel signs (matras) attach to a consonant to change its vowel. The first row is the
-                inherent “a”.
+                inherent “{inherent}”.
             </SectionNote>
             <div className="overflow-x-auto rounded-xl border border-border">
                 <table className="w-full text-left text-sm">
@@ -164,15 +174,15 @@ function MatraTable() {
                                     {m.sign ? (
                                         <NativeText>{m.sign}</NativeText>
                                     ) : (
-                                        <span className="text-sm text-muted">(none / inherent a)</span>
+                                        <span className="text-sm text-muted">(none / inherent {inherent})</span>
                                     )}
                                 </td>
                                 <td className="px-4 py-2 text-xl">
                                     {example && <NativeText>{example.native + m.sign}</NativeText>}
                                 </td>
                                 <td className="px-4 py-2 text-amber-700 dark:text-amber-300">
-                                    {example ? example.onsetPhonetic : ""}
-                                    {m.phonetic}
+                                    {example ? (scheme === "iso" ? example.onsetIso : example.onsetPhonetic) : ""}
+                                    {scheme === "iso" ? m.iso : m.phonetic}
                                 </td>
                             </tr>
                         ))}

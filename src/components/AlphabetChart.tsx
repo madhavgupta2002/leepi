@@ -1,13 +1,13 @@
 "use client";
 
 import { useLanguage } from "@/lib/language-context";
-import { consonantGroups } from "@/lib/alphabet";
+import { consonantGroups, consonantRoman } from "@/lib/alphabet";
 import { useSettings } from "@/lib/romanization";
 import { NativeText } from "@/components/NativeText";
 
 /** Compact reference sheet of vowels + consonants for quick lookup during quizzes. */
 export function AlphabetChart() {
-    const { scheme } = useSettings();
+    const { scheme, pickRoman } = useSettings();
     const { alphabet } = useLanguage();
     const roman = (iso: string, phonetic: string) => (scheme === "iso" ? iso : phonetic);
     const groups = consonantGroups(alphabet);
@@ -41,7 +41,7 @@ export function AlphabetChart() {
                                 <NativeText as="div" className="text-2xl leading-none">
                                     {c.native}
                                 </NativeText>
-                                <div className="mt-1 text-[10px] text-muted">{roman(c.onsetIso, c.onsetPhonetic)}</div>
+                                <div className="mt-1 text-[10px] text-muted">{pickRoman(consonantRoman(alphabet, c))}</div>
                             </div>
                         ))}
                     </div>

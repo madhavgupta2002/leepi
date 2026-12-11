@@ -9,6 +9,7 @@ import { ProgressBar } from "@/components/ProgressBar";
 import { WordBreakdown } from "@/components/WordBreakdown";
 import { AlphabetChart } from "@/components/AlphabetChart";
 import { NativeText } from "@/components/NativeText";
+import { FitNativeText } from "@/components/Flashcard";
 import { useLanguage } from "@/lib/language-context";
 import { promptSizeClass } from "@/lib/glyph";
 
@@ -170,9 +171,9 @@ export function QuizRunner({
             <div className="mb-5 rounded-2xl border border-border bg-card p-6 text-center">
                 {current.promptIsNative ? (
                     <div className="flex flex-col items-center gap-3">
-                        <NativeText as="div" className={`max-w-full wrap-break-word ${promptSizeClass(current.prompt, language)}`}>
+                        <FitNativeText as="div" className={`w-full ${promptSizeClass(current.prompt, language)}`}>
                             {current.prompt}
-                        </NativeText>
+                        </FitNativeText>
                         <div className="flex items-center gap-2">
                             <SpeakButton text={current.speak ?? current.prompt} size="sm" />
                             {current.promptRoman && <Romanized roman={current.promptRoman} />}
@@ -231,7 +232,7 @@ export function QuizRunner({
                                 {LETTERS[i]}
                             </span>
                             {opt.isNative ? (
-                                <NativeText className="min-w-0 flex-1 wrap-break-word text-3xl">{opt.label}</NativeText>
+                                <FitNativeText as="div" className="min-w-0 flex-1 text-3xl">{opt.label}</FitNativeText>
                             ) : (
                                 <span className="flex-1 text-lg font-medium">{opt.label}</span>
                             )}

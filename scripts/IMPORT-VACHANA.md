@@ -12,6 +12,7 @@ The ids depend only on vachana's id, so they stay the same on every re-run. The 
 1. **Clean**: NFC-normalises, trims and collapses spaces, and strips zero-width characters (gu 941) and the elision apostrophe (pa 432). It fixes the Telugu typo ముళ్ళచెంఛా → ముళ్ళచెంచా (id 894). English is trimmed and lowercased except for proper nouns. `EN_FIX` fixes typos (accomodation, cobler, centeped, hallow, cummin, assafoetida, cardomum, pandarus, tippusultan, …), non-ASCII text (Lord Viṣṇu, śivāji, vēdās), the season names (518 autumn, 519 early winter, 520 late winter) and a few unclear glosses (fly (insect) / to fly, bear (animal), date (fruit), split-pulse "dal" ids 931–934).
 2. **Exclude** the culture-heavy sections: year names 521–580, lunar days 581–610, zodiac 630–641, lunar stars 662–688 and sages 689–695.
 3. **Drop wrong-script entries**: any letter outside the language's Unicode block. That covers gu 117, 133, 855, 858, 938; bn 17 (a Punjabi word, from the shifted CSV row); ta 945; kn 810; ml 418. Bengali id 18 is missing in vachana, and no replacement is guessed.
+   Entries with ASCII digits are dropped too (`ascii-digits`: id 510 "12 വർഷം" twelve-year period in mr, gu, bn, pa, ml), and `--check` fails on any character outside the block other than space and hyphen.
 4. **Dedupe** each language:
    - Keep one entry per native word. The winner is a hand-picked id from `PREFER` if there is one, otherwise the theme-section entry (id ≥ 494). "X" beats "X tree", and after that the lowest id wins. For Telugu, the kept entry takes the lowest primer level in its group.
    - Then, among entries with identical English, drop spelling variants: edit distance ≤ 1 or ≤ 25%, the same word plus an extra word, or Telugu `-ము`/`-ం`.
@@ -37,4 +38,5 @@ The ids depend only on vachana's id, so they stay the same on every re-run. The 
 
 - Medial schwa deletion sometimes cuts too much from Sanskrit loans (अनुमति → anumti, औषधि → aushdhi).
 - Bengali final-o words without an o-kar (বড়) come out as "bor".
+- Bengali phonetic writes both the inherent vowel and ও as "o" (ঘর = ghor, ভালো = bhalo), so ক and কো are both "ko" in phonetic; ISO keeps them apart (ka / kō). The quiz never offers two options that share either romanization.
 - Some synonyms keep the same English (sky ×2, tree ×2, …). The quiz generator never offers a card with the same English meaning (ignoring parenthetical qualifiers) as a distractor.

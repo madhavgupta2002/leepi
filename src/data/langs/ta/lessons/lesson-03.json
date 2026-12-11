@@ -1,0 +1,4019 @@
+{
+  "id": "ta-l03",
+  "number": 3,
+  "title": "Family Relations, Question Words & Tamil Numbers",
+  "videoId": "UMIhBNtdv8M",
+  "durationSec": 1576,
+  "summary": "After a quick revision of lesson 2 (belonging with -oda, \"about\" statements with enakku and their negatives, and present-tense verb endings), this lesson teaches the vanakkam greeting and the names for family members on both sides of the family. It then covers the question words (who, when, where, which, why, what) and the spoken numbers 1–20 plus the tens up to 100. Afterwards you can introduce your family (\"ivar en appa\"), ask simple questions, and count.",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Warm-up: How are you?",
+      "startSec": 5,
+      "recap": [
+        "நீங்க எப்படி இருக்கீங்க? (neenga eppadi irukkeenga?) = How are you? (plural / respectful).",
+        "The ending -eenga (-ீங்க) is the subject marker for neenga (you, plural/respect).",
+        "Reply: நான் நல்லா இருக்கேன் (naan nallaa irukken) = I am fine.",
+        "இரு (iru) = to be — the base verb; -en (-ேன்) marks naan (I).",
+        "Formal இருக்கிறேன் (irukkiren) is shortened to இருக்கேன் (irukken) in speech."
+      ],
+      "vocab": [
+        {
+          "native": "எப்படி",
+          "roman": "eppadi",
+          "english": "how"
+        },
+        {
+          "native": "நீங்க எப்படி இருக்கீங்க?",
+          "roman": "neenga eppadi irukkeenga?",
+          "english": "How are you? (respectful/plural)"
+        },
+        {
+          "native": "நான் நல்லா இருக்கேன்",
+          "roman": "naan nallaa irukken",
+          "english": "I am fine / I am well"
+        },
+        {
+          "native": "நல்லா",
+          "roman": "nallaa",
+          "english": "well, fine"
+        },
+        {
+          "native": "இரு",
+          "roman": "iru",
+          "english": "to be (base verb)"
+        },
+        {
+          "native": "இருக்கேன்",
+          "roman": "irukken",
+          "english": "(I) am",
+          "note": "spoken; formal இருக்கிறேன் (irukkiren)"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Revision: belonging statements with -oda",
+      "startSec": 61,
+      "recap": [
+        "Lesson 2 had three kinds of statements: belonging, \"about\" (feelings/states), and action statements.",
+        "Belonging (my, your, his…) = pronoun + -oda (-ோட).",
+        "என்னோட (ennoda) = my; என்னோட பேனா (ennoda pena) = my pen; என்னோட புத்தகம் (ennoda puththagam) = my book.",
+        "உன்னோட (unnoda) = your (informal); உங்களோட (ungaloda) = your (plural or respectful).",
+        "அவனோட (avanoda) his, அவரோட (avaroda) his/her (respect), அவளோட (avaloda) her, அவங்களோட (avangaloda) their.",
+        "For \"it\": அதோட (adhoda) = its."
+      ],
+      "vocab": [
+        {
+          "native": "என்னோட",
+          "roman": "ennoda",
+          "english": "my",
+          "note": "short form என் (en)"
+        },
+        {
+          "native": "உன்னோட",
+          "roman": "unnoda",
+          "english": "your (informal)"
+        },
+        {
+          "native": "உங்களோட",
+          "roman": "ungaloda",
+          "english": "your (plural / respectful)"
+        },
+        {
+          "native": "அவனோட",
+          "roman": "avanoda",
+          "english": "his"
+        },
+        {
+          "native": "அவரோட",
+          "roman": "avaroda",
+          "english": "his / her (respectful)"
+        },
+        {
+          "native": "அவளோட",
+          "roman": "avaloda",
+          "english": "her"
+        },
+        {
+          "native": "அவங்களோட",
+          "roman": "avangaloda",
+          "english": "their / his-her (respectful)"
+        },
+        {
+          "native": "அதோட",
+          "roman": "adhoda",
+          "english": "its"
+        },
+        {
+          "native": "பேனா",
+          "roman": "pena",
+          "english": "pen"
+        },
+        {
+          "native": "புத்தகம்",
+          "roman": "puththagam",
+          "english": "book"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Revision: \"about\" statements and their negatives",
+      "startSec": 153,
+      "recap": [
+        "With non-action verbs (like, know, understand, need) the person takes -ukku / -akku: எனக்கு (enakku) = to me.",
+        "எனக்கு, உனக்கு (unakku), உங்களுக்கு (ungalukku), அவனுக்கு (avanukku), ராஜுவுக்கு (Raajuvukku).",
+        "புடிக்கும் (pudikkum) = like → புடிக்காது (pudikkaadhu) = don't like.",
+        "தெரியும் (theriyum) = know → தெரியாது (theriyaadhu) = don't know: எனக்கு தமிழ் தெரியும்.",
+        "புரியும் (puriyum) = understand → புரியாது (puriyaadhu) = don't understand.",
+        "வேணும் (venum) = want/need → வேணாம் (venaam) = don't want: எனக்கு காபி வேணும் / வேணாம்.",
+        "Pattern: the negative of -um verbs ends in -aadhu (pudikkaadhu, theriyaadhu, puriyaadhu); venum is the exception (venaam)."
+      ],
+      "vocab": [
+        {
+          "native": "எனக்கு",
+          "roman": "enakku",
+          "english": "to me / for me"
+        },
+        {
+          "native": "உனக்கு",
+          "roman": "unakku",
+          "english": "to you (informal)"
+        },
+        {
+          "native": "உங்களுக்கு",
+          "roman": "ungalukku",
+          "english": "to you (plural / respectful)"
+        },
+        {
+          "native": "அவனுக்கு",
+          "roman": "avanukku",
+          "english": "to him"
+        },
+        {
+          "native": "ராஜுவுக்கு",
+          "roman": "Raajuvukku",
+          "english": "to Raju"
+        },
+        {
+          "native": "புடிக்கும்",
+          "roman": "pudikkum",
+          "english": "like(s)",
+          "note": "written பிடிக்கும் (pidikkum)"
+        },
+        {
+          "native": "புடிக்காது",
+          "roman": "pudikkaadhu",
+          "english": "don't like",
+          "note": "written பிடிக்காது (pidikkaadhu)"
+        },
+        {
+          "native": "தெரியும்",
+          "roman": "theriyum",
+          "english": "know(s)"
+        },
+        {
+          "native": "தெரியாது",
+          "roman": "theriyaadhu",
+          "english": "don't know"
+        },
+        {
+          "native": "புரியும்",
+          "roman": "puriyum",
+          "english": "understand(s)"
+        },
+        {
+          "native": "புரியாது",
+          "roman": "puriyaadhu",
+          "english": "don't understand"
+        },
+        {
+          "native": "வேணும்",
+          "roman": "venum",
+          "english": "want / need",
+          "note": "written வேண்டும் (vendum)"
+        },
+        {
+          "native": "வேணாம்",
+          "roman": "venaam",
+          "english": "don't want",
+          "note": "written வேண்டாம் (vendaam)"
+        },
+        {
+          "native": "காபி",
+          "roman": "kaapi",
+          "english": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Revision: action statements – present tense conjugation",
+      "startSec": 242,
+      "recap": [
+        "A conjugated verb = verb stem + tense marker + subject marker.",
+        "படிக்கிறேன் (padikkiren) = padi (read/study) + -kkir- (present tense) + -en (I).",
+        "நான் படிக்கிறேன் (naan padikkiren), நாங்க/நாம படிக்கிறோம் (naanga/naama padikkirom).",
+        "நீ படிக்கிற (nee padikkira), நீங்க படிக்கிறீங்க (neenga padikkireenga).",
+        "அவன் படிக்கிறான் (avan padikkiraan), அவர் படிக்கிறார் (avar padikkiraar), அவ படிக்கிறா (ava padikkiraa), அவங்க படிக்கிறாங்க (avanga padikkiraanga).",
+        "அது: formal படிக்கிறது (padikkiradhu) becomes spoken படிக்குது (padikkudhu).",
+        "Same pattern for இரு (iru): இருக்கேன், இருக்கோம், இருக்க, இருக்கீங்க, இருக்கான், இருக்கார்…",
+        "Practise the same endings on நட (nada, walk). So far only the present-tense marker -kkir- has been taught."
+      ],
+      "vocab": [
+        {
+          "native": "படி",
+          "roman": "padi",
+          "english": "read / study (base verb)"
+        },
+        {
+          "native": "படிக்கிறேன்",
+          "roman": "padikkiren",
+          "english": "I read / am studying"
+        },
+        {
+          "native": "படிக்கிறோம்",
+          "roman": "padikkirom",
+          "english": "we read / are studying"
+        },
+        {
+          "native": "படிக்கிற",
+          "roman": "padikkira",
+          "english": "you read (informal)",
+          "note": "நீ படிக்கிற"
+        },
+        {
+          "native": "படிக்கிறீங்க",
+          "roman": "padikkireenga",
+          "english": "you read (plural / respectful)"
+        },
+        {
+          "native": "படிக்கிறான்",
+          "roman": "padikkiraan",
+          "english": "he reads"
+        },
+        {
+          "native": "படிக்கிறார்",
+          "roman": "padikkiraar",
+          "english": "he/she reads (respectful)"
+        },
+        {
+          "native": "படிக்கிறா",
+          "roman": "padikkiraa",
+          "english": "she reads",
+          "note": "formal படிக்கிறாள் (padikkiraal)"
+        },
+        {
+          "native": "படிக்கிறாங்க",
+          "roman": "padikkiraanga",
+          "english": "they read"
+        },
+        {
+          "native": "படிக்குது",
+          "roman": "padikkudhu",
+          "english": "it reads",
+          "note": "spoken short form of படிக்கிறது (padikkiradhu)"
+        },
+        {
+          "native": "நாங்க",
+          "roman": "naanga",
+          "english": "we (excluding listener)"
+        },
+        {
+          "native": "நாம",
+          "roman": "naama",
+          "english": "we (including listener)"
+        },
+        {
+          "native": "நட",
+          "roman": "nada",
+          "english": "walk (base verb)"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Greeting with Vanakkam",
+      "startSec": 514,
+      "recap": [
+        "வணக்கம் (vanakkam) is the Tamil greeting.",
+        "It works at any time of day — morning, evening or night.",
+        "It is said with palms joined together."
+      ],
+      "vocab": [
+        {
+          "native": "வணக்கம்",
+          "roman": "vanakkam",
+          "english": "hello / greetings (any time of day)"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Family: parents and children",
+      "startSec": 570,
+      "recap": [
+        "குடும்பம் (kudumbam) = family; உறவுகள் (uravugal) = relations; குடும்ப உறவுகள் (kudumba uravugal) = family relations.",
+        "அப்பா (appa) = father: இவர் என் அப்பா (ivar en appa) = He is my father.",
+        "அம்மா (amma) = mother: இவங்க என் அம்மா (ivanga en amma) = She is my mother.",
+        "Son: மகன் (magan) is formal; colloquially பையன் (paiyan, also \"boy\"): இவன் என் பையன்.",
+        "Daughter: மகள் (magal) is formal; colloquially பொண்ணு (ponnu, also \"girl\"): இவ என் பொண்ணு.",
+        "In speech இவள் (ival) drops the final -l → இவ (iva).",
+        "Use respectful இவர் / இவங்க for elders, இவன் / இவ for children."
+      ],
+      "vocab": [
+        {
+          "native": "குடும்பம்",
+          "roman": "kudumbam",
+          "english": "family"
+        },
+        {
+          "native": "உறவுகள்",
+          "roman": "uravugal",
+          "english": "relations"
+        },
+        {
+          "native": "குடும்ப உறவுகள்",
+          "roman": "kudumba uravugal",
+          "english": "family relations"
+        },
+        {
+          "native": "அப்பா",
+          "roman": "appa",
+          "english": "father"
+        },
+        {
+          "native": "அம்மா",
+          "roman": "amma",
+          "english": "mother"
+        },
+        {
+          "native": "மகன்",
+          "roman": "magan",
+          "english": "son",
+          "note": "formal"
+        },
+        {
+          "native": "பையன்",
+          "roman": "paiyan",
+          "english": "son / boy",
+          "note": "colloquial"
+        },
+        {
+          "native": "மகள்",
+          "roman": "magal",
+          "english": "daughter",
+          "note": "formal"
+        },
+        {
+          "native": "பொண்ணு",
+          "roman": "ponnu",
+          "english": "daughter / girl",
+          "note": "colloquial"
+        },
+        {
+          "native": "இவர்",
+          "roman": "ivar",
+          "english": "he/she (here, respectful)"
+        },
+        {
+          "native": "இவங்க",
+          "roman": "ivanga",
+          "english": "she/he (here, respectful); these people"
+        },
+        {
+          "native": "இவன்",
+          "roman": "ivan",
+          "english": "he (here, informal)"
+        },
+        {
+          "native": "இவ",
+          "roman": "iva",
+          "english": "she (here, informal)",
+          "note": "spoken form of இவள் (ival)"
+        },
+        {
+          "native": "என்",
+          "roman": "en",
+          "english": "my",
+          "note": "same as என்னோட (ennoda)"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Family: siblings and grandparents",
+      "startSec": 690,
+      "recap": [
+        "அண்ணன் / அண்ணா (annan / anna) = elder brother; தம்பி (thambi) = younger brother.",
+        "அக்கா (akka) = elder sister: இவங்க என் அக்கா. தங்கச்சி (thangachi) = younger sister: இவ என் தங்கச்சி.",
+        "Elder siblings get respectful இவங்க/இவர்; younger ones get இவன்/இவ.",
+        "தாத்தா (thaatha) = grandfather; பாட்டி (paatti) = grandmother.",
+        "என் and என்னோட are interchangeable: இவர் என் தாத்தா = இவர் என்னோட தாத்தா.",
+        "Other words for grandmother: ஆயா (aaya), ஆச்சி (aachi), அம்மாச்சி (ammachi), அப்பத்தா (appatha), அம்மம்மா (ammamma), அம்மாயி (ammaayi).",
+        "பேரன் (peran) = grandson."
+      ],
+      "vocab": [
+        {
+          "native": "அண்ணன்",
+          "roman": "annan",
+          "english": "elder brother",
+          "note": "அண்ணா (anna) when addressing"
+        },
+        {
+          "native": "அண்ணா",
+          "roman": "anna",
+          "english": "elder brother (form of address)"
+        },
+        {
+          "native": "தம்பி",
+          "roman": "thambi",
+          "english": "younger brother"
+        },
+        {
+          "native": "அக்கா",
+          "roman": "akka",
+          "english": "elder sister"
+        },
+        {
+          "native": "தங்கச்சி",
+          "roman": "thangachi",
+          "english": "younger sister"
+        },
+        {
+          "native": "தாத்தா",
+          "roman": "thaatha",
+          "english": "grandfather"
+        },
+        {
+          "native": "பாட்டி",
+          "roman": "paatti",
+          "english": "grandmother"
+        },
+        {
+          "native": "ஆயா",
+          "roman": "aaya",
+          "english": "grandmother (regional)"
+        },
+        {
+          "native": "ஆச்சி",
+          "roman": "aachi",
+          "english": "grandmother (regional)"
+        },
+        {
+          "native": "அம்மாச்சி",
+          "roman": "ammachi",
+          "english": "grandmother (regional)"
+        },
+        {
+          "native": "அப்பத்தா",
+          "roman": "appatha",
+          "english": "grandmother (father's mother, regional)"
+        },
+        {
+          "native": "அம்மம்மா",
+          "roman": "ammamma",
+          "english": "grandmother (mother's mother, regional)"
+        },
+        {
+          "native": "அம்மாயி",
+          "roman": "ammaayi",
+          "english": "grandmother (regional)"
+        },
+        {
+          "native": "பேரன்",
+          "roman": "peran",
+          "english": "grandson"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Relatives on mother's side",
+      "startSec": 821,
+      "recap": [
+        "அம்மாவோட (ammavoda) = mother's (amma + -oda).",
+        "Mother's brother, elder or younger, = மாமா (maama); his wife = மாமி (maami).",
+        "பெரிய (periya) = big, சின்ன (chinna) = small.",
+        "Mother's elder sister = பெரியம்மா (periyamma, \"big mother\"); her husband = பெரியப்பா (periyappa).",
+        "Mother's younger sister = சின்னம்மா (chinnamma, \"small mother\").",
+        "Her husband is சித்தப்பா (chittappa) — not \"chinnappa\"."
+      ],
+      "vocab": [
+        {
+          "native": "அம்மாவோட",
+          "roman": "ammavoda",
+          "english": "mother's"
+        },
+        {
+          "native": "மாமா",
+          "roman": "maama",
+          "english": "uncle: mother's brother"
+        },
+        {
+          "native": "மாமி",
+          "roman": "maami",
+          "english": "aunt: wife of maama"
+        },
+        {
+          "native": "பெரிய",
+          "roman": "periya",
+          "english": "big / elder"
+        },
+        {
+          "native": "சின்ன",
+          "roman": "chinna",
+          "english": "small / younger"
+        },
+        {
+          "native": "பெரியம்மா",
+          "roman": "periyamma",
+          "english": "aunt: mother's elder sister"
+        },
+        {
+          "native": "பெரியப்பா",
+          "roman": "periyappa",
+          "english": "uncle: husband of periyamma"
+        },
+        {
+          "native": "சின்னம்மா",
+          "roman": "chinnamma",
+          "english": "aunt: mother's younger sister",
+          "note": "also சித்தி (chitthi)"
+        },
+        {
+          "native": "சித்தப்பா",
+          "roman": "chittappa",
+          "english": "uncle: husband of chinnamma"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Relatives on father's side",
+      "startSec": 933,
+      "recap": [
+        "அப்பாவோட (appavoda) = father's.",
+        "Father's sister, elder or younger, = அத்தை (athai); her husband = மாமா (maama).",
+        "Father's elder brother = பெரியப்பா (periyappa); his wife = பெரியம்மா (periyamma).",
+        "Father's younger brother = சித்தப்பா (chittappa); his wife = சின்னம்மா (chinnamma).",
+        "So periyappa/periyamma and chittappa/chinnamma are the same words on both sides of the family."
+      ],
+      "vocab": [
+        {
+          "native": "அப்பாவோட",
+          "roman": "appavoda",
+          "english": "father's"
+        },
+        {
+          "native": "அத்தை",
+          "roman": "athai",
+          "english": "aunt: father's sister"
+        },
+        {
+          "native": "மாமா",
+          "roman": "maama",
+          "english": "uncle: husband of athai"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Spouse and in-laws",
+      "startSec": 992,
+      "recap": [
+        "கணவன் (kanavan) = husband; மனைவி (manaivi) = wife.",
+        "மருமகன் (marumagan) = son-in-law; மருமகள் (marumagal) = daughter-in-law.",
+        "Tip: maru- + magan/magal (son/daughter) gives the in-law words.",
+        "மச்சினன் (machinan) = brother-in-law; மச்சினி (machini) = sister-in-law.",
+        "More relation names are in the lesson's downloadable document."
+      ],
+      "vocab": [
+        {
+          "native": "கணவன்",
+          "roman": "kanavan",
+          "english": "husband"
+        },
+        {
+          "native": "மனைவி",
+          "roman": "manaivi",
+          "english": "wife"
+        },
+        {
+          "native": "மருமகன்",
+          "roman": "marumagan",
+          "english": "son-in-law"
+        },
+        {
+          "native": "மருமகள்",
+          "roman": "marumagal",
+          "english": "daughter-in-law"
+        },
+        {
+          "native": "மச்சினன்",
+          "roman": "machinan",
+          "english": "brother-in-law"
+        },
+        {
+          "native": "மச்சினி",
+          "roman": "machini",
+          "english": "sister-in-law"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "Question words",
+      "startSec": 1020,
+      "recap": [
+        "எப்படி (eppadi) how · யாரு (yaaru) who · எப்போ (eppo) when · எங்க (enga) where.",
+        "இவர் யாரு? (ivar yaaru?) = Who is he? → இவர் என் அப்பா. If he is far away: அவர் என் அப்பா.",
+        "எப்போ தமிழ் class? / தமிழ் class எத்தனை மணிக்கு? (ethana manikku) = at what time? → ஆறு மணிக்கு (aaru manikku) = at six.",
+        "எங்க தமிழ் class? → ஆன்லைன்ல (onlinela); -ல (-la) = in / at.",
+        "Which: எந்த (endha) before a noun — எந்த பேனா? (endha pena?); எது (edhu) on its own — உன் வீடு எது? (un veedu edhu?).",
+        "Why: ஏன் (yen) — ஏன் அப்படி சொன்ன? (yen appadi sonna?) = Why did you say that?",
+        "எதுக்கு (edhukku) = for what, used like \"why\": எதுக்கு இப்படி சொன்ன?",
+        "What: என்ன (enna) — இது என்ன? (idhu enna?) = What is this?",
+        "Where are you? நீ எங்க இருக்க? (nee enga irukka?) / நீங்க எங்க இருக்கீங்க?",
+        "நீ எப்போ வந்த? (nee eppo vandha?) = When did you come? (வா vaa = come; வந்த = past, covered later)."
+      ],
+      "vocab": [
+        {
+          "native": "யாரு",
+          "roman": "yaaru",
+          "english": "who",
+          "note": "written யார் (yaar)"
+        },
+        {
+          "native": "எப்போ",
+          "roman": "eppo",
+          "english": "when",
+          "note": "written எப்பொழுது (eppozhudhu)"
+        },
+        {
+          "native": "எங்க",
+          "roman": "enga",
+          "english": "where",
+          "note": "written எங்கே (enge)"
+        },
+        {
+          "native": "-ல",
+          "roman": "-la",
+          "english": "in / at (suffix)",
+          "note": "e.g. ஆன்லைன்ல (onlinela) = online"
+        },
+        {
+          "native": "எந்த",
+          "roman": "endha",
+          "english": "which (before a noun)"
+        },
+        {
+          "native": "எது",
+          "roman": "edhu",
+          "english": "which (one)"
+        },
+        {
+          "native": "ஏன்",
+          "roman": "yen",
+          "english": "why"
+        },
+        {
+          "native": "எதுக்கு",
+          "roman": "edhukku",
+          "english": "for what / why"
+        },
+        {
+          "native": "என்ன",
+          "roman": "enna",
+          "english": "what"
+        },
+        {
+          "native": "எத்தனை மணிக்கு",
+          "roman": "ethana manikku",
+          "english": "at what time"
+        },
+        {
+          "native": "இது",
+          "roman": "idhu",
+          "english": "this"
+        },
+        {
+          "native": "இடம்",
+          "roman": "idam",
+          "english": "place"
+        },
+        {
+          "native": "வீடு",
+          "roman": "veedu",
+          "english": "house"
+        },
+        {
+          "native": "இப்படி",
+          "roman": "ippadi",
+          "english": "like this / so"
+        },
+        {
+          "native": "அப்படி",
+          "roman": "appadi",
+          "english": "like that"
+        },
+        {
+          "native": "சொன்ன",
+          "roman": "sonna",
+          "english": "(you) said",
+          "note": "past tense, covered later"
+        },
+        {
+          "native": "வந்த",
+          "roman": "vandha",
+          "english": "(you) came",
+          "note": "from வா (vaa) = come"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "Numbers 1–20 and multiples of ten",
+      "startSec": 1294,
+      "recap": [
+        "1–5: ஒன்னு (onnu), ரெண்டு (rendu), மூணு (moonu), நாலு (naalu), அஞ்சு (anju).",
+        "6–10: ஆறு (aaru), ஏழு (ezhu), எட்டு (ettu), ஒம்பது (ombadhu), பத்து (patthu).",
+        "These are spoken forms; written ones differ (e.g. ஒன்று ondru, மூன்று moondru, ஐந்து aindhu).",
+        "11–18 add padhi- to the unit: பதினொன்னு (padhinonnu) 11, பதிமூணு (padhimoonu) 13 … பதினெட்டு (padhinettu) 18.",
+        "12 is irregular: பன்னெண்டு (pannendu). 19 is also different: பத்தொம்பது (patthombadhu).",
+        "20 = இருபது (irubadhu).",
+        "Tens: முப்பது (muppadhu) 30, நாப்பது (naappadhu) 40, அம்பது (ambadhu) 50, அறுபது (arubadhu) 60, எழுபது (ezhubadhu) 70, எம்பது (embadhu) 80, தொண்ணூறு (thonnooru) 90, நூறு (nooru) 100.",
+        "Homework: learn 1–10 and the tens; then every number up to 100 is easy."
+      ],
+      "vocab": [
+        {
+          "native": "ஒன்னு",
+          "roman": "onnu",
+          "english": "one",
+          "note": "written ஒன்று (ondru)"
+        },
+        {
+          "native": "ரெண்டு",
+          "roman": "rendu",
+          "english": "two",
+          "note": "written இரண்டு (irandu)"
+        },
+        {
+          "native": "மூணு",
+          "roman": "moonu",
+          "english": "three",
+          "note": "written மூன்று (moondru)"
+        },
+        {
+          "native": "நாலு",
+          "roman": "naalu",
+          "english": "four",
+          "note": "written நான்கு (naangu)"
+        },
+        {
+          "native": "அஞ்சு",
+          "roman": "anju",
+          "english": "five",
+          "note": "written ஐந்து (aindhu)"
+        },
+        {
+          "native": "ஆறு",
+          "roman": "aaru",
+          "english": "six"
+        },
+        {
+          "native": "ஏழு",
+          "roman": "ezhu",
+          "english": "seven"
+        },
+        {
+          "native": "எட்டு",
+          "roman": "ettu",
+          "english": "eight"
+        },
+        {
+          "native": "ஒம்பது",
+          "roman": "ombadhu",
+          "english": "nine",
+          "note": "written ஒன்பது (onbadhu)"
+        },
+        {
+          "native": "பத்து",
+          "roman": "patthu",
+          "english": "ten"
+        },
+        {
+          "native": "பதினொன்னு",
+          "roman": "padhinonnu",
+          "english": "eleven"
+        },
+        {
+          "native": "பன்னெண்டு",
+          "roman": "pannendu",
+          "english": "twelve",
+          "note": "written பன்னிரண்டு (pannirandu)"
+        },
+        {
+          "native": "பதிமூணு",
+          "roman": "padhimoonu",
+          "english": "thirteen"
+        },
+        {
+          "native": "பதினாலு",
+          "roman": "padhinaalu",
+          "english": "fourteen"
+        },
+        {
+          "native": "பதினஞ்சு",
+          "roman": "padhinanju",
+          "english": "fifteen"
+        },
+        {
+          "native": "பதினாறு",
+          "roman": "padhinaaru",
+          "english": "sixteen"
+        },
+        {
+          "native": "பதினேழு",
+          "roman": "padhinezhu",
+          "english": "seventeen"
+        },
+        {
+          "native": "பதினெட்டு",
+          "roman": "padhinettu",
+          "english": "eighteen"
+        },
+        {
+          "native": "பத்தொம்பது",
+          "roman": "patthombadhu",
+          "english": "nineteen"
+        },
+        {
+          "native": "இருபது",
+          "roman": "irubadhu",
+          "english": "twenty"
+        },
+        {
+          "native": "முப்பது",
+          "roman": "muppadhu",
+          "english": "thirty"
+        },
+        {
+          "native": "நாப்பது",
+          "roman": "naappadhu",
+          "english": "forty",
+          "note": "written நாற்பது (naarpadhu)"
+        },
+        {
+          "native": "அம்பது",
+          "roman": "ambadhu",
+          "english": "fifty",
+          "note": "written ஐம்பது (aimbadhu)"
+        },
+        {
+          "native": "அறுபது",
+          "roman": "arubadhu",
+          "english": "sixty"
+        },
+        {
+          "native": "எழுபது",
+          "roman": "ezhubadhu",
+          "english": "seventy"
+        },
+        {
+          "native": "எம்பது",
+          "roman": "embadhu",
+          "english": "eighty",
+          "note": "written எண்பது (enbadhu)"
+        },
+        {
+          "native": "தொண்ணூறு",
+          "roman": "thonnooru",
+          "english": "ninety"
+        },
+        {
+          "native": "நூறு",
+          "roman": "nooru",
+          "english": "hundred"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ta-l03-q001",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "What does this question mean?",
+      "promptNative": "நீங்க எப்படி இருக்கீங்க?",
+      "promptRoman": "neenga eppadi irukkeenga?",
+      "options": [
+        {
+          "text": "How are you?"
+        },
+        {
+          "text": "Where are you?"
+        },
+        {
+          "text": "Who are you?"
+        },
+        {
+          "text": "When did you come?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நீங்க எப்படி இருக்கீங்க? = How are you?",
+        "why": "எப்படி (eppadi) = how; இருக்கீங்க = (you) are.",
+        "remember": "eppadi = how — the opening line of every class."
+      }
+    },
+    {
+      "id": "ta-l03-q002",
+      "sectionId": "s1",
+      "type": "usage",
+      "prompt": "Someone asks \"neenga eppadi irukkeenga?\". What is the natural reply \"I am fine\"?",
+      "options": [
+        {
+          "text": "நீங்க நல்லா இருக்கீங்க",
+          "roman": "neenga nallaa irukkeenga"
+        },
+        {
+          "text": "நான் நல்லா படிக்கிறேன்",
+          "roman": "naan nallaa padikkiren"
+        },
+        {
+          "text": "நான் நல்லா இருக்கேன்",
+          "roman": "naan nallaa irukken"
+        },
+        {
+          "text": "அவன் நல்லா இருக்கான்",
+          "roman": "avan nallaa irukkaan"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் நல்லா இருக்கேன் (naan nallaa irukken)",
+        "why": "Subject naan + verb ending -en; nallaa = well.",
+        "remember": "naan … -en: \"I\" always ends in -en."
+      }
+    },
+    {
+      "id": "ta-l03-q003",
+      "sectionId": "s1",
+      "type": "grammar",
+      "prompt": "In \"irukkeenga\", which part marks the subject \"you (plural/respectful)\"?",
+      "options": [
+        {
+          "text": "-en"
+        },
+        {
+          "text": "-eenga"
+        },
+        {
+          "text": "-kkir-"
+        },
+        {
+          "text": "iru"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "-eenga (-ீங்க) = subject marker for neenga",
+        "why": "iru is the stem and -en is for naan; -eenga goes with neenga.",
+        "remember": "neenga ↔ -eenga: the endings rhyme with the pronoun."
+      }
+    },
+    {
+      "id": "ta-l03-q004",
+      "sectionId": "s1",
+      "type": "grammar",
+      "prompt": "\"Irukkiren\" is the full form. What do people actually say?",
+      "options": [
+        {
+          "text": "இருக்கான்",
+          "roman": "irukkaan"
+        },
+        {
+          "text": "இருக்கீங்க",
+          "roman": "irukkeenga"
+        },
+        {
+          "text": "இருக்கிற",
+          "roman": "irukkira"
+        },
+        {
+          "text": "இருக்கேன்",
+          "roman": "irukken"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இருக்கேன் (irukken) = I am (spoken)",
+        "why": "Spoken Tamil drops the -kkir- syllable: irukkiren → irukken.",
+        "remember": "Speech shortens: iru-kkir-en → iru-kk-en."
+      }
+    },
+    {
+      "id": "ta-l03-q005",
+      "sectionId": "s1",
+      "type": "vocab",
+      "prompt": "What is the base verb meaning \"to be\"?",
+      "options": [
+        {
+          "text": "படி",
+          "roman": "padi"
+        },
+        {
+          "text": "நட",
+          "roman": "nada"
+        },
+        {
+          "text": "வா",
+          "roman": "vaa"
+        },
+        {
+          "text": "இரு",
+          "roman": "iru"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இரு (iru) = to be",
+        "why": "padi = read, nada = walk, vaa = come.",
+        "remember": "iru → irukken \"I am\"."
+      }
+    },
+    {
+      "id": "ta-l03-q006",
+      "sectionId": "s2",
+      "type": "grammar",
+      "prompt": "Which suffix makes belonging statements (my, your, his…)?",
+      "options": [
+        {
+          "text": "-ukku"
+        },
+        {
+          "text": "-oda"
+        },
+        {
+          "text": "-la"
+        },
+        {
+          "text": "-kkir-"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "-oda: ennoda = my",
+        "why": "-ukku is for \"about\" statements, -la means in/at, -kkir- is the present tense.",
+        "remember": "Belonging = -oda: enn-oda, unn-oda, avan-oda."
+      }
+    },
+    {
+      "id": "ta-l03-q007",
+      "sectionId": "s2",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"my book\"?",
+      "options": [
+        {
+          "text": "என்னோட புத்தகம்",
+          "roman": "ennoda puththagam"
+        },
+        {
+          "text": "எனக்கு புத்தகம்",
+          "roman": "enakku puththagam"
+        },
+        {
+          "text": "உன்னோட புத்தகம்",
+          "roman": "unnoda puththagam"
+        },
+        {
+          "text": "அவனோட புத்தகம்",
+          "roman": "avanoda puththagam"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "என்னோட புத்தகம் (ennoda puththagam)",
+        "why": "ennoda = my (belonging); enakku means \"to me\".",
+        "remember": "my → ennoda."
+      }
+    },
+    {
+      "id": "ta-l03-q008",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "Which word means \"your\" when speaking respectfully or to several people?",
+      "options": [
+        {
+          "text": "உன்னோட",
+          "roman": "unnoda"
+        },
+        {
+          "text": "அவளோட",
+          "roman": "avaloda"
+        },
+        {
+          "text": "உங்களோட",
+          "roman": "ungaloda"
+        },
+        {
+          "text": "என்னோட",
+          "roman": "ennoda"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "உங்களோட (ungaloda) = your (plural/respect)",
+        "why": "unnoda is the informal \"your\".",
+        "remember": "ungal = you (respect) + oda."
+      }
+    },
+    {
+      "id": "ta-l03-q009",
+      "sectionId": "s2",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "உன்னோட பேனா",
+      "promptRoman": "unnoda pena",
+      "options": [
+        {
+          "text": "my pen"
+        },
+        {
+          "text": "your pen (informal)"
+        },
+        {
+          "text": "his pen"
+        },
+        {
+          "text": "their pen"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உன்னோட பேனா = your pen (informal)",
+        "why": "un + oda = your (to a friend/younger person); pena = pen.",
+        "remember": "un → unnoda (informal you)."
+      }
+    },
+    {
+      "id": "ta-l03-q010",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What does \"avaloda\" mean?",
+      "options": [
+        {
+          "text": "his"
+        },
+        {
+          "text": "their"
+        },
+        {
+          "text": "its"
+        },
+        {
+          "text": "her"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அவளோட (avaloda) = her",
+        "why": "aval = she + oda; avanoda = his, adhoda = its.",
+        "remember": "aval (she) → avaloda (her)."
+      }
+    },
+    {
+      "id": "ta-l03-q011",
+      "sectionId": "s2",
+      "type": "fill-blank",
+      "prompt": "Complete \"their Tamil class\":",
+      "promptNative": "___ தமிழ் class",
+      "promptRoman": "___ Tamil class",
+      "options": [
+        {
+          "text": "அவரோட",
+          "roman": "avaroda"
+        },
+        {
+          "text": "அதோட",
+          "roman": "adhoda"
+        },
+        {
+          "text": "அவங்களோட",
+          "roman": "avangaloda"
+        },
+        {
+          "text": "உன்னோட",
+          "roman": "unnoda"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அவங்களோட தமிழ் class = their Tamil class",
+        "why": "avanga = they → avangaloda = their.",
+        "remember": "They → avanga → avangaloda."
+      }
+    },
+    {
+      "id": "ta-l03-q012",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What do \"avaroda\" and \"adhoda\" mean?",
+      "options": [
+        {
+          "text": "his/her (respectful) and its"
+        },
+        {
+          "text": "his and her"
+        },
+        {
+          "text": "my and your"
+        },
+        {
+          "text": "their and our"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவரோட = his/her (respect); அதோட = its",
+        "why": "avar is the respectful he/she; adhu = it.",
+        "remember": "avar → avaroda; adhu → adhoda."
+      }
+    },
+    {
+      "id": "ta-l03-q013",
+      "sectionId": "s3",
+      "type": "grammar",
+      "prompt": "Which kind of verb takes the -ukku form of the person (enakku, unakku)?",
+      "options": [
+        {
+          "text": "Action verbs like read and walk"
+        },
+        {
+          "text": "Only past-tense verbs"
+        },
+        {
+          "text": "Non-action verbs like like, know, need"
+        },
+        {
+          "text": "Belonging statements"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "-ukku is used with non-action verbs: enakku pudikkum",
+        "why": "Action verbs conjugate with subject markers instead (naan padikkiren).",
+        "remember": "Feelings/states → \"to me\": enakku …"
+      }
+    },
+    {
+      "id": "ta-l03-q014",
+      "sectionId": "s3",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"I like (it)\"?",
+      "options": [
+        {
+          "text": "எனக்கு புடிக்கும்",
+          "roman": "enakku pudikkum"
+        },
+        {
+          "text": "என்னோட புடிக்கும்",
+          "roman": "ennoda pudikkum"
+        },
+        {
+          "text": "நான் புடிக்கிறேன்",
+          "roman": "naan pudikkiren"
+        },
+        {
+          "text": "எனக்கு புடிக்காது",
+          "roman": "enakku pudikkaadhu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "எனக்கு புடிக்கும் (enakku pudikkum)",
+        "why": "\"Like\" is a non-action verb, so it uses enakku, not naan.",
+        "remember": "Literally \"to me it is liked\"."
+      }
+    },
+    {
+      "id": "ta-l03-q015",
+      "sectionId": "s3",
+      "type": "meaning",
+      "prompt": "What does \"pudikkaadhu\" mean?",
+      "options": [
+        {
+          "text": "like"
+        },
+        {
+          "text": "don't know"
+        },
+        {
+          "text": "don't want"
+        },
+        {
+          "text": "don't like"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "புடிக்காது (pudikkaadhu) = don't like",
+        "why": "-aadhu turns pudikkum into its negative.",
+        "remember": "-um = yes, -aadhu = no."
+      }
+    },
+    {
+      "id": "ta-l03-q016",
+      "sectionId": "s3",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "எனக்கு தமிழ் தெரியாது",
+      "promptRoman": "enakku Tamil theriyaadhu",
+      "options": [
+        {
+          "text": "I know Tamil."
+        },
+        {
+          "text": "I don't know Tamil."
+        },
+        {
+          "text": "I don't understand Tamil."
+        },
+        {
+          "text": "I like Tamil."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எனக்கு தமிழ் தெரியாது = I don't know Tamil",
+        "why": "theriyum = know; theriyaadhu = don't know.",
+        "remember": "theri- = know."
+      }
+    },
+    {
+      "id": "ta-l03-q017",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "Which word means \"understand\"?",
+      "options": [
+        {
+          "text": "புரியும்",
+          "roman": "puriyum"
+        },
+        {
+          "text": "தெரியும்",
+          "roman": "theriyum"
+        },
+        {
+          "text": "புடிக்கும்",
+          "roman": "pudikkum"
+        },
+        {
+          "text": "வேணும்",
+          "roman": "venum"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "புரியும் (puriyum) = understand",
+        "why": "theriyum = know, pudikkum = like, venum = want.",
+        "remember": "puri- = understand (enakku Tamil puriyum)."
+      }
+    },
+    {
+      "id": "ta-l03-q018",
+      "sectionId": "s3",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"I can't understand Tamil\"?",
+      "options": [
+        {
+          "text": "எனக்கு தமிழ் தெரியாது",
+          "roman": "enakku Tamil theriyaadhu"
+        },
+        {
+          "text": "எனக்கு தமிழ் புரியும்",
+          "roman": "enakku Tamil puriyum"
+        },
+        {
+          "text": "எனக்கு தமிழ் புரியாது",
+          "roman": "enakku Tamil puriyaadhu"
+        },
+        {
+          "text": "எனக்கு தமிழ் புடிக்காது",
+          "roman": "enakku Tamil pudikkaadhu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "எனக்கு தமிழ் புரியாது",
+        "why": "puri- = understand; -aadhu = negative.",
+        "remember": "puriyum ↔ puriyaadhu."
+      }
+    },
+    {
+      "id": "ta-l03-q019",
+      "sectionId": "s3",
+      "type": "fill-blank",
+      "prompt": "\"I want coffee\":",
+      "promptNative": "எனக்கு காபி ___",
+      "promptRoman": "enakku kaapi ___",
+      "options": [
+        {
+          "text": "வேணாம்",
+          "roman": "venaam"
+        },
+        {
+          "text": "வேணும்",
+          "roman": "venum"
+        },
+        {
+          "text": "புரியும்",
+          "roman": "puriyum"
+        },
+        {
+          "text": "தெரியும்",
+          "roman": "theriyum"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எனக்கு காபி வேணும் = I want coffee",
+        "why": "venum = want; venaam = don't want.",
+        "remember": "venum (want) / venaam (no thanks)."
+      }
+    },
+    {
+      "id": "ta-l03-q020",
+      "sectionId": "s3",
+      "type": "grammar",
+      "prompt": "What is the negative of \"venum\" (want)?",
+      "options": [
+        {
+          "text": "வேணாது",
+          "roman": "venaadhu"
+        },
+        {
+          "text": "வேணுமா",
+          "roman": "venumaa"
+        },
+        {
+          "text": "வேண்டி",
+          "roman": "vendi"
+        },
+        {
+          "text": "வேணாம்",
+          "roman": "venaam"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "வேணாம் (venaam) = don't want",
+        "why": "Unlike the other -um verbs it does not take -aadhu.",
+        "remember": "venum → venaam, the odd one out."
+      }
+    },
+    {
+      "id": "ta-l03-q021",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "How do you say \"to you\" respectfully, as in \"you like it\" (… pudikkum)?",
+      "options": [
+        {
+          "text": "உனக்கு",
+          "roman": "unakku"
+        },
+        {
+          "text": "உங்களோட",
+          "roman": "ungaloda"
+        },
+        {
+          "text": "அவனுக்கு",
+          "roman": "avanukku"
+        },
+        {
+          "text": "உங்களுக்கு",
+          "roman": "ungalukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உங்களுக்கு புடிக்கும் = you (respect) like it",
+        "why": "unakku is informal; ungaloda means \"your\".",
+        "remember": "ungal + ukku = ungalukku."
+      }
+    },
+    {
+      "id": "ta-l03-q022",
+      "sectionId": "s3",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "ராஜுவுக்கு புடிக்கும்",
+      "promptRoman": "Raajuvukku pudikkum",
+      "options": [
+        {
+          "text": "Raju doesn't like it."
+        },
+        {
+          "text": "Raju likes it."
+        },
+        {
+          "text": "Raju knows it."
+        },
+        {
+          "text": "It is Raju's."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "ராஜுவுக்கு புடிக்கும் = Raju likes it",
+        "why": "Names take -ukku too: Raaju + vukku.",
+        "remember": "Any person + ukku + pudikkum = \"… likes\"."
+      }
+    },
+    {
+      "id": "ta-l03-q023",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "What are the three parts of a conjugated Tamil verb, in order?",
+      "options": [
+        {
+          "text": "stem + tense marker + subject marker"
+        },
+        {
+          "text": "subject marker + stem + tense marker"
+        },
+        {
+          "text": "tense marker + stem + subject marker"
+        },
+        {
+          "text": "stem + subject marker + tense marker"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "stem + tense + subject: padi + kkir + en",
+        "why": "The subject marker always comes last.",
+        "remember": "Root → time → person."
+      }
+    },
+    {
+      "id": "ta-l03-q024",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "In \"padikkiren\", what is -kkir-?",
+      "options": [
+        {
+          "text": "the subject marker for \"I\""
+        },
+        {
+          "text": "the verb stem"
+        },
+        {
+          "text": "the present-tense marker"
+        },
+        {
+          "text": "the past-tense marker"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "-kkir- = present tense marker",
+        "why": "padi is the stem and -en is the subject marker.",
+        "remember": "kir = now."
+      }
+    },
+    {
+      "id": "ta-l03-q025",
+      "sectionId": "s4",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"We are studying\" (as taught)?",
+      "options": [
+        {
+          "text": "நாங்க படிக்கிறாங்க",
+          "roman": "naanga padikkiraanga"
+        },
+        {
+          "text": "நாங்க படிக்கிறோம்",
+          "roman": "naanga padikkirom"
+        },
+        {
+          "text": "நான் படிக்கிறேன்",
+          "roman": "naan padikkiren"
+        },
+        {
+          "text": "நீங்க படிக்கிறீங்க",
+          "roman": "neenga padikkireenga"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நாங்க படிக்கிறோம் (naanga padikkirom)",
+        "why": "-om is the \"we\" marker; -aanga is \"they\".",
+        "remember": "we → -om."
+      }
+    },
+    {
+      "id": "ta-l03-q026",
+      "sectionId": "s4",
+      "type": "fill-blank",
+      "prompt": "Complete:",
+      "promptNative": "நீ ___",
+      "promptRoman": "nee ___",
+      "options": [
+        {
+          "text": "படிக்கிறீங்க",
+          "roman": "padikkireenga"
+        },
+        {
+          "text": "படிக்கிறான்",
+          "roman": "padikkiraan"
+        },
+        {
+          "text": "படிக்கிறேன்",
+          "roman": "padikkiren"
+        },
+        {
+          "text": "படிக்கிற",
+          "roman": "padikkira"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நீ படிக்கிற (nee padikkira) = you read (informal)",
+        "why": "nee takes -a; -eenga goes with neenga.",
+        "remember": "nee → -a, neenga → -eenga."
+      }
+    },
+    {
+      "id": "ta-l03-q027",
+      "sectionId": "s4",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "அவர் படிக்கிறார்",
+      "promptRoman": "avar padikkiraar",
+      "options": [
+        {
+          "text": "He (informal) is reading."
+        },
+        {
+          "text": "They are reading."
+        },
+        {
+          "text": "He/She (respectful) is reading."
+        },
+        {
+          "text": "It is reading."
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அவர் படிக்கிறார் = he/she (respect) reads",
+        "why": "-aar matches respectful avar; -aan is informal he.",
+        "remember": "avar ↔ -aar."
+      }
+    },
+    {
+      "id": "ta-l03-q028",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "Which form goes with \"ava\" (she)?",
+      "options": [
+        {
+          "text": "படிக்கிறா",
+          "roman": "padikkiraa"
+        },
+        {
+          "text": "படிக்கிறான்",
+          "roman": "padikkiraan"
+        },
+        {
+          "text": "படிக்கிறார்",
+          "roman": "padikkiraar"
+        },
+        {
+          "text": "படிக்குது",
+          "roman": "padikkudhu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவ படிக்கிறா (ava padikkiraa) = she reads",
+        "why": "Formal padikkiraal; spoken drops the -l, just like aval → ava.",
+        "remember": "she → -aa(l)."
+      }
+    },
+    {
+      "id": "ta-l03-q029",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "Formal \"padikkiradhu\" (it reads) becomes what in spoken Tamil?",
+      "options": [
+        {
+          "text": "படிக்கிறோம்",
+          "roman": "padikkirom"
+        },
+        {
+          "text": "படிக்கிறா",
+          "roman": "padikkiraa"
+        },
+        {
+          "text": "படிக்குது",
+          "roman": "padikkudhu"
+        },
+        {
+          "text": "படிக்கிற",
+          "roman": "padikkira"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "படிக்குது (padikkudhu)",
+        "why": "Spoken Tamil shortens -kkiradhu to -kkudhu.",
+        "remember": "adhu padikkudhu — \"it\" ends in -udhu."
+      }
+    },
+    {
+      "id": "ta-l03-q030",
+      "sectionId": "s4",
+      "type": "usage",
+      "prompt": "Which sentence correctly says \"They are studying\"?",
+      "options": [
+        {
+          "text": "அவங்க படிக்கிறாங்க",
+          "roman": "avanga padikkiraanga"
+        },
+        {
+          "text": "அவங்க படிக்கிறான்",
+          "roman": "avanga padikkiraan"
+        },
+        {
+          "text": "அவன் படிக்கிறாங்க",
+          "roman": "avan padikkiraanga"
+        },
+        {
+          "text": "அவங்க படிக்கிறோம்",
+          "roman": "avanga padikkirom"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவங்க படிக்கிறாங்க",
+        "why": "avanga needs the -aanga ending.",
+        "remember": "avanga ↔ -aanga."
+      }
+    },
+    {
+      "id": "ta-l03-q031",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "What does the base verb \"nada\", given for self-practice, mean?",
+      "options": [
+        {
+          "text": "read"
+        },
+        {
+          "text": "come"
+        },
+        {
+          "text": "be"
+        },
+        {
+          "text": "walk"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நட (nada) = walk",
+        "why": "padi = read, vaa = come, iru = be.",
+        "remember": "nada → nadakkiren \"I walk\"."
+      }
+    },
+    {
+      "id": "ta-l03-q032",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "What is the difference between \"naanga\" and \"naama\" (we)?",
+      "options": [
+        {
+          "text": "naanga is formal, naama is written only"
+        },
+        {
+          "text": "naama includes the listener; naanga does not"
+        },
+        {
+          "text": "naama means \"they\""
+        },
+        {
+          "text": "There is no difference in meaning"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "naama = we including you; naanga = we, not you",
+        "why": "Both take -om: naanga/naama padikkirom.",
+        "remember": "naama = \"all of us here\"."
+      }
+    },
+    {
+      "id": "ta-l03-q033",
+      "sectionId": "s5",
+      "type": "vocab",
+      "prompt": "What is the standard Tamil greeting?",
+      "options": [
+        {
+          "text": "வணக்கம்",
+          "roman": "vanakkam"
+        },
+        {
+          "text": "எப்படி",
+          "roman": "eppadi"
+        },
+        {
+          "text": "குடும்பம்",
+          "roman": "kudumbam"
+        },
+        {
+          "text": "நல்லா",
+          "roman": "nallaa"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "வணக்கம் (vanakkam)",
+        "why": "It is the greeting taught here; eppadi means how.",
+        "remember": "Vanakkam + joined palms."
+      }
+    },
+    {
+      "id": "ta-l03-q034",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "When can you say \"vanakkam\"?",
+      "options": [
+        {
+          "text": "Only in the morning"
+        },
+        {
+          "text": "Only at night"
+        },
+        {
+          "text": "At any time of the day"
+        },
+        {
+          "text": "Only when leaving"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "Any time — morning, evening or night",
+        "why": "Unlike \"good morning\", vanakkam is not tied to a time.",
+        "remember": "One greeting, all day."
+      }
+    },
+    {
+      "id": "ta-l03-q035",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "What gesture goes with \"vanakkam\"?",
+      "options": [
+        {
+          "text": "A handshake"
+        },
+        {
+          "text": "Joining the palms together"
+        },
+        {
+          "text": "Waving one hand"
+        },
+        {
+          "text": "Bowing without the hands"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "Palms joined together",
+        "why": "The video says vanakkam is said with folded hands.",
+        "remember": "Say it and fold your hands."
+      }
+    },
+    {
+      "id": "ta-l03-q036",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "What is the Tamil word for \"family\"?",
+      "options": [
+        {
+          "text": "உறவுகள்",
+          "roman": "uravugal"
+        },
+        {
+          "text": "வீடு",
+          "roman": "veedu"
+        },
+        {
+          "text": "இடம்",
+          "roman": "idam"
+        },
+        {
+          "text": "குடும்பம்",
+          "roman": "kudumbam"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "குடும்பம் (kudumbam) = family",
+        "why": "uravugal = relations, veedu = house.",
+        "remember": "kudumbam → kudumba uravugal."
+      }
+    },
+    {
+      "id": "ta-l03-q037",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does \"kudumba uravugal\" mean?",
+      "options": [
+        {
+          "text": "family house"
+        },
+        {
+          "text": "big family"
+        },
+        {
+          "text": "my family"
+        },
+        {
+          "text": "family relations"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "குடும்ப உறவுகள் = family relations",
+        "why": "uravugal = relations.",
+        "remember": "urav- = relation."
+      }
+    },
+    {
+      "id": "ta-l03-q038",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"He is my father\"?",
+      "options": [
+        {
+          "text": "இவன் என் அப்பா",
+          "roman": "ivan en appa"
+        },
+        {
+          "text": "இவர் என் அப்பா",
+          "roman": "ivar en appa"
+        },
+        {
+          "text": "இவர் என் அம்மா",
+          "roman": "ivar en amma"
+        },
+        {
+          "text": "இவங்க என் பையன்",
+          "roman": "ivanga en paiyan"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இவர் என் அப்பா (ivar en appa)",
+        "why": "Respectful ivar for an elder; appa = father.",
+        "remember": "Elders get ivar/ivanga."
+      }
+    },
+    {
+      "id": "ta-l03-q039",
+      "sectionId": "s6",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இவங்க என் அம்மா",
+      "promptRoman": "ivanga en amma",
+      "options": [
+        {
+          "text": "She is my mother."
+        },
+        {
+          "text": "He is my father."
+        },
+        {
+          "text": "They are my parents."
+        },
+        {
+          "text": "She is my daughter."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இவங்க என் அம்மா = She is my mother",
+        "why": "ivanga is the respectful \"she/he here\".",
+        "remember": "amma = mother."
+      }
+    },
+    {
+      "id": "ta-l03-q040",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "What is the colloquial word for \"son\"?",
+      "options": [
+        {
+          "text": "மகன்",
+          "roman": "magan"
+        },
+        {
+          "text": "பொண்ணு",
+          "roman": "ponnu"
+        },
+        {
+          "text": "பையன்",
+          "roman": "paiyan"
+        },
+        {
+          "text": "தம்பி",
+          "roman": "thambi"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பையன் (paiyan) = son / boy",
+        "why": "magan is the formal word.",
+        "remember": "paiyan = boy = son."
+      }
+    },
+    {
+      "id": "ta-l03-q041",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "What does \"ponnu\" mean?",
+      "options": [
+        {
+          "text": "son / boy"
+        },
+        {
+          "text": "daughter / girl"
+        },
+        {
+          "text": "mother"
+        },
+        {
+          "text": "younger sister"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பொண்ணு (ponnu) = daughter / girl",
+        "why": "Colloquial for magal.",
+        "remember": "paiyan ↔ ponnu."
+      }
+    },
+    {
+      "id": "ta-l03-q042",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "Which pair are the formal words for son and daughter?",
+      "options": [
+        {
+          "text": "பையன், பொண்ணு",
+          "roman": "paiyan, ponnu"
+        },
+        {
+          "text": "அண்ணன், அக்கா",
+          "roman": "annan, akka"
+        },
+        {
+          "text": "தம்பி, தங்கச்சி",
+          "roman": "thambi, thangachi"
+        },
+        {
+          "text": "மகன், மகள்",
+          "roman": "magan, magal"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மகன் (magan), மகள் (magal)",
+        "why": "paiyan/ponnu are the everyday spoken words.",
+        "remember": "mag- = child (formal)."
+      }
+    },
+    {
+      "id": "ta-l03-q043",
+      "sectionId": "s6",
+      "type": "fill-blank",
+      "prompt": "\"She is my daughter\":",
+      "promptNative": "___ என் பொண்ணு",
+      "promptRoman": "___ en ponnu",
+      "options": [
+        {
+          "text": "இவர்",
+          "roman": "ivar"
+        },
+        {
+          "text": "இவன்",
+          "roman": "ivan"
+        },
+        {
+          "text": "இவ",
+          "roman": "iva"
+        },
+        {
+          "text": "இவங்க",
+          "roman": "ivanga"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இவ என் பொண்ணு (iva en ponnu)",
+        "why": "ival drops its -l in speech → iva; ivan is for a boy.",
+        "remember": "ival → iva."
+      }
+    },
+    {
+      "id": "ta-l03-q044",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "How do you introduce your son?",
+      "options": [
+        {
+          "text": "இவன் என் பையன்",
+          "roman": "ivan en paiyan"
+        },
+        {
+          "text": "இவ என் பையன்",
+          "roman": "iva en paiyan"
+        },
+        {
+          "text": "இவர் என் பொண்ணு",
+          "roman": "ivar en ponnu"
+        },
+        {
+          "text": "இவன் என் மகள்",
+          "roman": "ivan en magal"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இவன் என் பையன் = He is my son",
+        "why": "ivan for a boy (informal), paiyan = son.",
+        "remember": "ivan + paiyan, iva + ponnu."
+      }
+    },
+    {
+      "id": "ta-l03-q045",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "What is \"elder brother\"?",
+      "options": [
+        {
+          "text": "தம்பி",
+          "roman": "thambi"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        },
+        {
+          "text": "அண்ணன்",
+          "roman": "annan"
+        },
+        {
+          "text": "தாத்தா",
+          "roman": "thaatha"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அண்ணன் / அண்ணா (annan / anna) = elder brother",
+        "why": "thambi is the younger brother.",
+        "remember": "anna = big bro, thambi = little bro."
+      }
+    },
+    {
+      "id": "ta-l03-q046",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "What is \"younger brother\"?",
+      "options": [
+        {
+          "text": "தம்பி",
+          "roman": "thambi"
+        },
+        {
+          "text": "அண்ணா",
+          "roman": "anna"
+        },
+        {
+          "text": "தங்கச்சி",
+          "roman": "thangachi"
+        },
+        {
+          "text": "பையன்",
+          "roman": "paiyan"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "தம்பி (thambi) = younger brother",
+        "why": "anna is elder; paiyan is son.",
+        "remember": "thambi = little brother."
+      }
+    },
+    {
+      "id": "ta-l03-q047",
+      "sectionId": "s7",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இவங்க என் அக்கா",
+      "promptRoman": "ivanga en akka",
+      "options": [
+        {
+          "text": "She is my younger sister."
+        },
+        {
+          "text": "She is my mother."
+        },
+        {
+          "text": "She is my grandmother."
+        },
+        {
+          "text": "She is my elder sister."
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இவங்க என் அக்கா = She is my elder sister",
+        "why": "akka = elder sister; respectful ivanga for an elder.",
+        "remember": "akka = elder sister."
+      }
+    },
+    {
+      "id": "ta-l03-q048",
+      "sectionId": "s7",
+      "type": "translate-to-tamil",
+      "prompt": "How do you say \"She is my younger sister\"?",
+      "options": [
+        {
+          "text": "இவங்க என் அக்கா",
+          "roman": "ivanga en akka"
+        },
+        {
+          "text": "இவ என் தங்கச்சி",
+          "roman": "iva en thangachi"
+        },
+        {
+          "text": "இவ என் பொண்ணு",
+          "roman": "iva en ponnu"
+        },
+        {
+          "text": "இவன் என் தம்பி",
+          "roman": "ivan en thambi"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இவ என் தங்கச்சி (iva en thangachi)",
+        "why": "thangachi = younger sister; informal iva for someone younger.",
+        "remember": "thangachi = little sister."
+      }
+    },
+    {
+      "id": "ta-l03-q049",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "What is \"grandfather\"?",
+      "options": [
+        {
+          "text": "தாத்தா",
+          "roman": "thaatha"
+        },
+        {
+          "text": "பாட்டி",
+          "roman": "paatti"
+        },
+        {
+          "text": "பேரன்",
+          "roman": "peran"
+        },
+        {
+          "text": "அப்பா",
+          "roman": "appa"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "தாத்தா (thaatha) = grandfather",
+        "why": "paatti = grandmother; peran = grandson.",
+        "remember": "thaatha & paatti = grandparents."
+      }
+    },
+    {
+      "id": "ta-l03-q050",
+      "sectionId": "s7",
+      "type": "meaning",
+      "prompt": "What does \"paatti\" mean?",
+      "options": [
+        {
+          "text": "grandfather"
+        },
+        {
+          "text": "aunt"
+        },
+        {
+          "text": "grandmother"
+        },
+        {
+          "text": "granddaughter"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பாட்டி (paatti) = grandmother",
+        "why": "thaatha is grandfather.",
+        "remember": "paatti = grandma."
+      }
+    },
+    {
+      "id": "ta-l03-q051",
+      "sectionId": "s7",
+      "type": "grammar",
+      "prompt": "\"Ivar en thaatha\" and \"ivar ennoda thaatha\" —",
+      "options": [
+        {
+          "text": "mean different relatives"
+        },
+        {
+          "text": "mean the same; en and ennoda are interchangeable"
+        },
+        {
+          "text": "the second is a question"
+        },
+        {
+          "text": "the first means \"your grandfather\""
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "Both = He is my grandfather",
+        "why": "en is just the short form of ennoda.",
+        "remember": "en = ennoda = my."
+      }
+    },
+    {
+      "id": "ta-l03-q052",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "Which word is NOT one of the alternative names for grandmother?",
+      "options": [
+        {
+          "text": "ஆயா",
+          "roman": "aaya"
+        },
+        {
+          "text": "அம்மாச்சி",
+          "roman": "ammachi"
+        },
+        {
+          "text": "அப்பத்தா",
+          "roman": "appatha"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "athai"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அத்தை (athai) = father's sister, not grandmother",
+        "why": "aaya, ammachi, appatha (also aachi, ammamma, ammaayi) all mean grandmother.",
+        "remember": "Grandma words: aaya, aachi, ammachi, appatha, ammamma, ammaayi."
+      }
+    },
+    {
+      "id": "ta-l03-q053",
+      "sectionId": "s7",
+      "type": "meaning",
+      "prompt": "What does \"ammamma\" mean?",
+      "options": [
+        {
+          "text": "mother"
+        },
+        {
+          "text": "elder sister"
+        },
+        {
+          "text": "aunt"
+        },
+        {
+          "text": "grandmother"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அம்மம்மா (ammamma) = grandmother (mother's mother)",
+        "why": "It is one of the regional words for grandmother.",
+        "remember": "amma + amma = mother's mother."
+      }
+    },
+    {
+      "id": "ta-l03-q054",
+      "sectionId": "s7",
+      "type": "reading",
+      "prompt": "Read the word:",
+      "promptNative": "ஆச்சி",
+      "promptRoman": "aachi",
+      "options": [
+        {
+          "text": "akka — elder sister"
+        },
+        {
+          "text": "aachi — grandmother"
+        },
+        {
+          "text": "athai — aunt"
+        },
+        {
+          "text": "aaya — grandmother"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "ஆச்சி (aachi) = grandmother",
+        "why": "ஆ = aa, ச்சி = chi; not ஆயா (aaya).",
+        "remember": "aachi/aaya — both grandma."
+      }
+    },
+    {
+      "id": "ta-l03-q055",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "What is \"grandson\"?",
+      "options": [
+        {
+          "text": "பேரன்",
+          "roman": "peran"
+        },
+        {
+          "text": "பையன்",
+          "roman": "paiyan"
+        },
+        {
+          "text": "தம்பி",
+          "roman": "thambi"
+        },
+        {
+          "text": "மருமகன்",
+          "roman": "marumagan"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "பேரன் (peran) = grandson",
+        "why": "paiyan = son; marumagan = son-in-law.",
+        "remember": "peran = grandson."
+      }
+    },
+    {
+      "id": "ta-l03-q056",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does \"ammavoda\" mean?",
+      "options": [
+        {
+          "text": "to mother"
+        },
+        {
+          "text": "my mother"
+        },
+        {
+          "text": "mother's"
+        },
+        {
+          "text": "mother-in-law"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அம்மாவோட (ammavoda) = mother's",
+        "why": "amma + -oda (belonging).",
+        "remember": "-oda = 's."
+      }
+    },
+    {
+      "id": "ta-l03-q057",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What do you call your mother's brother (elder or younger)?",
+      "options": [
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        },
+        {
+          "text": "சித்தப்பா",
+          "roman": "chittappa"
+        },
+        {
+          "text": "தாத்தா",
+          "roman": "thaatha"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மாமா (maama)",
+        "why": "Age doesn't matter for mother's brother — always maama.",
+        "remember": "Mom's brother = maama."
+      }
+    },
+    {
+      "id": "ta-l03-q058",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What do you call maama's wife?",
+      "options": [
+        {
+          "text": "அத்தை",
+          "roman": "athai"
+        },
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        },
+        {
+          "text": "மாமி",
+          "roman": "maami"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மாமி (maami)",
+        "why": "She is the wife of maama.",
+        "remember": "maama → maami."
+      }
+    },
+    {
+      "id": "ta-l03-q059",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does \"periya\" mean?",
+      "options": [
+        {
+          "text": "small / younger"
+        },
+        {
+          "text": "mother"
+        },
+        {
+          "text": "big / elder"
+        },
+        {
+          "text": "house"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பெரிய (periya) = big",
+        "why": "periyamma = \"big mother\".",
+        "remember": "periya = big, chinna = small."
+      }
+    },
+    {
+      "id": "ta-l03-q060",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What do you call your mother's elder sister?",
+      "options": [
+        {
+          "text": "பெரியம்மா",
+          "roman": "periyamma"
+        },
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "athai"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "பெரியம்மா (periyamma)",
+        "why": "Elder → periya; younger sister would be chinnamma.",
+        "remember": "Big mother = mom's elder sister."
+      }
+    },
+    {
+      "id": "ta-l03-q061",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What do you call your mother's younger sister?",
+      "options": [
+        {
+          "text": "பெரியம்மா",
+          "roman": "periyamma"
+        },
+        {
+          "text": "தங்கச்சி",
+          "roman": "thangachi"
+        },
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        },
+        {
+          "text": "மாமி",
+          "roman": "maami"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "சின்னம்மா (chinnamma)",
+        "why": "chinna = small → \"small mother\".",
+        "remember": "chinna = small."
+      }
+    },
+    {
+      "id": "ta-l03-q062",
+      "sectionId": "s8",
+      "type": "grammar",
+      "prompt": "Chinnamma's husband is called…",
+      "options": [
+        {
+          "text": "சித்தப்பா",
+          "roman": "chittappa"
+        },
+        {
+          "text": "சின்னப்பா",
+          "roman": "chinnappa"
+        },
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "சித்தப்பா (chittappa)",
+        "why": "The video warns: it is not \"chinnappa\".",
+        "remember": "chinnamma ↔ chittappa."
+      }
+    },
+    {
+      "id": "ta-l03-q063",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "Who is \"periyappa\" on the mother's side?",
+      "options": [
+        {
+          "text": "mother's brother"
+        },
+        {
+          "text": "mother's father"
+        },
+        {
+          "text": "mother's younger sister's husband"
+        },
+        {
+          "text": "the husband of mother's elder sister"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பெரியப்பா = periyamma's husband",
+        "why": "Mother's brother is maama; younger sister's husband is chittappa.",
+        "remember": "periyamma + periyappa are a couple."
+      }
+    },
+    {
+      "id": "ta-l03-q064",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "What do you call your father's sister (elder or younger)?",
+      "options": [
+        {
+          "text": "மாமி",
+          "roman": "maami"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "athai"
+        },
+        {
+          "text": "பெரியம்மா",
+          "roman": "periyamma"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அத்தை (athai)",
+        "why": "Father's sister is athai regardless of age.",
+        "remember": "Dad's sister = athai."
+      }
+    },
+    {
+      "id": "ta-l03-q065",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "What do you call athai's husband?",
+      "options": [
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        },
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "சித்தப்பா",
+          "roman": "chittappa"
+        },
+        {
+          "text": "தாத்தா",
+          "roman": "thaatha"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "மாமா (maama)",
+        "why": "Same word as mother's brother.",
+        "remember": "athai's husband = maama."
+      }
+    },
+    {
+      "id": "ta-l03-q066",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "What do you call your father's elder brother?",
+      "options": [
+        {
+          "text": "சித்தப்பா",
+          "roman": "chittappa"
+        },
+        {
+          "text": "அண்ணன்",
+          "roman": "annan"
+        },
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பெரியப்பா (periyappa)",
+        "why": "periya = elder/big + appa = \"big father\".",
+        "remember": "periyappa = big father."
+      }
+    },
+    {
+      "id": "ta-l03-q067",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "What do you call your father's younger brother?",
+      "options": [
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "சித்தப்பா",
+          "roman": "chittappa"
+        },
+        {
+          "text": "தம்பி",
+          "roman": "thambi"
+        },
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "சித்தப்பா (chittappa)",
+        "why": "Younger brother of father; his wife is chinnamma.",
+        "remember": "chittappa = little father."
+      }
+    },
+    {
+      "id": "ta-l03-q068",
+      "sectionId": "s9",
+      "type": "usage",
+      "prompt": "Your father's elder brother's wife is your…",
+      "options": [
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "athai"
+        },
+        {
+          "text": "மாமி",
+          "roman": "maami"
+        },
+        {
+          "text": "பெரியம்மா",
+          "roman": "periyamma"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பெரியம்மா (periyamma)",
+        "why": "periyappa's wife is periyamma on both sides.",
+        "remember": "periyappa ↔ periyamma."
+      }
+    },
+    {
+      "id": "ta-l03-q069",
+      "sectionId": "s9",
+      "type": "usage",
+      "prompt": "Your father's younger brother's wife is your…",
+      "options": [
+        {
+          "text": "பெரியம்மா",
+          "roman": "periyamma"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "athai"
+        },
+        {
+          "text": "தங்கச்சி",
+          "roman": "thangachi"
+        },
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "சின்னம்மா (chinnamma)",
+        "why": "chittappa's wife = chinnamma.",
+        "remember": "chittappa ↔ chinnamma."
+      }
+    },
+    {
+      "id": "ta-l03-q070",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What does \"appavoda akka\" refer to?",
+      "options": [
+        {
+          "text": "father's mother"
+        },
+        {
+          "text": "father's elder sister (athai)"
+        },
+        {
+          "text": "my elder sister"
+        },
+        {
+          "text": "father's elder brother"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அப்பாவோட அக்கா = father's elder sister = athai",
+        "why": "appavoda = father's; akka = elder sister.",
+        "remember": "appa + oda = father's."
+      }
+    },
+    {
+      "id": "ta-l03-q071",
+      "sectionId": "s10",
+      "type": "vocab",
+      "prompt": "What is \"husband\"?",
+      "options": [
+        {
+          "text": "கணவன்",
+          "roman": "kanavan"
+        },
+        {
+          "text": "மனைவி",
+          "roman": "manaivi"
+        },
+        {
+          "text": "மச்சினன்",
+          "roman": "machinan"
+        },
+        {
+          "text": "மருமகன்",
+          "roman": "marumagan"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கணவன் (kanavan) = husband",
+        "why": "manaivi is wife.",
+        "remember": "kanavan & manaivi = husband & wife."
+      }
+    },
+    {
+      "id": "ta-l03-q072",
+      "sectionId": "s10",
+      "type": "meaning",
+      "prompt": "What does \"manaivi\" mean?",
+      "options": [
+        {
+          "text": "husband"
+        },
+        {
+          "text": "sister-in-law"
+        },
+        {
+          "text": "wife"
+        },
+        {
+          "text": "daughter-in-law"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "மனைவி (manaivi) = wife",
+        "why": "kanavan = husband.",
+        "remember": "manaivi = wife."
+      }
+    },
+    {
+      "id": "ta-l03-q073",
+      "sectionId": "s10",
+      "type": "vocab",
+      "prompt": "What is \"son-in-law\"?",
+      "options": [
+        {
+          "text": "மகன்",
+          "roman": "magan"
+        },
+        {
+          "text": "மருமகன்",
+          "roman": "marumagan"
+        },
+        {
+          "text": "மருமகள்",
+          "roman": "marumagal"
+        },
+        {
+          "text": "மச்சினன்",
+          "roman": "machinan"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மருமகன் (marumagan) = son-in-law",
+        "why": "maru + magan; marumagal is daughter-in-law.",
+        "remember": "maru- turns son/daughter into in-law."
+      }
+    },
+    {
+      "id": "ta-l03-q074",
+      "sectionId": "s10",
+      "type": "meaning",
+      "prompt": "What does \"marumagal\" mean?",
+      "options": [
+        {
+          "text": "daughter"
+        },
+        {
+          "text": "sister-in-law"
+        },
+        {
+          "text": "granddaughter"
+        },
+        {
+          "text": "daughter-in-law"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மருமகள் (marumagal) = daughter-in-law",
+        "why": "maru + magal (daughter).",
+        "remember": "magal → marumagal."
+      }
+    },
+    {
+      "id": "ta-l03-q075",
+      "sectionId": "s10",
+      "type": "vocab",
+      "prompt": "What is \"brother-in-law\"?",
+      "options": [
+        {
+          "text": "மச்சினி",
+          "roman": "machini"
+        },
+        {
+          "text": "மருமகன்",
+          "roman": "marumagan"
+        },
+        {
+          "text": "மச்சினன்",
+          "roman": "machinan"
+        },
+        {
+          "text": "அண்ணன்",
+          "roman": "annan"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "மச்சினன் (machinan) = brother-in-law",
+        "why": "machini is sister-in-law.",
+        "remember": "-an male, -i female: machinan / machini."
+      }
+    },
+    {
+      "id": "ta-l03-q076",
+      "sectionId": "s10",
+      "type": "meaning",
+      "prompt": "What does \"machini\" mean?",
+      "options": [
+        {
+          "text": "sister-in-law"
+        },
+        {
+          "text": "brother-in-law"
+        },
+        {
+          "text": "wife"
+        },
+        {
+          "text": "younger sister"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "மச்சினி (machini) = sister-in-law",
+        "why": "Female form of machinan.",
+        "remember": "machini = sister-in-law."
+      }
+    },
+    {
+      "id": "ta-l03-q077",
+      "sectionId": "s10",
+      "type": "grammar",
+      "prompt": "Which word pattern turns \"son\" into \"son-in-law\"?",
+      "options": [
+        {
+          "text": "Adding -oda at the end"
+        },
+        {
+          "text": "Adding -ukku at the end"
+        },
+        {
+          "text": "Adding maru- in front (magan → marumagan)"
+        },
+        {
+          "text": "Changing -an to -i"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "maru- + magan = marumagan",
+        "why": "-oda is belonging and -ukku is \"to\".",
+        "remember": "maru- = in-law."
+      }
+    },
+    {
+      "id": "ta-l03-q078",
+      "sectionId": "s11",
+      "type": "vocab",
+      "prompt": "Which word means \"who\"?",
+      "options": [
+        {
+          "text": "யாரு",
+          "roman": "yaaru"
+        },
+        {
+          "text": "எங்க",
+          "roman": "enga"
+        },
+        {
+          "text": "எப்போ",
+          "roman": "eppo"
+        },
+        {
+          "text": "என்ன",
+          "roman": "enna"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "யாரு (yaaru) = who",
+        "why": "enga = where, eppo = when, enna = what.",
+        "remember": "yaaru = who (ivar yaaru?)."
+      }
+    },
+    {
+      "id": "ta-l03-q079",
+      "sectionId": "s11",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இவர் யாரு?",
+      "promptRoman": "ivar yaaru?",
+      "options": [
+        {
+          "text": "Where is he?"
+        },
+        {
+          "text": "How is he?"
+        },
+        {
+          "text": "When did he come?"
+        },
+        {
+          "text": "Who is he?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இவர் யாரு? = Who is he?",
+        "why": "yaaru = who; ivar = he (respectful, near).",
+        "remember": "ivar yaaru? → ivar en appa."
+      }
+    },
+    {
+      "id": "ta-l03-q080",
+      "sectionId": "s11",
+      "type": "grammar",
+      "prompt": "The man you are describing is far away. Which do you say?",
+      "options": [
+        {
+          "text": "இவர் என் அப்பா",
+          "roman": "ivar en appa"
+        },
+        {
+          "text": "அவர் என் அப்பா",
+          "roman": "avar en appa"
+        },
+        {
+          "text": "அவன் என் அப்பா",
+          "roman": "avan en appa"
+        },
+        {
+          "text": "இவன் என் அப்பா",
+          "roman": "ivan en appa"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அவர் என் அப்பா = That (person) is my father",
+        "why": "a- words are for far, i- words for near; avar keeps respect for a father.",
+        "remember": "i- = here, a- = there."
+      }
+    },
+    {
+      "id": "ta-l03-q081",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "What does \"Tamil class ethana manikku?\" ask?",
+      "options": [
+        {
+          "text": "At what time is the Tamil class?"
+        },
+        {
+          "text": "Where is the Tamil class?"
+        },
+        {
+          "text": "Who teaches the Tamil class?"
+        },
+        {
+          "text": "Why is there a Tamil class?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "எத்தனை மணிக்கு = at what time",
+        "why": "mani = hour/o'clock; ethana = how many.",
+        "remember": "ethana manikku? → aaru manikku."
+      }
+    },
+    {
+      "id": "ta-l03-q082",
+      "sectionId": "s11",
+      "type": "fill-blank",
+      "prompt": "\"Tamil class at six (o'clock)\":",
+      "promptNative": "தமிழ் class ___ மணிக்கு",
+      "promptRoman": "Tamil class ___ manikku",
+      "options": [
+        {
+          "text": "அஞ்சு",
+          "roman": "anju"
+        },
+        {
+          "text": "ஏழு",
+          "roman": "ezhu"
+        },
+        {
+          "text": "ஆறு",
+          "roman": "aaru"
+        },
+        {
+          "text": "எட்டு",
+          "roman": "ettu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ஆறு மணிக்கு (aaru manikku) = at six",
+        "why": "aaru = 6; anju 5, ezhu 7, ettu 8.",
+        "remember": "aaru = six."
+      }
+    },
+    {
+      "id": "ta-l03-q083",
+      "sectionId": "s11",
+      "type": "grammar",
+      "prompt": "In \"onlinela\", what does -la mean?",
+      "options": [
+        {
+          "text": "for"
+        },
+        {
+          "text": "in / at"
+        },
+        {
+          "text": "my"
+        },
+        {
+          "text": "to me"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "-ல (-la) = in / at",
+        "why": "It is added to the place: online + la.",
+        "remember": "-la = in."
+      }
+    },
+    {
+      "id": "ta-l03-q084",
+      "sectionId": "s11",
+      "type": "grammar",
+      "prompt": "Which word means \"which\" when it comes before a noun (which pen)?",
+      "options": [
+        {
+          "text": "எது",
+          "roman": "edhu"
+        },
+        {
+          "text": "என்ன",
+          "roman": "enna"
+        },
+        {
+          "text": "எதுக்கு",
+          "roman": "edhukku"
+        },
+        {
+          "text": "எந்த",
+          "roman": "endha"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "எந்த பேனா? (endha pena?) = which pen?",
+        "why": "edhu is used on its own, without a noun.",
+        "remember": "endha + noun; edhu alone."
+      }
+    },
+    {
+      "id": "ta-l03-q085",
+      "sectionId": "s11",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "உன் வீடு எது?",
+      "promptRoman": "un veedu edhu?",
+      "options": [
+        {
+          "text": "Where is your house?"
+        },
+        {
+          "text": "What is your house?"
+        },
+        {
+          "text": "Whose house is this?"
+        },
+        {
+          "text": "Which is your house?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உன் வீடு எது? = Which (one) is your house?",
+        "why": "edhu = which (stand-alone); veedu = house.",
+        "remember": "edhu at the end = which one?"
+      }
+    },
+    {
+      "id": "ta-l03-q086",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "\"Edhukku ippadi sonna?\" literally means \"For what did you say like this?\". How is it used?",
+      "options": [
+        {
+          "text": "Where did you say it?"
+        },
+        {
+          "text": "Why did you say so?"
+        },
+        {
+          "text": "When did you say it?"
+        },
+        {
+          "text": "What did you say?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எதுக்கு = for what, used like \"why\"",
+        "why": "edhukku works like yen (why).",
+        "remember": "edhukku ≈ yen."
+      }
+    },
+    {
+      "id": "ta-l03-q087",
+      "sectionId": "s11",
+      "type": "translate-to-tamil",
+      "prompt": "How do you ask \"What is this?\"",
+      "options": [
+        {
+          "text": "இது என்ன?",
+          "roman": "idhu enna?"
+        },
+        {
+          "text": "இது யாரு?",
+          "roman": "idhu yaaru?"
+        },
+        {
+          "text": "இது எது?",
+          "roman": "idhu edhu?"
+        },
+        {
+          "text": "இது எங்க?",
+          "roman": "idhu enga?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இது என்ன? (idhu enna?)",
+        "why": "enna = what; yaaru = who.",
+        "remember": "enna = what."
+      }
+    },
+    {
+      "id": "ta-l03-q088",
+      "sectionId": "s11",
+      "type": "translate-to-tamil",
+      "prompt": "How do you ask a friend \"Where are you?\"",
+      "options": [
+        {
+          "text": "நீ எப்போ வந்த?",
+          "roman": "nee eppo vandha?"
+        },
+        {
+          "text": "நீ எப்படி இருக்க?",
+          "roman": "nee eppadi irukka?"
+        },
+        {
+          "text": "நீ எங்க இருக்க?",
+          "roman": "nee enga irukka?"
+        },
+        {
+          "text": "நீ யாரு?",
+          "roman": "nee yaaru?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நீ எங்க இருக்க? (nee enga irukka?)",
+        "why": "enga = where; nee + irukka (informal).",
+        "remember": "Respectful: neenga enga irukkeenga?"
+      }
+    },
+    {
+      "id": "ta-l03-q089",
+      "sectionId": "s11",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "நீ எப்போ வந்த?",
+      "promptRoman": "nee eppo vandha?",
+      "options": [
+        {
+          "text": "Where did you come from?"
+        },
+        {
+          "text": "When did you come?"
+        },
+        {
+          "text": "Why did you come?"
+        },
+        {
+          "text": "How did you come?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நீ எப்போ வந்த? = When did you come?",
+        "why": "eppo = when; vandha = came (from vaa).",
+        "remember": "vaa = come → vandha = came."
+      }
+    },
+    {
+      "id": "ta-l03-q090",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "What does \"endha idam?\" mean?",
+      "options": [
+        {
+          "text": "What is this place?"
+        },
+        {
+          "text": "Where is the house?"
+        },
+        {
+          "text": "Whose place?"
+        },
+        {
+          "text": "Which place?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "எந்த இடம்? = which place?",
+        "why": "endha before the noun idam (place).",
+        "remember": "idam = place."
+      }
+    },
+    {
+      "id": "ta-l03-q091",
+      "sectionId": "s11",
+      "type": "usage",
+      "prompt": "Which question asks \"Who is this?\"",
+      "options": [
+        {
+          "text": "இது என்ன?",
+          "roman": "idhu enna?"
+        },
+        {
+          "text": "இவர் எங்க?",
+          "roman": "ivar enga?"
+        },
+        {
+          "text": "இது யாரு?",
+          "roman": "idhu yaaru?"
+        },
+        {
+          "text": "இது எது?",
+          "roman": "idhu edhu?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இது யாரு? (idhu yaaru?) = Who is this?",
+        "why": "yaaru = who; enna = what.",
+        "remember": "yaaru for people, enna for things."
+      }
+    },
+    {
+      "id": "ta-l03-q092",
+      "sectionId": "s11",
+      "type": "fill-blank",
+      "prompt": "\"Why did you say like that?\":",
+      "promptNative": "___ அப்படி சொன்ன?",
+      "promptRoman": "___ appadi sonna?",
+      "options": [
+        {
+          "text": "ஏன்",
+          "roman": "yen"
+        },
+        {
+          "text": "எங்க",
+          "roman": "enga"
+        },
+        {
+          "text": "யாரு",
+          "roman": "yaaru"
+        },
+        {
+          "text": "எந்த",
+          "roman": "endha"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "ஏன் அப்படி சொன்ன? = Why did you say that?",
+        "why": "yen = why; appadi = like that.",
+        "remember": "yen = why."
+      }
+    },
+    {
+      "id": "ta-l03-q093",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "What is \"one\" in spoken Tamil?",
+      "options": [
+        {
+          "text": "ரெண்டு",
+          "roman": "rendu"
+        },
+        {
+          "text": "ஒம்பது",
+          "roman": "ombadhu"
+        },
+        {
+          "text": "ஒன்னு",
+          "roman": "onnu"
+        },
+        {
+          "text": "நூறு",
+          "roman": "nooru"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ஒன்னு (onnu) = 1",
+        "why": "Written ondru; spoken onnu.",
+        "remember": "onnu, rendu, moonu…"
+      }
+    },
+    {
+      "id": "ta-l03-q094",
+      "sectionId": "s12",
+      "type": "reading",
+      "prompt": "Read the number word:",
+      "promptNative": "மூணு",
+      "promptRoman": "moonu",
+      "options": [
+        {
+          "text": "three"
+        },
+        {
+          "text": "four"
+        },
+        {
+          "text": "five"
+        },
+        {
+          "text": "nine"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "மூணு (moonu) = 3",
+        "why": "naalu = 4, anju = 5.",
+        "remember": "moonu = 3."
+      }
+    },
+    {
+      "id": "ta-l03-q095",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "What number is \"anju\"?",
+      "options": [
+        {
+          "text": "4"
+        },
+        {
+          "text": "6"
+        },
+        {
+          "text": "9"
+        },
+        {
+          "text": "5"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அஞ்சு (anju) = 5",
+        "why": "Spoken form of aindhu.",
+        "remember": "anju = 5 (fingers on a hand)."
+      }
+    },
+    {
+      "id": "ta-l03-q096",
+      "sectionId": "s12",
+      "type": "reading",
+      "prompt": "Read and choose the number:",
+      "promptNative": "எட்டு",
+      "promptRoman": "ettu",
+      "options": [
+        {
+          "text": "7"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "18"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எட்டு (ettu) = 8",
+        "why": "ezhu = 7; padhinettu = 18.",
+        "remember": "ettu = 8."
+      }
+    },
+    {
+      "id": "ta-l03-q097",
+      "sectionId": "s12",
+      "type": "grammar",
+      "prompt": "How are most numbers from 11 to 18 formed?",
+      "options": [
+        {
+          "text": "padhi- + the unit (padhimoonu = 13)"
+        },
+        {
+          "text": "unit + patthu (moonu patthu)"
+        },
+        {
+          "text": "padhi- + patthu"
+        },
+        {
+          "text": "irubadhu minus the unit"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "padhi- (from patthu) + unit: padhinonnu, padhimoonu…",
+        "why": "Only 12 (pannendu) and 19 break the pattern.",
+        "remember": "padhi + unit = teen."
+      }
+    },
+    {
+      "id": "ta-l03-q098",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"twelve\", the irregular one?",
+      "options": [
+        {
+          "text": "பதினொன்னு",
+          "roman": "padhinonnu"
+        },
+        {
+          "text": "பதிரெண்டு",
+          "roman": "padhirendu"
+        },
+        {
+          "text": "பன்னெண்டு",
+          "roman": "pannendu"
+        },
+        {
+          "text": "பதிமூணு",
+          "roman": "padhimoonu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பன்னெண்டு (pannendu) = 12",
+        "why": "12 does not follow the padhi- + unit pattern.",
+        "remember": "12 = pannendu, the rebel."
+      }
+    },
+    {
+      "id": "ta-l03-q099",
+      "sectionId": "s12",
+      "type": "reading",
+      "prompt": "Read and choose the number:",
+      "promptNative": "பதினஞ்சு",
+      "promptRoman": "padhinanju",
+      "options": [
+        {
+          "text": "14"
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "16"
+        },
+        {
+          "text": "50"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பதினஞ்சு (padhinanju) = 15",
+        "why": "padhi + anju (5).",
+        "remember": "padhi + anju = 15."
+      }
+    },
+    {
+      "id": "ta-l03-q100",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which are \"eleven\" and \"seventeen\"?",
+      "options": [
+        {
+          "text": "பதினாறு, பதினேழு",
+          "roman": "padhinaaru, padhinezhu"
+        },
+        {
+          "text": "பதினொன்னு, எழுபது",
+          "roman": "padhinonnu, ezhubadhu"
+        },
+        {
+          "text": "ஒன்னு, ஏழு",
+          "roman": "onnu, ezhu"
+        },
+        {
+          "text": "பதினொன்னு, பதினேழு",
+          "roman": "padhinonnu, padhinezhu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பதினொன்னு = 11, பதினேழு = 17",
+        "why": "padhi + onnu, padhi + ezhu; ezhubadhu is 70.",
+        "remember": "Teens start with padhi."
+      }
+    },
+    {
+      "id": "ta-l03-q101",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"nineteen\" (also irregular)?",
+      "options": [
+        {
+          "text": "பதினொம்பது",
+          "roman": "padhinombadhu"
+        },
+        {
+          "text": "தொண்ணூறு",
+          "roman": "thonnooru"
+        },
+        {
+          "text": "ஒம்பது",
+          "roman": "ombadhu"
+        },
+        {
+          "text": "பத்தொம்பது",
+          "roman": "patthombadhu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பத்தொம்பது (patthombadhu) = 19",
+        "why": "19 is patthu + ombadhu, not padhi- + ombadhu.",
+        "remember": "19 = \"ten-nine\"."
+      }
+    },
+    {
+      "id": "ta-l03-q102",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "What is \"twenty\"?",
+      "options": [
+        {
+          "text": "ரெண்டு",
+          "roman": "rendu"
+        },
+        {
+          "text": "இருபது",
+          "roman": "irubadhu"
+        },
+        {
+          "text": "பன்னெண்டு",
+          "roman": "pannendu"
+        },
+        {
+          "text": "முப்பது",
+          "roman": "muppadhu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இருபது (irubadhu) = 20",
+        "why": "muppadhu is 30.",
+        "remember": "iru (2) + padhu (ten) = 20."
+      }
+    },
+    {
+      "id": "ta-l03-q103",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "What is \"muppadhu\"?",
+      "options": [
+        {
+          "text": "30"
+        },
+        {
+          "text": "3"
+        },
+        {
+          "text": "13"
+        },
+        {
+          "text": "300"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "முப்பது (muppadhu) = 30",
+        "why": "mu- (three) + padhu (ten).",
+        "remember": "Tens end in -padhu."
+      }
+    },
+    {
+      "id": "ta-l03-q104",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"forty\"?",
+      "options": [
+        {
+          "text": "நாலு",
+          "roman": "naalu"
+        },
+        {
+          "text": "பதினாலு",
+          "roman": "padhinaalu"
+        },
+        {
+          "text": "நாப்பது",
+          "roman": "naappadhu"
+        },
+        {
+          "text": "அம்பது",
+          "roman": "ambadhu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நாப்பது (naappadhu) = 40",
+        "why": "From naalu (4); ambadhu is 50.",
+        "remember": "naal- + padhu = 40."
+      }
+    },
+    {
+      "id": "ta-l03-q105",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"fifty\"?",
+      "options": [
+        {
+          "text": "அறுபது",
+          "roman": "arubadhu"
+        },
+        {
+          "text": "அம்பது",
+          "roman": "ambadhu"
+        },
+        {
+          "text": "அஞ்சு",
+          "roman": "anju"
+        },
+        {
+          "text": "எம்பது",
+          "roman": "embadhu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அம்பது (ambadhu) = 50",
+        "why": "Spoken form of aimbadhu; arubadhu = 60.",
+        "remember": "anju 5 → ambadhu 50."
+      }
+    },
+    {
+      "id": "ta-l03-q106",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "What are \"arubadhu\" and \"ezhubadhu\"?",
+      "options": [
+        {
+          "text": "16 and 17"
+        },
+        {
+          "text": "6 and 7"
+        },
+        {
+          "text": "70 and 80"
+        },
+        {
+          "text": "60 and 70"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அறுபது = 60, எழுபது = 70",
+        "why": "aru- from aaru (6), ezhu- from ezhu (7) + -badhu (ten).",
+        "remember": "unit + -badhu = tens."
+      }
+    },
+    {
+      "id": "ta-l03-q107",
+      "sectionId": "s12",
+      "type": "vocab",
+      "prompt": "Which is \"ninety\"?",
+      "options": [
+        {
+          "text": "ஒம்பது",
+          "roman": "ombadhu"
+        },
+        {
+          "text": "பத்தொம்பது",
+          "roman": "patthombadhu"
+        },
+        {
+          "text": "தொண்ணூறு",
+          "roman": "thonnooru"
+        },
+        {
+          "text": "நூறு",
+          "roman": "nooru"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "தொண்ணூறு (thonnooru) = 90",
+        "why": "90 doesn't use -padhu; it ends like nooru (100).",
+        "remember": "90 = \"thon-nooru\", just below nooru."
+      }
+    },
+    {
+      "id": "ta-l03-q108",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "What is \"nooru\"?",
+      "options": [
+        {
+          "text": "100"
+        },
+        {
+          "text": "10"
+        },
+        {
+          "text": "90"
+        },
+        {
+          "text": "1000"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நூறு (nooru) = 100",
+        "why": "patthu = 10, thonnooru = 90.",
+        "remember": "nooru = 100."
+      }
+    },
+    {
+      "id": "ta-l03-q109",
+      "sectionId": "s12",
+      "type": "usage",
+      "prompt": "What homework does the teacher set for the next class?",
+      "options": [
+        {
+          "text": "Learn the past tense"
+        },
+        {
+          "text": "Learn all relation names by heart"
+        },
+        {
+          "text": "Learn 1–10 and the multiples of ten"
+        },
+        {
+          "text": "Write the numbers in the formal style"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "Learn 1–10 and the tens (up to 100)",
+        "why": "With these, every number up to 100 can be built.",
+        "remember": "1–10 + tens = all of 1–100."
+      }
+    }
+  ]
+}

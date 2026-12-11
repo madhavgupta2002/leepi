@@ -42,13 +42,15 @@ export function LanguagePicker({ languages }: { languages: LanguageCardInfo[] })
                     <Link
                         href={`/${last.code}`}
                         data-lang={last.code}
-                        className="mt-4 inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 font-medium text-white hover:opacity-90"
+                        className="mt-4 inline-flex max-w-full flex-wrap items-center justify-center gap-x-2 rounded-lg bg-accent px-4 py-2.5 text-center font-medium text-white hover:opacity-90"
                     >
-                        Continue with {last.name}
-                        <span lang={last.bcp47} className="native">
-                            ({last.nativeName})
+                        <span className="whitespace-nowrap">Continue with {last.name}</span>
+                        <span className="whitespace-nowrap">
+                            <span lang={last.bcp47} className="native">
+                                ({last.nativeName})
+                            </span>{" "}
+                            →
                         </span>
-                        →
                     </Link>
                 )}
             </section>

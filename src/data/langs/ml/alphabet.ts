@@ -18,10 +18,10 @@ export const ALPHABET: AlphabetData = {
         { id: "v-uu", native: "ഊ", sign: "ൂ", iso: "ū", phonetic: "oo", example: { native: "ഊഞ്ഞാൽ", iso: "ūññāl", phonetic: "oonjaal", english: "swing" } },
         { id: "v-ru", native: "ഋ", sign: "ൃ", iso: "r̥", phonetic: "ru", example: { native: "ഋഷി", iso: "r̥ṣi", phonetic: "rushi", english: "sage" } },
         { id: "v-e", native: "എ", sign: "െ", iso: "e", phonetic: "e", example: { native: "എലി", iso: "eli", phonetic: "eli", english: "rat" } },
-        { id: "v-ee", native: "ഏ", sign: "േ", iso: "ē", phonetic: "ae", example: { native: "ഏണി", iso: "ēṇi", phonetic: "aeni", english: "ladder" } },
+        { id: "v-ee", native: "ഏ", sign: "േ", iso: "ē", phonetic: "e", example: { native: "ഏണി", iso: "ēṇi", phonetic: "eni", english: "ladder" } },
         { id: "v-ai", native: "ഐ", sign: "ൈ", iso: "ai", phonetic: "ai", example: { native: "ഐക്യം", iso: "aikyaṁ", phonetic: "aikyam", english: "unity" } },
         { id: "v-o", native: "ഒ", sign: "ൊ", iso: "o", phonetic: "o", example: { native: "ഒട്ടകം", iso: "oṭṭakaṁ", phonetic: "ottakam", english: "camel" } },
-        { id: "v-oo", native: "ഓ", sign: "ോ", iso: "ō", phonetic: "oo", example: { native: "ഓടം", iso: "ōṭaṁ", phonetic: "oodam", english: "boat" } },
+        { id: "v-oo", native: "ഓ", sign: "ോ", iso: "ō", phonetic: "o", example: { native: "ഓടം", iso: "ōṭaṁ", phonetic: "odam", english: "boat" } },
         { id: "v-au", native: "ഔ", sign: "ൗ", iso: "au", phonetic: "au", example: { native: "ഔഷധം", iso: "auṣadhaṁ", phonetic: "aushadham", english: "medicine" } },
     ],
     // വ്യഞ്ജനാക്ഷരങ്ങൾ — consonants
@@ -53,7 +53,7 @@ export const ALPHABET: AlphabetData = {
         { id: "c-ma", native: "മ", onsetIso: "m", onsetPhonetic: "m", group: "Labial", example: { native: "മരം", iso: "maraṁ", phonetic: "maram", english: "tree" } },
         { id: "c-ya", native: "യ", onsetIso: "y", onsetPhonetic: "y", group: "Approximant", example: { native: "യന്ത്രം", iso: "yantraṁ", phonetic: "yantram", english: "machine" } },
         { id: "c-ra", native: "ര", onsetIso: "r", onsetPhonetic: "r", group: "Approximant", example: { native: "രാജാവ്", iso: "rājāv", phonetic: "raajaavu", english: "king" } },
-        { id: "c-la", native: "ല", onsetIso: "l", onsetPhonetic: "l", group: "Approximant", example: { native: "ലോകം", iso: "lōkaṁ", phonetic: "lookam", english: "world" } },
+        { id: "c-la", native: "ല", onsetIso: "l", onsetPhonetic: "l", group: "Approximant", example: { native: "ലോകം", iso: "lōkaṁ", phonetic: "lokam", english: "world" } },
         { id: "c-va", native: "വ", onsetIso: "v", onsetPhonetic: "v", group: "Approximant", example: { native: "വള", iso: "vaḷa", phonetic: "vala", english: "bangle" } },
         { id: "c-sha", native: "ശ", onsetIso: "ś", onsetPhonetic: "sh", group: "Sibilant", example: { native: "ശംഖ്", iso: "śaṁkh", phonetic: "shankhu", english: "conch" } },
         { id: "c-ssa", native: "ഷ", onsetIso: "ṣ", onsetPhonetic: "sh", group: "Sibilant", example: { native: "ഭാഷ", iso: "bhāṣa", phonetic: "bhaasha", english: "language" } },
@@ -77,7 +77,7 @@ export const ALPHABET: AlphabetData = {
     // കൂട്ടക്ഷരങ്ങൾ — conjuncts
     conjuncts: [
         { id: "conj-kka", native: "ക്ക", iso: "kka", phonetic: "kka", english: "double k", example: { native: "മക്കൾ", iso: "makkaḷ", phonetic: "makkal", english: "children" } },
-        { id: "conj-nga", native: "ങ്ങ", iso: "ṅṅa", phonetic: "nga", english: "double ṅ, sounds 'ng'", example: { native: "തേങ്ങ", iso: "tēṅṅa", phonetic: "taenga", english: "coconut" } },
+        { id: "conj-nga", native: "ങ്ങ", iso: "ṅṅa", phonetic: "nga", english: "double ṅ, sounds 'ng'", example: { native: "തേങ്ങ", iso: "tēṅṅa", phonetic: "tenga", english: "coconut" } },
         { id: "conj-nja", native: "ഞ്ഞ", iso: "ñña", phonetic: "nja", english: "double ñ, sounds 'nj'", example: { native: "മഞ്ഞ", iso: "mañña", phonetic: "manja", english: "yellow" } },
         { id: "conj-nna", native: "ണ്ണ", iso: "ṇṇa", phonetic: "nna", english: "double ṇ", example: { native: "എണ്ണ", iso: "eṇṇa", phonetic: "enna", english: "oil" } },
         { id: "conj-tta", native: "ട്ട", iso: "ṭṭa", phonetic: "tta", english: "double ṭ", example: { native: "കുട്ടി", iso: "kuṭṭi", phonetic: "kutti", english: "child" } },
@@ -90,7 +90,8 @@ export const ALPHABET: AlphabetData = {
     labels: {
         vowels: "സ്വരാക്ഷരങ്ങൾ (Vowels)",
         consonants: "വ്യഞ്ജനാക്ഷരങ്ങൾ (Consonants)",
-        combinations: "സ്വരചിഹ്നങ്ങൾ (Vowel signs)",
+        // സ്വരചിഹ്നം ചേർന്ന അക്ഷരങ്ങൾ = letters with a vowel sign joined: ക കാ കി കീ … (സ്വരചിഹ്നങ്ങൾ alone means the vowel signs themselves).
+        combinations: "സ്വരചിഹ്നം ചേർന്ന അക്ഷരങ്ങൾ (Combinations)",
         conjuncts: "കൂട്ടക്ഷരങ്ങൾ (Conjuncts)",
         matraExample: "ക",
     },

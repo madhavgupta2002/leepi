@@ -46,5 +46,5 @@ export default async function LanguageHomePage(props: LangParams) {
             ids: getSentenceCards(language.code).map((c) => c.id),
         });
     }
-    return <HomeDashboard sections={sections} />;
+    return <HomeDashboard sections={sections} lessonsHref={language.code === "ta" ? `${base}/lessons` : undefined} />;
 }

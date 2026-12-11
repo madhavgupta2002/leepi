@@ -1,0 +1,4164 @@
+{
+  "id": "ta-l10",
+  "number": 10,
+  "title": "Colors in Tamil + Final Revision & Speaking Practice",
+  "videoId": "FgKdsajtbUo",
+  "durationSec": 2559,
+  "summary": "The final lesson of level 1 teaches the colours in spoken Tamil (sivappu, neela, pachcha, manja, karuppu, vella + \"colour\") and then revises everything: family relations, everyday questions, numbers and clock times, body parts, plurals and picture words. It ends with speaking practice — ordering groceries by phone, giving your address, introducing yourself and describing pictures — so you can start real conversations in Tamil.",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Welcome, warm-up and how to keep learning",
+      "startSec": 4,
+      "recap": [
+        "Warm-up as always: சாப்டீங்களா? (saapteengalaa?) = Did you eat? → நான் சாப்டேன் (naan saapten) = I ate / நான் சாப்பிடல (naan saappidala) = I didn't eat.",
+        "Same pattern with other verbs: படிச்சீங்களா? (padichcheengalaa?) = Did you study? கத்துக்கிட்டீங்களா? (kaththukkitteengalaa?) = Did you learn?",
+        "The -ஆ (-aa) at the end turns the statement into a yes/no question; reply with ஆமா (aamaa) = yes or இல்ல (illa) = no.",
+        "After these 10 lessons (level 1) you should be able to start a basic conversation with any Tamil speaker.",
+        "Speak Tamil even if you make mistakes — someone correcting you is the fastest way to learn.",
+        "Spoken Tamil mixes in many English words; each time you learn the Tamil word, start using it instead.",
+        "You have now seen the core grammar: sentence structure, verb conjugation, asking questions, introducing yourself and simple conversation."
+      ],
+      "vocab": [
+        {
+          "native": "வணக்கம்",
+          "roman": "vanakkam",
+          "english": "hello / greetings"
+        },
+        {
+          "native": "சாப்டீங்களா?",
+          "roman": "saapteengalaa?",
+          "english": "Did you eat? (respectful)",
+          "note": "formal: சாப்பிட்டீர்களா?"
+        },
+        {
+          "native": "நான் சாப்டேன்",
+          "roman": "naan saapten",
+          "english": "I ate",
+          "note": "formal: நான் சாப்பிட்டேன் (naan saappitten)"
+        },
+        {
+          "native": "நான் சாப்பிடல",
+          "roman": "naan saappidala",
+          "english": "I didn't eat",
+          "note": "formal: நான் சாப்பிடவில்லை (naan saappidavillai)"
+        },
+        {
+          "native": "படிச்சீங்களா?",
+          "roman": "padichcheengalaa?",
+          "english": "Did you study / read?",
+          "note": "from படி (padi) = read / study"
+        },
+        {
+          "native": "கத்துக்கிட்டீங்களா?",
+          "roman": "kaththukkitteengalaa?",
+          "english": "Did you learn?",
+          "note": "from கத்துக்கோ (kaththukko) = learn"
+        },
+        {
+          "native": "ஆமா",
+          "roman": "aamaa",
+          "english": "yes",
+          "note": "formal ஆமாம் (aamaam)"
+        },
+        {
+          "native": "இல்ல",
+          "roman": "illa",
+          "english": "no / not",
+          "note": "formal இல்லை (illai)"
+        },
+        {
+          "native": "பதில்",
+          "roman": "badhil",
+          "english": "answer"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Colours in Tamil",
+      "startSec": 280,
+      "recap": [
+        "நிறம் (niram) is the Tamil word for colour, but in everyday speech people just say கலர் (colour).",
+        "Red = சிவப்பு (sivappu), also heard as சிகப்பு (sigappu) → சிவப்பு கலர் (sivappu colour).",
+        "Blue = நீலம் (neelam); before கலர் the -ம் drops: நீல கலர் (neela colour).",
+        "Green = பச்சை (pachchai) → spoken பச்ச கலர் (pachcha colour).",
+        "Yellow = மஞ்சள் (manjal) → spoken மஞ்ச கலர் (manja colour).",
+        "Black = கருப்பு (karuppu) → கருப்பு கலர் (karuppu colour).",
+        "White = வெள்ளை (vellai) → spoken வெள்ள கலர் (vella colour).",
+        "Pattern: colour word (often clipped) + கலர் — sivappu, neela, pachcha, manja, karuppu, vella colour."
+      ],
+      "vocab": [
+        {
+          "native": "நிறம்",
+          "roman": "niram",
+          "english": "colour",
+          "note": "hardly used in speech; people say கலர் (colour)"
+        },
+        {
+          "native": "கலர்",
+          "roman": "colour",
+          "english": "colour (English loan, everyday word)"
+        },
+        {
+          "native": "சிவப்பு",
+          "roman": "sivappu",
+          "english": "red",
+          "note": "also சிகப்பு (sigappu)"
+        },
+        {
+          "native": "நீலம்",
+          "roman": "neelam",
+          "english": "blue",
+          "note": "before கலர்: நீல கலர் (neela colour)"
+        },
+        {
+          "native": "பச்சை",
+          "roman": "pachchai",
+          "english": "green",
+          "note": "spoken பச்ச (pachcha)"
+        },
+        {
+          "native": "மஞ்சள்",
+          "roman": "manjal",
+          "english": "yellow",
+          "note": "spoken மஞ்ச (manja)"
+        },
+        {
+          "native": "கருப்பு",
+          "roman": "karuppu",
+          "english": "black"
+        },
+        {
+          "native": "வெள்ளை",
+          "roman": "vellai",
+          "english": "white",
+          "note": "spoken வெள்ள (vella)"
+        },
+        {
+          "native": "நீல கலர்",
+          "roman": "neela colour",
+          "english": "blue (colour)"
+        },
+        {
+          "native": "பச்ச கலர்",
+          "roman": "pachcha colour",
+          "english": "green (colour)"
+        },
+        {
+          "native": "மஞ்ச கலர்",
+          "roman": "manja colour",
+          "english": "yellow (colour)"
+        },
+        {
+          "native": "வெள்ள கலர்",
+          "roman": "vella colour",
+          "english": "white (colour)"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Revision: family relations (உறவுகள்)",
+      "startSec": 400,
+      "recap": [
+        "உறவுகள் (uravugal) = relations. அப்பா (appa) = father, அம்மா (amma) = mother, தாத்தா (thaaththa) = grandfather, பாட்டி (paatti) = grandmother.",
+        "Siblings: அண்ணா (anna) = elder brother, அக்கா (akka) = elder sister, தம்பி (thambi) = younger brother, தங்கச்சி (thangachi) / தங்கை (thangai) = younger sister.",
+        "Father's side: his sister (elder or younger) = அத்தை (aththai); her husband = மாமா (maama).",
+        "Father's elder brother = பெரியப்பா (periyappa), younger brother = சித்தப்பா (chiththappa); பெரிய (periya) = big / elder.",
+        "Mother's side: her brother (elder or younger) = மாமா (maama); his wife is called அத்தை (aththai) here (also மாமி (maami)).",
+        "Mother's elder sister = பெரியம்மா (periyamma), younger sister = சின்னம்மா (chinnamma); their husbands are பெரியப்பா and சித்தப்பா.",
+        "Puzzles: my father's wife (மனைவி (manaivi)) = அம்மா; my elder brother's elder sister = அக்கா again.",
+        "My mother's daughter-in-law (மருமகள் (marumagal)), i.e. my elder brother's wife = அண்ணி (anni)."
+      ],
+      "vocab": [
+        {
+          "native": "உறவுகள்",
+          "roman": "uravugal",
+          "english": "relations"
+        },
+        {
+          "native": "அப்பா",
+          "roman": "appa",
+          "english": "father"
+        },
+        {
+          "native": "அம்மா",
+          "roman": "amma",
+          "english": "mother"
+        },
+        {
+          "native": "தாத்தா",
+          "roman": "thaaththa",
+          "english": "grandfather"
+        },
+        {
+          "native": "பாட்டி",
+          "roman": "paatti",
+          "english": "grandmother"
+        },
+        {
+          "native": "அண்ணா",
+          "roman": "anna",
+          "english": "elder brother",
+          "note": "also அண்ணன் (annan)"
+        },
+        {
+          "native": "அக்கா",
+          "roman": "akka",
+          "english": "elder sister"
+        },
+        {
+          "native": "தம்பி",
+          "roman": "thambi",
+          "english": "younger brother"
+        },
+        {
+          "native": "தங்கச்சி",
+          "roman": "thangachi",
+          "english": "younger sister",
+          "note": "also தங்கை (thangai)"
+        },
+        {
+          "native": "அத்தை",
+          "roman": "aththai",
+          "english": "aunt: father's sister; also mother's brother's wife",
+          "note": "mother's brother's wife is also called மாமி (maami)"
+        },
+        {
+          "native": "மாமா",
+          "roman": "maama",
+          "english": "uncle: mother's brother; also father's sister's husband"
+        },
+        {
+          "native": "பெரியப்பா",
+          "roman": "periyappa",
+          "english": "uncle: father's elder brother / periyamma's husband"
+        },
+        {
+          "native": "சித்தப்பா",
+          "roman": "chiththappa",
+          "english": "uncle: father's younger brother / chinnamma's husband"
+        },
+        {
+          "native": "பெரியம்மா",
+          "roman": "periyamma",
+          "english": "aunt: mother's elder sister"
+        },
+        {
+          "native": "சின்னம்மா",
+          "roman": "chinnamma",
+          "english": "aunt: mother's younger sister",
+          "note": "also சித்தி (chiththi)"
+        },
+        {
+          "native": "பெரிய",
+          "roman": "periya",
+          "english": "big / elder"
+        },
+        {
+          "native": "மனைவி",
+          "roman": "manaivi",
+          "english": "wife"
+        },
+        {
+          "native": "மருமகள்",
+          "roman": "marumagal",
+          "english": "daughter-in-law"
+        },
+        {
+          "native": "அண்ணி",
+          "roman": "anni",
+          "english": "elder brother's wife (sister-in-law)"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Answer in Tamil: time, place, who, when, why",
+      "startSec": 570,
+      "recap": [
+        "இப்போ மணி என்ன? (ippo mani enna?) = What time is it (now)?",
+        "மணி (mani) is clock time / the hour; நேரம் (neram) is a duration of time.",
+        "நீங்க எங்க இருக்கீங்க? (neenga enga irukkeenga?) = Where do you live? (also எங்க வசிக்கிறீங்க? (enga vasikkireenga?))",
+        "Mango in Tamil = மாம்பழம் (maambazham); தமிழ்ல (thamizhla) = in Tamil. Review the fruit names from lesson 9.",
+        "பக்கத்துல (pakkaththula) = next to: உங்க பக்கத்துல இருக்கிற பையன் யாரு? (unga pakkaththula irukkira paiyan yaaru?) = Who is the boy next to you?",
+        "உங்க பிறந்த நாள் எப்போ? (unga pirandha naal eppo?) = When is your birthday?",
+        "ஏன் போன? (yen pona?) = Why did you go? — போ (po) = go is the base verb; போன = (you) went."
+      ],
+      "vocab": [
+        {
+          "native": "இப்போ மணி என்ன?",
+          "roman": "ippo mani enna?",
+          "english": "What time is it (now)?"
+        },
+        {
+          "native": "மணி",
+          "roman": "mani",
+          "english": "hour / o'clock (clock time)"
+        },
+        {
+          "native": "நேரம்",
+          "roman": "neram",
+          "english": "time (duration)"
+        },
+        {
+          "native": "நீங்க எங்க இருக்கீங்க?",
+          "roman": "neenga enga irukkeenga?",
+          "english": "Where do you live? / Where are you?",
+          "note": "also எங்க வசிக்கிறீங்க? (enga vasikkireenga?)"
+        },
+        {
+          "native": "மாம்பழம்",
+          "roman": "maambazham",
+          "english": "mango"
+        },
+        {
+          "native": "தமிழ்ல",
+          "roman": "thamizhla",
+          "english": "in Tamil"
+        },
+        {
+          "native": "பக்கத்துல",
+          "roman": "pakkaththula",
+          "english": "next to / nearby",
+          "note": "formal பக்கத்தில் (pakkaththil)"
+        },
+        {
+          "native": "உங்க பக்கத்துல இருக்கிற பையன் யாரு?",
+          "roman": "unga pakkaththula irukkira paiyan yaaru?",
+          "english": "Who is the boy next to you?"
+        },
+        {
+          "native": "உங்க பிறந்த நாள் எப்போ?",
+          "roman": "unga pirandha naal eppo?",
+          "english": "When is your birthday?"
+        },
+        {
+          "native": "ஏன் போன?",
+          "roman": "yen pona?",
+          "english": "Why did you go? (informal)",
+          "note": "respectful ஏன் போனீங்க? (yen poneenga?)"
+        },
+        {
+          "native": "போ",
+          "roman": "po",
+          "english": "go (base verb)"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Numbers, phone numbers and telling the time",
+      "startSec": 705,
+      "recap": [
+        "1–10: ஒண்ணு (onnu), ரெண்டு (rendu), மூணு (moonu), நாலு (naalu), அஞ்சு (anju), ஆறு (aaru), ஏழு (ezhu), எட்டு (ettu), ஒம்பது (ombadhu), பத்து (paththu).",
+        "Tens: பத்து, இருபது (irubadhu), முப்பது (muppadhu), நாப்பது (naappadhu), அம்பது (ambadhu), அறுபது (arubadhu), எழுபது (ezhubadhu), எம்பது (embadhu), தொண்ணூறு (thonnooru), நூறு (nooru).",
+        "House, phone and postal numbers are read digit by digit; zero = பூஜ்ஜியம் (poojjiyam) (many simply say \"zero\").",
+        "Age: எனக்கு வயசு இருபத்தி அஞ்சு (enakku vayasu irubaththi anju) = I am 25.",
+        "Room = அறை (arai, with ற) — not அரை (arai, half). எங்க வீட்டுல மூணு அறை இருக்கு = There are three rooms in our house.",
+        "Before 10 = ஒம்பது; before 100 = தொண்ணூத்தி ஒம்பது (thonnooththi ombadhu); after 88 = எம்பத்தி ஒம்பது (embaththi ombadhu).",
+        "Clock times: 5:35 = அஞ்சு முப்பத்தி அஞ்சு; 4:10 = நாலு பத்து; 12:35 = பன்னெண்டு முப்பத்தி அஞ்சு.",
+        "With quarters: 11:15 = பதினொண்ணே கால் (padhinonne kaal); 4:45 = நாலே முக்கால் (naale mukkaal) or நாலு நாப்பத்தி அஞ்சு."
+      ],
+      "vocab": [
+        {
+          "native": "ஒண்ணு",
+          "roman": "onnu",
+          "english": "one (1)",
+          "note": "formal ஒன்று"
+        },
+        {
+          "native": "ரெண்டு",
+          "roman": "rendu",
+          "english": "two (2)",
+          "note": "formal இரண்டு"
+        },
+        {
+          "native": "மூணு",
+          "roman": "moonu",
+          "english": "three (3)",
+          "note": "formal மூன்று"
+        },
+        {
+          "native": "நாலு",
+          "roman": "naalu",
+          "english": "four (4)",
+          "note": "formal நான்கு"
+        },
+        {
+          "native": "அஞ்சு",
+          "roman": "anju",
+          "english": "five (5)",
+          "note": "formal ஐந்து"
+        },
+        {
+          "native": "ஆறு",
+          "roman": "aaru",
+          "english": "six (6)"
+        },
+        {
+          "native": "ஏழு",
+          "roman": "ezhu",
+          "english": "seven (7)"
+        },
+        {
+          "native": "எட்டு",
+          "roman": "ettu",
+          "english": "eight (8)"
+        },
+        {
+          "native": "ஒம்பது",
+          "roman": "ombadhu",
+          "english": "nine (9)",
+          "note": "formal ஒன்பது"
+        },
+        {
+          "native": "பத்து",
+          "roman": "paththu",
+          "english": "ten (10)"
+        },
+        {
+          "native": "இருபது",
+          "roman": "irubadhu",
+          "english": "twenty (20)"
+        },
+        {
+          "native": "முப்பது",
+          "roman": "muppadhu",
+          "english": "thirty (30)"
+        },
+        {
+          "native": "நாப்பது",
+          "roman": "naappadhu",
+          "english": "forty (40)",
+          "note": "formal நாற்பது"
+        },
+        {
+          "native": "அம்பது",
+          "roman": "ambadhu",
+          "english": "fifty (50)",
+          "note": "formal ஐம்பது"
+        },
+        {
+          "native": "அறுபது",
+          "roman": "arubadhu",
+          "english": "sixty (60)"
+        },
+        {
+          "native": "எழுபது",
+          "roman": "ezhubadhu",
+          "english": "seventy (70)"
+        },
+        {
+          "native": "எம்பது",
+          "roman": "embadhu",
+          "english": "eighty (80)",
+          "note": "formal எண்பது"
+        },
+        {
+          "native": "தொண்ணூறு",
+          "roman": "thonnooru",
+          "english": "ninety (90)"
+        },
+        {
+          "native": "நூறு",
+          "roman": "nooru",
+          "english": "hundred (100)"
+        },
+        {
+          "native": "பூஜ்ஜியம்",
+          "roman": "poojjiyam",
+          "english": "zero (0)",
+          "note": "many people just say \"zero\""
+        },
+        {
+          "native": "வயசு",
+          "roman": "vayasu",
+          "english": "age",
+          "note": "formal வயது (vayadhu)"
+        },
+        {
+          "native": "அறை",
+          "roman": "arai",
+          "english": "room",
+          "note": "with ற; plural அறைகள் (araigal). Not அரை (arai) = half"
+        },
+        {
+          "native": "தொண்ணூத்தி ஒம்பது",
+          "roman": "thonnooththi ombadhu",
+          "english": "ninety-nine (99)"
+        },
+        {
+          "native": "எம்பத்தி ஒம்பது",
+          "roman": "embaththi ombadhu",
+          "english": "eighty-nine (89)"
+        },
+        {
+          "native": "அஞ்சு முப்பத்தி அஞ்சு",
+          "roman": "anju muppaththi anju",
+          "english": "5:35"
+        },
+        {
+          "native": "பதினொண்ணே கால்",
+          "roman": "padhinonne kaal",
+          "english": "11:15 (quarter past eleven)",
+          "note": "also பதினொண்ணு பதினஞ்சு (padhinonnu padhinanju)"
+        },
+        {
+          "native": "நாலு பத்து",
+          "roman": "naalu paththu",
+          "english": "4:10"
+        },
+        {
+          "native": "பன்னெண்டு முப்பத்தி அஞ்சு",
+          "roman": "pannendu muppaththi anju",
+          "english": "12:35"
+        },
+        {
+          "native": "நாலே முக்கால்",
+          "roman": "naale mukkaal",
+          "english": "4:45 (quarter to five)",
+          "note": "also நாலு நாப்பத்தி அஞ்சு (naalu naappaththi anju)"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Questions about you: name, work, likes, routine",
+      "startSec": 1083,
+      "recap": [
+        "உங்க பேரு என்ன? (unga peru enna?) = What is your name? → என் பேரு ___ (en peru ___).",
+        "நீங்க என்ன பண்றீங்க? (neenga enna panreenga?) = What are you doing? → நான் தமிழ் கத்துக்கிறேன் (naan thamizh kaththukkiren) = I am learning Tamil.",
+        "பண்ணு (pannu) = do, used after English verbs: ட்ரை பண்ணு (try pannu), லேர்ன் பண்ணு (learn pannu), டிரைவ் பண்ணு (drive pannu).",
+        "உங்களுக்கு என்ன பிடிக்கும்? (ungalukku enna pidikkum?) = What do you like? → எனக்கு ___ ரொம்ப பிடிக்கும்.",
+        "உங்களுக்கு தமிழ் தெரியுமா? (ungalukku thamizh theriyumaa?) is a yes/no question → ஆமா, கொஞ்சம் தெரியும் / இல்ல, தெரியாது.",
+        "எத்தனை மணிக்கு சாப்பிடுவீங்க? (eththanai manikku saappiduveenga?) = At what time will you eat? → எட்டு மணிக்கு சாப்பிடுவேன்.",
+        "எத்தனை மணிக்கு ஸ்கூலுக்கு போவீங்க? = At what time do you go to school? → ஒம்பது மணிக்கு போவேன் (ombadhu manikku poven).",
+        "Birthday: answer with the date — என் பிறந்த நாள் பத்தாம் தேதி (en pirandha naal paththaam thedhi)."
+      ],
+      "vocab": [
+        {
+          "native": "உங்க பேரு என்ன?",
+          "roman": "unga peru enna?",
+          "english": "What is your name? (respectful)"
+        },
+        {
+          "native": "நீங்க என்ன பண்றீங்க?",
+          "roman": "neenga enna panreenga?",
+          "english": "What are you doing?"
+        },
+        {
+          "native": "பண்ணு",
+          "roman": "pannu",
+          "english": "do (used after English verbs)"
+        },
+        {
+          "native": "ட்ரை பண்ணுங்க",
+          "roman": "try pannunga",
+          "english": "please try"
+        },
+        {
+          "native": "நான் தமிழ் கத்துக்கிறேன்",
+          "roman": "naan thamizh kaththukkiren",
+          "english": "I am learning Tamil"
+        },
+        {
+          "native": "உங்களுக்கு என்ன பிடிக்கும்?",
+          "roman": "ungalukku enna pidikkum?",
+          "english": "What do you like?"
+        },
+        {
+          "native": "உங்களுக்கு தமிழ் தெரியுமா?",
+          "roman": "ungalukku thamizh theriyumaa?",
+          "english": "Do you know Tamil?"
+        },
+        {
+          "native": "எத்தனை மணிக்கு",
+          "roman": "eththanai manikku",
+          "english": "at what time"
+        },
+        {
+          "native": "எத்தனை மணிக்கு சாப்பிடுவீங்க?",
+          "roman": "eththanai manikku saappiduveenga?",
+          "english": "At what time will you eat?"
+        },
+        {
+          "native": "எத்தனை மணிக்கு ஸ்கூலுக்கு போவீங்க?",
+          "roman": "eththanai manikku schoolukku poveenga?",
+          "english": "At what time do you go to school?"
+        },
+        {
+          "native": "என் பிறந்த நாள் பத்தாம் தேதி",
+          "roman": "en pirandha naal paththaam thedhi",
+          "english": "My birthday is on the 10th"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Revision: name the body part",
+      "startSec": 1265,
+      "recap": [
+        "தலை (thalai) = head; கழுத்து (kazhuththu) = neck, the part between the head and the shoulders.",
+        "கால் (kaal) = leg; toes = கால் விரல் (kaal viral); fingers = கை விரல் (kai viral).",
+        "We smell with the மூக்கு (mookku) = nose and see with the கண் (kan) = eye.",
+        "Where the arms begin = தோள்பட்டை (tholpattai) = shoulder.",
+        "Three body parts used for eating: கை (kai) = hand, வாய் (vaai) = mouth, பல் (pal) = teeth (and நாக்கு (naakku) = tongue to taste).",
+        "The full body-parts list is in the lesson 5 document — revise it."
+      ],
+      "vocab": [
+        {
+          "native": "தலை",
+          "roman": "thalai",
+          "english": "head"
+        },
+        {
+          "native": "கால்",
+          "roman": "kaal",
+          "english": "leg",
+          "note": "also means \"quarter\""
+        },
+        {
+          "native": "கால் விரல்",
+          "roman": "kaal viral",
+          "english": "toe(s)"
+        },
+        {
+          "native": "மூக்கு",
+          "roman": "mookku",
+          "english": "nose"
+        },
+        {
+          "native": "கண்",
+          "roman": "kan",
+          "english": "eye"
+        },
+        {
+          "native": "தோள்பட்டை",
+          "roman": "tholpattai",
+          "english": "shoulder"
+        },
+        {
+          "native": "கை",
+          "roman": "kai",
+          "english": "hand / arm"
+        },
+        {
+          "native": "வாய்",
+          "roman": "vaai",
+          "english": "mouth"
+        },
+        {
+          "native": "பல்",
+          "roman": "pal",
+          "english": "tooth / teeth"
+        },
+        {
+          "native": "நாக்கு",
+          "roman": "naakku",
+          "english": "tongue"
+        },
+        {
+          "native": "கழுத்து",
+          "roman": "kazhuththu",
+          "english": "neck"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Picture words: singular and plural, sky and kite",
+      "startSec": 1353,
+      "recap": [
+        "நாய்க்குட்டி (naaikkutti) = puppy (நாய் dog + குட்டி young one).",
+        "கூடை (koodai) = basket: கூடையில பழங்கள் இருக்கு (koodaiyila pazhangal irukku) = There are fruits in the basket.",
+        "Plural with -கள் (-gal): பழம் (pazham) fruit → பழங்கள் (pazhangal) fruits; a final -ம் becomes -ங்கள்.",
+        "மலை (malai) = mountain; வானம் (vaanam) = sky; மேகம் (megam) = cloud; பட்டம் (pattam) = kite.",
+        "Yes/no check: இது பட்டமா? (idhu pattamaa?) = Is this a kite? → இல்ல, இது கை (illa, idhu kai) = No, it is a hand."
+      ],
+      "vocab": [
+        {
+          "native": "நாய்க்குட்டி",
+          "roman": "naaikkutti",
+          "english": "puppy"
+        },
+        {
+          "native": "கூடை",
+          "roman": "koodai",
+          "english": "basket"
+        },
+        {
+          "native": "பழம்",
+          "roman": "pazham",
+          "english": "fruit"
+        },
+        {
+          "native": "பழங்கள்",
+          "roman": "pazhangal",
+          "english": "fruits"
+        },
+        {
+          "native": "மலை",
+          "roman": "malai",
+          "english": "mountain"
+        },
+        {
+          "native": "வானம்",
+          "roman": "vaanam",
+          "english": "sky"
+        },
+        {
+          "native": "மேகம்",
+          "roman": "megam",
+          "english": "cloud"
+        },
+        {
+          "native": "பட்டம்",
+          "roman": "pattam",
+          "english": "kite"
+        },
+        {
+          "native": "இது பட்டமா?",
+          "roman": "idhu pattamaa?",
+          "english": "Is this a kite?"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "Order groceries by phone, give your address, introduce yourself",
+      "startSec": 1443,
+      "recap": [
+        "Order with எனக்கு ___ வேணும் (enakku ___ venum) = I need ___, then வீட்டுக்கு டெலிவரி பண்ணுங்க (veettukku delivery pannunga) = please deliver home.",
+        "ஒரு கிலோ உப்பு (oru kilo uppu) = 1 kg salt; ரெண்டரை கிலோ பருப்பு (rendarai kilo paruppu) = 2½ kg lentils (ரெண்டு + அரை).",
+        "ஒண்ணே கால் கிலோ மிளகு (onne kaal kilo milagu) = 1¼ kg pepper — ஒண்ணு + கால் with the -ஏ link, like பத்தே கால்.",
+        "மூணு லிட்டர் பால் (moonu littar paal) = 3 litres of milk; ரெண்டு லிட்டர் எண்ணெய் (rendu littar ennei) = 2 litres of oil.",
+        "Address in Tamil: கதவு எண் (kadhavu en) = door number, then cross, தெரு (theru) = street; முகவரி (mugavari) = address (people also say அட்ரஸ்).",
+        "Introduce yourself in at least seven sentences: என் பேரு ___, நான் ___ல இருக்கேன், நான் ___ ஸ்கூல்ல படிக்கிறேன் / ___ல வேலை செய்றேன், எனக்கு வயசு ___, எனக்கு ___ பிடிக்கும்…"
+      ],
+      "vocab": [
+        {
+          "native": "உப்பு",
+          "roman": "uppu",
+          "english": "salt"
+        },
+        {
+          "native": "பருப்பு",
+          "roman": "paruppu",
+          "english": "lentils (dal)"
+        },
+        {
+          "native": "மிளகு",
+          "roman": "milagu",
+          "english": "pepper"
+        },
+        {
+          "native": "பால்",
+          "roman": "paal",
+          "english": "milk"
+        },
+        {
+          "native": "எண்ணெய்",
+          "roman": "ennei",
+          "english": "oil",
+          "note": "spoken often எண்ண (enna)"
+        },
+        {
+          "native": "கிலோ",
+          "roman": "kilo",
+          "english": "kilogram"
+        },
+        {
+          "native": "லிட்டர்",
+          "roman": "littar",
+          "english": "litre"
+        },
+        {
+          "native": "ஒரு கிலோ உப்பு",
+          "roman": "oru kilo uppu",
+          "english": "1 kg of salt"
+        },
+        {
+          "native": "ரெண்டரை கிலோ பருப்பு",
+          "roman": "rendarai kilo paruppu",
+          "english": "2½ kg of lentils"
+        },
+        {
+          "native": "ஒண்ணே கால் கிலோ மிளகு",
+          "roman": "onne kaal kilo milagu",
+          "english": "1¼ kg of pepper"
+        },
+        {
+          "native": "மூணு லிட்டர் பால்",
+          "roman": "moonu littar paal",
+          "english": "3 litres of milk"
+        },
+        {
+          "native": "வீட்டுக்கு டெலிவரி பண்ணுங்க",
+          "roman": "veettukku delivery pannunga",
+          "english": "please deliver (it) to my home"
+        },
+        {
+          "native": "கதவு எண்",
+          "roman": "kadhavu en",
+          "english": "door number (house number)"
+        },
+        {
+          "native": "தெரு",
+          "roman": "theru",
+          "english": "street"
+        },
+        {
+          "native": "முகவரி",
+          "roman": "mugavari",
+          "english": "address",
+          "note": "also அட்ரஸ் (address)"
+        },
+        {
+          "native": "என் பேரு",
+          "roman": "en peru",
+          "english": "my name (is)"
+        },
+        {
+          "native": "நான் சென்னையில இருக்கேன்",
+          "roman": "naan chennaiyila irukken",
+          "english": "I live in Chennai"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Picture practice: fruits in the fridge",
+      "startSec": 1687,
+      "recap": [
+        "ஃப்ரிட்ஜுக்கு உள்ள (fridgekku ulla) = inside the fridge; மேசை மேல (mesai mela) = on the table; கூடையில (koodaiyila) = in the basket.",
+        "Shelves by order: முதல் (mudhal) = first, ரெண்டாவது (rendaavadhu) = second, மூணாவது (moonaavadhu) = third → முதல் ஷெல்ஃப்ல (mudhal shelf-la) = on the first shelf.",
+        "Fruits: திராட்சை (thiraatchai) grapes, தேங்காய் (thengaai) coconut, பலாப்பழம் (palaappazham) jackfruit, தர்பூசணி (tharboosani) watermelon, மாம்பழம் mango, வாழைப்பழம் (vaazhaippazham) banana, ஸ்ட்ராபெர்ரி strawberry.",
+        "கதவுல (kadhavula) = in the door (of the fridge).",
+        "Pattern: [place] + [fruit] + இருக்கு — ரெண்டாவது ஷெல்ஃப்ல தேங்காய் இருக்கு = There is a coconut on the second shelf.",
+        "Use the new colours too: சிவப்பு ஸ்ட்ராபெர்ரி (sivappu strawberry) = red strawberry, பச்ச திராட்சை (pachcha thiraatchai) = green grapes."
+      ],
+      "vocab": [
+        {
+          "native": "ஃப்ரிட்ஜுக்கு உள்ள",
+          "roman": "fridgekku ulla",
+          "english": "inside the fridge"
+        },
+        {
+          "native": "முதல்",
+          "roman": "mudhal",
+          "english": "first"
+        },
+        {
+          "native": "ரெண்டாவது",
+          "roman": "rendaavadhu",
+          "english": "second"
+        },
+        {
+          "native": "மூணாவது",
+          "roman": "moonaavadhu",
+          "english": "third"
+        },
+        {
+          "native": "ஷெல்ஃப்ல",
+          "roman": "shelf-la",
+          "english": "on the shelf"
+        },
+        {
+          "native": "கதவுல",
+          "roman": "kadhavula",
+          "english": "in the door",
+          "note": "கதவு (kadhavu) = door"
+        },
+        {
+          "native": "திராட்சை",
+          "roman": "thiraatchai",
+          "english": "grapes",
+          "note": "also திராட்சைப் பழம்"
+        },
+        {
+          "native": "தேங்காய்",
+          "roman": "thengaai",
+          "english": "coconut"
+        },
+        {
+          "native": "பலாப்பழம்",
+          "roman": "palaappazham",
+          "english": "jackfruit"
+        },
+        {
+          "native": "தர்பூசணி",
+          "roman": "tharboosani",
+          "english": "watermelon"
+        },
+        {
+          "native": "வாழைப்பழம்",
+          "roman": "vaazhaippazham",
+          "english": "banana"
+        },
+        {
+          "native": "ஸ்ட்ராபெர்ரி",
+          "roman": "strawberry",
+          "english": "strawberry"
+        },
+        {
+          "native": "மேசை மேல",
+          "roman": "mesai mela",
+          "english": "on the table"
+        },
+        {
+          "native": "கூடையில",
+          "roman": "koodaiyila",
+          "english": "in the basket"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "Picture practice: the library",
+      "startSec": 2012,
+      "recap": [
+        "இது என்ன இடம்? (idhu enna idam?) = What place is this? → இது ஒரு லைப்ரரி / நூலகம் (noolagam) = This is a library.",
+        "இங்க எத்தனை குழந்தைங்க இருக்காங்க? (inga eththanai kuzhandhainga irukkaanga?) = How many children are here? → நாலு குழந்தைங்க.",
+        "குழந்தை (kuzhandhai) = child; spoken plural குழந்தைங்க (kuzhandhainga), written குழந்தைகள்.",
+        "சுவர்ல படம் இருக்கா? (suvarla padam irukkaa?) = Is there a picture on the wall? → இல்ல, சுவர்ல சார்ட் இருக்கு.",
+        "சோஃபா மேல ரெண்டு குழந்தைங்க உட்கார்ந்திருக்காங்க (sofa mela rendu kuzhandhainga utkaarndhirukkaanga) = Two children are sitting on the sofa.",
+        "நிறைய (niraiya) = many / a lot: ஷெல்ஃப்ல நிறைய புத்தகங்கள் இருக்கு = There are many books on the shelf.",
+        "Other things in the room: கடிகாரம் (kadigaaram) = clock, ஜன்னல் (jannal) = window, அறை (arai) = room.",
+        "Finish by filling in the meanings table — all its words were taught in earlier lessons."
+      ],
+      "vocab": [
+        {
+          "native": "இது என்ன இடம்?",
+          "roman": "idhu enna idam?",
+          "english": "What place is this?"
+        },
+        {
+          "native": "நூலகம்",
+          "roman": "noolagam",
+          "english": "library",
+          "note": "spoken often லைப்ரரி (library)"
+        },
+        {
+          "native": "குழந்தை",
+          "roman": "kuzhandhai",
+          "english": "child"
+        },
+        {
+          "native": "குழந்தைங்க",
+          "roman": "kuzhandhainga",
+          "english": "children",
+          "note": "written குழந்தைகள் (kuzhandhaigal)"
+        },
+        {
+          "native": "இங்க எத்தனை குழந்தைங்க இருக்காங்க?",
+          "roman": "inga eththanai kuzhandhainga irukkaanga?",
+          "english": "How many children are here?"
+        },
+        {
+          "native": "சுவர்",
+          "roman": "suvar",
+          "english": "wall"
+        },
+        {
+          "native": "சுவர்ல படம் இருக்கா?",
+          "roman": "suvarla padam irukkaa?",
+          "english": "Is there a picture on the wall?"
+        },
+        {
+          "native": "சோஃபா மேல ரெண்டு குழந்தைங்க உட்கார்ந்திருக்காங்க",
+          "roman": "sofa mela rendu kuzhandhainga utkaarndhirukkaanga",
+          "english": "Two children are sitting on the sofa"
+        },
+        {
+          "native": "நிறைய",
+          "roman": "niraiya",
+          "english": "many / a lot"
+        },
+        {
+          "native": "புத்தகங்கள்",
+          "roman": "puththagangal",
+          "english": "books"
+        },
+        {
+          "native": "கடிகாரம்",
+          "roman": "kadigaaram",
+          "english": "clock"
+        },
+        {
+          "native": "ஜன்னல்",
+          "roman": "jannal",
+          "english": "window"
+        }
+      ]
+    },
+    {
+      "id": "s12",
+      "title": "Describe the pictures and keep speaking",
+      "startSec": 2373,
+      "recap": [
+        "Make your own sentences about a picture: நிறைய வாழைப்பழம் இருக்கு (niraiya vaazhaippazham irukku) = There are a lot of bananas.",
+        "Colours in a sentence: டிரஸ் கலர் நீலம் (dress colour neelam) = The dress colour is blue.",
+        "பிறந்த நாள் கொண்டாட்டம் (pirandha naal kondaattam) = birthday celebration (people also say birthday party).",
+        "Level 1 is complete — keep using what you learned and speak to others in Tamil: தமிழ்ல பேசுங்க (thamizhla pesunga).",
+        "The class ends with நன்றி (nandri) = thank you."
+      ],
+      "vocab": [
+        {
+          "native": "நிறைய வாழைப்பழம் இருக்கு",
+          "roman": "niraiya vaazhaippazham irukku",
+          "english": "There are a lot of bananas"
+        },
+        {
+          "native": "டிரஸ் கலர் நீலம்",
+          "roman": "dress colour neelam",
+          "english": "The dress colour is blue"
+        },
+        {
+          "native": "கொண்டாட்டம்",
+          "roman": "kondaattam",
+          "english": "celebration"
+        },
+        {
+          "native": "பிறந்த நாள் கொண்டாட்டம்",
+          "roman": "pirandha naal kondaattam",
+          "english": "birthday celebration"
+        },
+        {
+          "native": "தமிழ்ல பேசுங்க",
+          "roman": "thamizhla pesunga",
+          "english": "speak in Tamil (please)",
+          "note": "பேசு (pesu) = speak"
+        },
+        {
+          "native": "நன்றி",
+          "roman": "nandri",
+          "english": "thank you"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ta-l10-q001",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "The lesson opens with this question. What does it mean?",
+      "promptNative": "சாப்டீங்களா?",
+      "promptRoman": "saapteengalaa?",
+      "options": [
+        {
+          "text": "Did you eat?"
+        },
+        {
+          "text": "What did you eat?"
+        },
+        {
+          "text": "I ate."
+        },
+        {
+          "text": "Shall we eat?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "சாப்டீங்களா? = Did you eat?",
+        "why": "சாப்டீங்க (you ate) + -ஆ (yes/no question).",
+        "remember": "Final -aa = yes/no question."
+      }
+    },
+    {
+      "id": "ta-l10-q002",
+      "sectionId": "s1",
+      "type": "usage",
+      "prompt": "Asked சாப்டீங்களா? after you have had lunch, what do you reply?",
+      "options": [
+        {
+          "text": "நான் சாப்பிடல",
+          "roman": "naan saappidala"
+        },
+        {
+          "text": "நான் சாப்டேன்",
+          "roman": "naan saapten"
+        },
+        {
+          "text": "நான் சாப்பிடணும்",
+          "roman": "naan saappidanum"
+        },
+        {
+          "text": "எனக்கு பசிக்குது",
+          "roman": "enakku pasikkudhu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நான் சாப்டேன் = I ate",
+        "why": "சாப்பிடல = didn't eat; சாப்பிடணும் = have to eat; பசிக்குது = hungry.",
+        "remember": "saapten = I ate."
+      }
+    },
+    {
+      "id": "ta-l10-q003",
+      "sectionId": "s1",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"I didn't eat.\"",
+      "options": [
+        {
+          "text": "நான் சாப்டேன்",
+          "roman": "naan saapten"
+        },
+        {
+          "text": "சாப்டீங்களா?",
+          "roman": "saapteengalaa?"
+        },
+        {
+          "text": "நான் சாப்பிடுவேன்",
+          "roman": "naan saappiduven"
+        },
+        {
+          "text": "நான் சாப்பிடல",
+          "roman": "naan saappidala"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நான் சாப்பிடல = I didn't eat",
+        "why": "Spoken past negative = verb + -ல (-la); formal சாப்பிடவில்லை.",
+        "remember": "-la at the end = didn't."
+      }
+    },
+    {
+      "id": "ta-l10-q004",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "What does the teacher ask next?",
+      "promptNative": "படிச்சீங்களா?",
+      "promptRoman": "padichcheengalaa?",
+      "options": [
+        {
+          "text": "Are you studying now?"
+        },
+        {
+          "text": "Shall we study?"
+        },
+        {
+          "text": "Did you study?"
+        },
+        {
+          "text": "I studied."
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "படிச்சீங்களா? = Did you study / read?",
+        "why": "படி (study/read) in the past \"you\" form + -ஆ question.",
+        "remember": "padi → padichcheenga → padichcheengalaa?"
+      }
+    },
+    {
+      "id": "ta-l10-q005",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "What does this mean?",
+      "promptNative": "கத்துக்கிட்டீங்களா?",
+      "promptRoman": "kaththukkitteengalaa?",
+      "options": [
+        {
+          "text": "Do you know?"
+        },
+        {
+          "text": "Did you learn?"
+        },
+        {
+          "text": "I am learning."
+        },
+        {
+          "text": "Did you eat?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "கத்துக்கிட்டீங்களா? = Did you learn?",
+        "why": "கத்துக்கோ = learn; past \"you\" + -ஆ makes it a yes/no question.",
+        "remember": "kaththukko = learn."
+      }
+    },
+    {
+      "id": "ta-l10-q006",
+      "sectionId": "s1",
+      "type": "usage",
+      "prompt": "Asked படிச்சீங்களா? but you didn't study, which word starts your answer?",
+      "options": [
+        {
+          "text": "இல்ல",
+          "roman": "illa"
+        },
+        {
+          "text": "ஆமா",
+          "roman": "aamaa"
+        },
+        {
+          "text": "வணக்கம்",
+          "roman": "vanakkam"
+        },
+        {
+          "text": "பதில்",
+          "roman": "badhil"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இல்ல (illa) = no",
+        "why": "A yes/no question takes ஆமா (yes) or இல்ல (no); வணக்கம் is a greeting, பதில் means answer.",
+        "remember": "aamaa = yes, illa = no."
+      }
+    },
+    {
+      "id": "ta-l10-q007",
+      "sectionId": "s1",
+      "type": "grammar",
+      "prompt": "According to the teacher, what is the best way to learn to speak Tamil?",
+      "options": [
+        {
+          "text": "Wait until your grammar is perfect before speaking"
+        },
+        {
+          "text": "Only read Tamil books first"
+        },
+        {
+          "text": "Speak Tamil even if you make mistakes, ideally with someone who corrects you"
+        },
+        {
+          "text": "Avoid all English words from day one"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "Speak, make mistakes and get corrected",
+        "why": "The teacher says trying to speak (and being corrected) is the quickest way.",
+        "remember": "Mistakes are part of speaking."
+      }
+    },
+    {
+      "id": "ta-l10-q008",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "The teacher asks you to post your பதில் in the comments. What is a பதில் (badhil)?",
+      "options": [
+        {
+          "text": "a question"
+        },
+        {
+          "text": "a lesson"
+        },
+        {
+          "text": "a name"
+        },
+        {
+          "text": "an answer"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பதில் (badhil) = answer",
+        "why": "கேள்வி is a question; பதில் is what you reply.",
+        "remember": "badhil = answer."
+      }
+    },
+    {
+      "id": "ta-l10-q009",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "What is \"red\" in Tamil?",
+      "options": [
+        {
+          "text": "சிவப்பு",
+          "roman": "sivappu"
+        },
+        {
+          "text": "பச்சை",
+          "roman": "pachchai"
+        },
+        {
+          "text": "மஞ்சள்",
+          "roman": "manjal"
+        },
+        {
+          "text": "கருப்பு",
+          "roman": "karuppu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "சிவப்பு (sivappu) = red",
+        "why": "பச்சை = green, மஞ்சள் = yellow, கருப்பு = black.",
+        "remember": "sivappu also heard as sigappu."
+      }
+    },
+    {
+      "id": "ta-l10-q010",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What colour is this?",
+      "promptNative": "நீலம்",
+      "promptRoman": "neelam",
+      "options": [
+        {
+          "text": "green"
+        },
+        {
+          "text": "blue"
+        },
+        {
+          "text": "black"
+        },
+        {
+          "text": "white"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நீலம் (neelam) = blue",
+        "why": "Green is பச்சை, black கருப்பு, white வெள்ளை.",
+        "remember": "neelam = blue (like the sky)."
+      }
+    },
+    {
+      "id": "ta-l10-q011",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "How do you say \"green colour\" the everyday way?",
+      "options": [
+        {
+          "text": "மஞ்ச கலர்",
+          "roman": "manja colour"
+        },
+        {
+          "text": "நீல கலர்",
+          "roman": "neela colour"
+        },
+        {
+          "text": "வெள்ள கலர்",
+          "roman": "vella colour"
+        },
+        {
+          "text": "பச்ச கலர்",
+          "roman": "pachcha colour"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பச்ச கலர் (pachcha colour) = green",
+        "why": "பச்சை clips to பச்ச before கலர் in speech.",
+        "remember": "pachchai → pachcha colour."
+      }
+    },
+    {
+      "id": "ta-l10-q012",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What colour is மஞ்ச கலர் (manja colour)?",
+      "options": [
+        {
+          "text": "red"
+        },
+        {
+          "text": "green"
+        },
+        {
+          "text": "yellow"
+        },
+        {
+          "text": "blue"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "மஞ்ச கலர் = yellow",
+        "why": "From மஞ்சள் (manjal) = yellow, clipped in speech.",
+        "remember": "manjal = yellow."
+      }
+    },
+    {
+      "id": "ta-l10-q013",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "What is \"black\" in Tamil?",
+      "options": [
+        {
+          "text": "வெள்ளை",
+          "roman": "vellai"
+        },
+        {
+          "text": "சிவப்பு",
+          "roman": "sivappu"
+        },
+        {
+          "text": "நீலம்",
+          "roman": "neelam"
+        },
+        {
+          "text": "கருப்பு",
+          "roman": "karuppu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "கருப்பு (karuppu) = black",
+        "why": "வெள்ளை is its opposite, white.",
+        "remember": "karuppu = black, vellai = white."
+      }
+    },
+    {
+      "id": "ta-l10-q014",
+      "sectionId": "s2",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "வெள்ள கலர்",
+      "promptRoman": "vella colour",
+      "options": [
+        {
+          "text": "white"
+        },
+        {
+          "text": "black"
+        },
+        {
+          "text": "yellow"
+        },
+        {
+          "text": "red"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "வெள்ள கலர் = white",
+        "why": "Spoken clip of வெள்ளை (vellai).",
+        "remember": "vellai / vella = white."
+      }
+    },
+    {
+      "id": "ta-l10-q015",
+      "sectionId": "s2",
+      "type": "grammar",
+      "prompt": "நிறம் (niram) means colour. What do people mostly say in everyday speech instead?",
+      "options": [
+        {
+          "text": "படம்",
+          "roman": "padam"
+        },
+        {
+          "text": "நேரம்",
+          "roman": "neram"
+        },
+        {
+          "text": "கலர்",
+          "roman": "colour"
+        },
+        {
+          "text": "பேரு",
+          "roman": "peru"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "கலர் (colour)",
+        "why": "The teacher says நிறம் is hardly used in speech; the English loan கலர் is normal.",
+        "remember": "Spoken: ___ colour."
+      }
+    },
+    {
+      "id": "ta-l10-q016",
+      "sectionId": "s2",
+      "type": "grammar",
+      "prompt": "How does நீலம் (neelam) change when you say \"blue colour\"?",
+      "options": [
+        {
+          "text": "நீலம் கலர்",
+          "roman": "neelam colour"
+        },
+        {
+          "text": "நீல கலர்",
+          "roman": "neela colour"
+        },
+        {
+          "text": "நீலா கலர்",
+          "roman": "neelaa colour"
+        },
+        {
+          "text": "நீலு கலர்",
+          "roman": "neelu colour"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நீல கலர் (neela colour)",
+        "why": "The final -ம் drops before the next word.",
+        "remember": "neelam → neela colour."
+      }
+    },
+    {
+      "id": "ta-l10-q017",
+      "sectionId": "s2",
+      "type": "usage",
+      "prompt": "Someone asks பால் என்ன கலர்? (What colour is milk?). What do you say?",
+      "options": [
+        {
+          "text": "கருப்பு கலர்",
+          "roman": "karuppu colour"
+        },
+        {
+          "text": "பச்ச கலர்",
+          "roman": "pachcha colour"
+        },
+        {
+          "text": "வெள்ள கலர்",
+          "roman": "vella colour"
+        },
+        {
+          "text": "சிவப்பு கலர்",
+          "roman": "sivappu colour"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "வெள்ள கலர் = white",
+        "why": "Milk is white = வெள்ளை / வெள்ள கலர்.",
+        "remember": "paal = milk, vella = white."
+      }
+    },
+    {
+      "id": "ta-l10-q018",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "சிகப்பு (sigappu) is another everyday form of which colour?",
+      "options": [
+        {
+          "text": "சிவப்பு",
+          "roman": "sivappu"
+        },
+        {
+          "text": "பச்சை",
+          "roman": "pachchai"
+        },
+        {
+          "text": "மஞ்சள்",
+          "roman": "manjal"
+        },
+        {
+          "text": "வெள்ளை",
+          "roman": "vellai"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "சிகப்பு = சிவப்பு = red",
+        "why": "Both forms are used for red.",
+        "remember": "sigappu / sivappu = red."
+      }
+    },
+    {
+      "id": "ta-l10-q019",
+      "sectionId": "s3",
+      "type": "meaning",
+      "prompt": "What does உறவுகள் (uravugal) mean?",
+      "options": [
+        {
+          "text": "colours"
+        },
+        {
+          "text": "numbers"
+        },
+        {
+          "text": "body parts"
+        },
+        {
+          "text": "relations / relationships"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உறவுகள் = relations",
+        "why": "குடும்ப உறவுகள் = family relations.",
+        "remember": "uravu = relation, -gal = plural."
+      }
+    },
+    {
+      "id": "ta-l10-q020",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "What do you call your grandmother?",
+      "options": [
+        {
+          "text": "தாத்தா",
+          "roman": "thaaththa"
+        },
+        {
+          "text": "பாட்டி",
+          "roman": "paatti"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "aththai"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பாட்டி (paatti) = grandmother",
+        "why": "தாத்தா = grandfather; அத்தை = aunt; அக்கா = elder sister.",
+        "remember": "thaaththa & paatti = grandparents."
+      }
+    },
+    {
+      "id": "ta-l10-q021",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "What is \"younger sister\" in spoken Tamil?",
+      "options": [
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        },
+        {
+          "text": "தம்பி",
+          "roman": "thambi"
+        },
+        {
+          "text": "அண்ணி",
+          "roman": "anni"
+        },
+        {
+          "text": "தங்கச்சி",
+          "roman": "thangachi"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "தங்கச்சி (thangachi) = younger sister (also தங்கை)",
+        "why": "அக்கா = elder sister, தம்பி = younger brother.",
+        "remember": "thangachi = little sister."
+      }
+    },
+    {
+      "id": "ta-l10-q022",
+      "sectionId": "s3",
+      "type": "meaning",
+      "prompt": "Who is your அத்தை (aththai) on your father's side?",
+      "options": [
+        {
+          "text": "father's elder brother"
+        },
+        {
+          "text": "mother's elder sister"
+        },
+        {
+          "text": "father's sister (elder or younger)"
+        },
+        {
+          "text": "grandmother"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அத்தை = father's sister",
+        "why": "Age doesn't matter: elder or younger, she is அத்தை.",
+        "remember": "Dad's sister = aththai."
+      }
+    },
+    {
+      "id": "ta-l10-q023",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "What do you call your father's sister's husband?",
+      "options": [
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        },
+        {
+          "text": "சித்தப்பா",
+          "roman": "chiththappa"
+        },
+        {
+          "text": "தாத்தா",
+          "roman": "thaaththa"
+        },
+        {
+          "text": "அண்ணா",
+          "roman": "anna"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "மாமா (maama)",
+        "why": "அத்தை's husband is மாமா, the same word as mother's brother.",
+        "remember": "aththai + maama go together."
+      }
+    },
+    {
+      "id": "ta-l10-q024",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "What do you call your father's elder brother?",
+      "options": [
+        {
+          "text": "சித்தப்பா",
+          "roman": "chiththappa"
+        },
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        },
+        {
+          "text": "தாத்தா",
+          "roman": "thaaththa"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பெரியப்பா (periyappa)",
+        "why": "பெரிய (big/elder) + அப்பா; the younger one is சித்தப்பா.",
+        "remember": "periya = big."
+      }
+    },
+    {
+      "id": "ta-l10-q025",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "What do you call your mother's younger sister?",
+      "options": [
+        {
+          "text": "பெரியம்மா",
+          "roman": "periyamma"
+        },
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "aththai"
+        },
+        {
+          "text": "பாட்டி",
+          "roman": "paatti"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "சின்னம்மா (chinnamma) (also சித்தி)",
+        "why": "பெரியம்மா is the elder sister; அத்தை is on father's side.",
+        "remember": "chinna = younger."
+      }
+    },
+    {
+      "id": "ta-l10-q026",
+      "sectionId": "s3",
+      "type": "usage",
+      "prompt": "Your பெரியம்மா's husband — what do you call him?",
+      "options": [
+        {
+          "text": "சித்தப்பா",
+          "roman": "chiththappa"
+        },
+        {
+          "text": "மாமா",
+          "roman": "maama"
+        },
+        {
+          "text": "பெரியப்பா",
+          "roman": "periyappa"
+        },
+        {
+          "text": "அண்ணா",
+          "roman": "anna"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பெரியப்பா (periyappa)",
+        "why": "periyamma ↔ periyappa; chinnamma ↔ chiththappa.",
+        "remember": "Same prefix for husband and wife."
+      }
+    },
+    {
+      "id": "ta-l10-q027",
+      "sectionId": "s3",
+      "type": "usage",
+      "prompt": "Puzzle: who is my அப்பாவோட மனைவி (father's wife)?",
+      "options": [
+        {
+          "text": "அத்தை",
+          "roman": "aththai"
+        },
+        {
+          "text": "பாட்டி",
+          "roman": "paatti"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        },
+        {
+          "text": "அம்மா",
+          "roman": "amma"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அம்மா (amma) = mother",
+        "why": "மனைவி = wife; father's wife is mother.",
+        "remember": "manaivi = wife."
+      }
+    },
+    {
+      "id": "ta-l10-q028",
+      "sectionId": "s3",
+      "type": "usage",
+      "prompt": "Puzzle: who is my அண்ணாவோட அக்கா (my elder brother's elder sister)?",
+      "options": [
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        },
+        {
+          "text": "தங்கச்சி",
+          "roman": "thangachi"
+        },
+        {
+          "text": "அத்தை",
+          "roman": "aththai"
+        },
+        {
+          "text": "அண்ணி",
+          "roman": "anni"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அக்கா (akka) again",
+        "why": "Anyone older than my elder brother and his sister is also my elder sister.",
+        "remember": "Older sister = akka, always."
+      }
+    },
+    {
+      "id": "ta-l10-q029",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "Puzzle: my mother's மருமகள் (daughter-in-law), i.e. my elder brother's wife, is my…",
+      "options": [
+        {
+          "text": "அத்தை",
+          "roman": "aththai"
+        },
+        {
+          "text": "அக்கா",
+          "roman": "akka"
+        },
+        {
+          "text": "அண்ணி",
+          "roman": "anni"
+        },
+        {
+          "text": "சின்னம்மா",
+          "roman": "chinnamma"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அண்ணி (anni)",
+        "why": "மருமகள் = daughter-in-law; from my side, elder brother's wife = அண்ணி.",
+        "remember": "anna → anni."
+      }
+    },
+    {
+      "id": "ta-l10-q030",
+      "sectionId": "s4",
+      "type": "meaning",
+      "prompt": "What does this mean?",
+      "promptNative": "இப்போ மணி என்ன?",
+      "promptRoman": "ippo mani enna?",
+      "options": [
+        {
+          "text": "How long will it take?"
+        },
+        {
+          "text": "What time is it now?"
+        },
+        {
+          "text": "When is your birthday?"
+        },
+        {
+          "text": "Where are you now?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இப்போ மணி என்ன? = What time is it now?",
+        "why": "மணி = clock time; இப்போ = now.",
+        "remember": "mani enna = what time."
+      }
+    },
+    {
+      "id": "ta-l10-q031",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "Which word is used for a duration of time (e.g. \"two hours\"), not the clock time?",
+      "options": [
+        {
+          "text": "மணி",
+          "roman": "mani"
+        },
+        {
+          "text": "நாள்",
+          "roman": "naal"
+        },
+        {
+          "text": "தேதி",
+          "roman": "thedhi"
+        },
+        {
+          "text": "நேரம்",
+          "roman": "neram"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நேரம் (neram) = time as duration",
+        "why": "The teacher: மணி for the hour on the clock, நேரம் for duration.",
+        "remember": "rendu mani neram = two hours."
+      }
+    },
+    {
+      "id": "ta-l10-q032",
+      "sectionId": "s4",
+      "type": "translate-to-tamil",
+      "prompt": "Ask \"Where do you live?\" respectfully.",
+      "options": [
+        {
+          "text": "நீங்க எங்க இருக்கீங்க?",
+          "roman": "neenga enga irukkeenga?"
+        },
+        {
+          "text": "நீ எங்க போன?",
+          "roman": "nee enga pona?"
+        },
+        {
+          "text": "உங்க பேரு என்ன?",
+          "roman": "unga peru enna?"
+        },
+        {
+          "text": "நீங்க எப்படி இருக்கீங்க?",
+          "roman": "neenga eppadi irukkeenga?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நீங்க எங்க இருக்கீங்க?",
+        "why": "எங்க = where; எப்படி = how (that one is \"How are you?\").",
+        "remember": "enga = where."
+      }
+    },
+    {
+      "id": "ta-l10-q033",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "How do you say \"mango\" in Tamil?",
+      "options": [
+        {
+          "text": "வாழைப்பழம்",
+          "roman": "vaazhaippazham"
+        },
+        {
+          "text": "பலாப்பழம்",
+          "roman": "palaappazham"
+        },
+        {
+          "text": "மாம்பழம்",
+          "roman": "maambazham"
+        },
+        {
+          "text": "தேங்காய்",
+          "roman": "thengaai"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "மாம்பழம் (maambazham) = mango",
+        "why": "வாழைப்பழம் = banana, பலாப்பழம் = jackfruit, தேங்காய் = coconut.",
+        "remember": "maam + pazham = mango fruit."
+      }
+    },
+    {
+      "id": "ta-l10-q034",
+      "sectionId": "s4",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "உங்க பக்கத்துல இருக்கிற பையன் யாரு?",
+      "promptRoman": "unga pakkaththula irukkira paiyan yaaru?",
+      "options": [
+        {
+          "text": "Who is the boy next to you?"
+        },
+        {
+          "text": "Where is your son?"
+        },
+        {
+          "text": "Who is the boy in your house?"
+        },
+        {
+          "text": "Is the boy next to you?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "Who is the boy next to you?",
+        "why": "பக்கத்துல = next to; இருக்கிற பையன் = the boy who is; யாரு = who.",
+        "remember": "pakkaththula = next to."
+      }
+    },
+    {
+      "id": "ta-l10-q035",
+      "sectionId": "s4",
+      "type": "translate-to-tamil",
+      "prompt": "Ask \"When is your birthday?\"",
+      "options": [
+        {
+          "text": "உங்க பிறந்த நாள் எங்க?",
+          "roman": "unga pirandha naal enga?"
+        },
+        {
+          "text": "உங்க பிறந்த நாள் எப்போ?",
+          "roman": "unga pirandha naal eppo?"
+        },
+        {
+          "text": "உங்க பேரு என்ன?",
+          "roman": "unga peru enna?"
+        },
+        {
+          "text": "இன்னைக்கு என்ன கிழமை?",
+          "roman": "innaikku enna kizhamai?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உங்க பிறந்த நாள் எப்போ?",
+        "why": "எப்போ = when; எங்க = where.",
+        "remember": "eppo = when."
+      }
+    },
+    {
+      "id": "ta-l10-q036",
+      "sectionId": "s4",
+      "type": "meaning",
+      "prompt": "What does ஏன் போன? (yen pona?) mean?",
+      "options": [
+        {
+          "text": "Where did you go?"
+        },
+        {
+          "text": "When did you come?"
+        },
+        {
+          "text": "Shall we go?"
+        },
+        {
+          "text": "Why did you go?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ஏன் போன? = Why did you go?",
+        "why": "ஏன் = why; போன = (you) went, from போ (go).",
+        "remember": "yen = why."
+      }
+    },
+    {
+      "id": "ta-l10-q037",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "What is the base verb in போன (pona, \"went\")?",
+      "options": [
+        {
+          "text": "வா",
+          "roman": "vaa"
+        },
+        {
+          "text": "இரு",
+          "roman": "iru"
+        },
+        {
+          "text": "படி",
+          "roman": "padi"
+        },
+        {
+          "text": "போ",
+          "roman": "po"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "போ (po) = go",
+        "why": "The teacher points out போ is the base verb; வா = come.",
+        "remember": "po → pona."
+      }
+    },
+    {
+      "id": "ta-l10-q038",
+      "sectionId": "s5",
+      "type": "fill-blank",
+      "prompt": "Fill in the missing number:",
+      "promptNative": "ஒண்ணு, ரெண்டு, ___, நாலு",
+      "promptRoman": "onnu, rendu, ___, naalu",
+      "options": [
+        {
+          "text": "அஞ்சு",
+          "roman": "anju"
+        },
+        {
+          "text": "மூணு",
+          "roman": "moonu"
+        },
+        {
+          "text": "ஆறு",
+          "roman": "aaru"
+        },
+        {
+          "text": "எட்டு",
+          "roman": "ettu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மூணு (moonu) = 3",
+        "why": "1, 2, 3, 4 = ஒண்ணு, ரெண்டு, மூணு, நாலு.",
+        "remember": "moonu = three."
+      }
+    },
+    {
+      "id": "ta-l10-q039",
+      "sectionId": "s5",
+      "type": "meaning",
+      "prompt": "Which number is அம்பது (ambadhu)?",
+      "options": [
+        {
+          "text": "50"
+        },
+        {
+          "text": "15"
+        },
+        {
+          "text": "5"
+        },
+        {
+          "text": "70"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அம்பது = 50",
+        "why": "Spoken form of ஐம்பது; 70 is எழுபது.",
+        "remember": "-badhu = tens."
+      }
+    },
+    {
+      "id": "ta-l10-q040",
+      "sectionId": "s5",
+      "type": "vocab",
+      "prompt": "Which is \"eighty\"?",
+      "options": [
+        {
+          "text": "எழுபது",
+          "roman": "ezhubadhu"
+        },
+        {
+          "text": "அறுபது",
+          "roman": "arubadhu"
+        },
+        {
+          "text": "எம்பது",
+          "roman": "embadhu"
+        },
+        {
+          "text": "இருபது",
+          "roman": "irubadhu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "எம்பது (embadhu) = 80",
+        "why": "எழுபது = 70, அறுபது = 60, இருபது = 20.",
+        "remember": "ettu (8) → embadhu (80)."
+      }
+    },
+    {
+      "id": "ta-l10-q041",
+      "sectionId": "s5",
+      "type": "fill-blank",
+      "prompt": "Multiples of ten:",
+      "promptNative": "எழுபது, எம்பது, ___, நூறு",
+      "promptRoman": "ezhubadhu, embadhu, ___, nooru",
+      "options": [
+        {
+          "text": "தொண்ணூறு",
+          "roman": "thonnooru"
+        },
+        {
+          "text": "முப்பது",
+          "roman": "muppadhu"
+        },
+        {
+          "text": "நாப்பது",
+          "roman": "naappadhu"
+        },
+        {
+          "text": "அறுபது",
+          "roman": "arubadhu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "தொண்ணூறு (thonnooru) = 90",
+        "why": "70, 80, 90, 100.",
+        "remember": "thonnooru = 90, nooru = 100."
+      }
+    },
+    {
+      "id": "ta-l10-q042",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "What is the number before 100 (நூறுக்கு முன்னாடி)?",
+      "options": [
+        {
+          "text": "தொண்ணூறு",
+          "roman": "thonnooru"
+        },
+        {
+          "text": "எம்பத்தி ஒம்பது",
+          "roman": "embaththi ombadhu"
+        },
+        {
+          "text": "தொண்ணூத்தி ஒம்பது",
+          "roman": "thonnooththi ombadhu"
+        },
+        {
+          "text": "நூத்தி ஒண்ணு",
+          "roman": "nooththi onnu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "தொண்ணூத்தி ஒம்பது = 99",
+        "why": "தொண்ணூறு + ஒம்பது → தொண்ணூத்தி ஒம்பது.",
+        "remember": "Tens + -i + units."
+      }
+    },
+    {
+      "id": "ta-l10-q043",
+      "sectionId": "s5",
+      "type": "usage",
+      "prompt": "What is the number after 88?",
+      "options": [
+        {
+          "text": "எம்பத்தி ஏழு",
+          "roman": "embaththi ezhu"
+        },
+        {
+          "text": "எம்பத்தி ஒம்பது",
+          "roman": "embaththi ombadhu"
+        },
+        {
+          "text": "எழுபத்தி ஒம்பது",
+          "roman": "ezhubaththi ombadhu"
+        },
+        {
+          "text": "தொண்ணூறு",
+          "roman": "thonnooru"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எம்பத்தி ஒம்பது = 89",
+        "why": "88 + 1 = 89; எழுபத்தி ஒம்பது would be 79.",
+        "remember": "aduththa = next."
+      }
+    },
+    {
+      "id": "ta-l10-q044",
+      "sectionId": "s5",
+      "type": "grammar",
+      "prompt": "In \"how many rooms are in your house\", which word means room?",
+      "options": [
+        {
+          "text": "அரை",
+          "roman": "arai (with ர)"
+        },
+        {
+          "text": "ஆறு",
+          "roman": "aaru"
+        },
+        {
+          "text": "அடி",
+          "roman": "adi"
+        },
+        {
+          "text": "அறை",
+          "roman": "arai (with ற)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அறை (arai, with ற) = room",
+        "why": "அரை with ர means \"half\"; ஆறு = six.",
+        "remember": "Same sound, different letter: room அறை, half அரை."
+      }
+    },
+    {
+      "id": "ta-l10-q045",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"There are three rooms in our house.\"",
+      "options": [
+        {
+          "text": "எங்க வீட்டுல மூணு அரை இருக்கு",
+          "roman": "enga veettula moonu arai (half) irukku"
+        },
+        {
+          "text": "எங்க வீட்டுல மூணு மணி இருக்கு",
+          "roman": "enga veettula moonu mani irukku"
+        },
+        {
+          "text": "எங்க வீட்டுக்கு மூணு அறை போ",
+          "roman": "enga veettukku moonu arai po"
+        },
+        {
+          "text": "எங்க வீட்டுல மூணு அறை இருக்கு",
+          "roman": "enga veettula moonu arai irukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "எங்க வீட்டுல மூணு அறை இருக்கு",
+        "why": "வீட்டுல = in the house; அறை = room; இருக்கு = there is.",
+        "remember": "place-la + thing + irukku."
+      }
+    },
+    {
+      "id": "ta-l10-q046",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "State your age: \"I am twenty-five.\"",
+      "options": [
+        {
+          "text": "எனக்கு வயசு இருபது",
+          "roman": "enakku vayasu irubadhu"
+        },
+        {
+          "text": "எனக்கு வயசு இருபத்தி அஞ்சு",
+          "roman": "enakku vayasu irubaththi anju"
+        },
+        {
+          "text": "என் பேரு இருபத்தி அஞ்சு",
+          "roman": "en peru irubaththi anju"
+        },
+        {
+          "text": "எனக்கு வயசு அம்பது அஞ்சு",
+          "roman": "enakku vayasu ambadhu anju"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எனக்கு வயசு இருபத்தி அஞ்சு",
+        "why": "வயசு = age; இருபது + அஞ்சு → இருபத்தி அஞ்சு (25).",
+        "remember": "enakku vayasu ___ = my age is ___."
+      }
+    },
+    {
+      "id": "ta-l10-q047",
+      "sectionId": "s5",
+      "type": "vocab",
+      "prompt": "Reading a phone number digit by digit, how do you say 0?",
+      "options": [
+        {
+          "text": "பத்து",
+          "roman": "paththu"
+        },
+        {
+          "text": "ஒண்ணு",
+          "roman": "onnu"
+        },
+        {
+          "text": "பூஜ்ஜியம்",
+          "roman": "poojjiyam"
+        },
+        {
+          "text": "நூறு",
+          "roman": "nooru"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பூஜ்ஜியம் (poojjiyam) = zero",
+        "why": "Many people simply say \"zero\"; பத்து is ten.",
+        "remember": "poojjiyam = 0."
+      }
+    },
+    {
+      "id": "ta-l10-q048",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "The clock shows 5:35. Say it in Tamil.",
+      "options": [
+        {
+          "text": "அஞ்சு முப்பத்தி அஞ்சு",
+          "roman": "anju muppaththi anju"
+        },
+        {
+          "text": "அஞ்சரை",
+          "roman": "anjarai"
+        },
+        {
+          "text": "ஆறு முப்பத்தி அஞ்சு",
+          "roman": "aaru muppaththi anju"
+        },
+        {
+          "text": "அஞ்சு இருபத்தி அஞ்சு",
+          "roman": "anju irubaththi anju"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அஞ்சு முப்பத்தி அஞ்சு = 5:35",
+        "why": "Hour + minutes; அஞ்சரை would be 5:30.",
+        "remember": "hour first, then minutes."
+      }
+    },
+    {
+      "id": "ta-l10-q049",
+      "sectionId": "s5",
+      "type": "translate-to-english",
+      "prompt": "What time is this?",
+      "promptNative": "பதினொண்ணே கால்",
+      "promptRoman": "padhinonne kaal",
+      "options": [
+        {
+          "text": "11:15"
+        },
+        {
+          "text": "11:45"
+        },
+        {
+          "text": "11:30"
+        },
+        {
+          "text": "10:15"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "பதினொண்ணே கால் = 11:15",
+        "why": "கால் = quarter past; முக்கால் would be 11:45, அரை 11:30.",
+        "remember": "-e kaal = quarter past."
+      }
+    },
+    {
+      "id": "ta-l10-q050",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "Say 4:45 with quarters.",
+      "options": [
+        {
+          "text": "நாலே கால்",
+          "roman": "naale kaal"
+        },
+        {
+          "text": "நாலரை",
+          "roman": "naalarai"
+        },
+        {
+          "text": "அஞ்சே முக்கால்",
+          "roman": "anje mukkaal"
+        },
+        {
+          "text": "நாலே முக்கால்",
+          "roman": "naale mukkaal"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நாலே முக்கால் = 4:45",
+        "why": "முக்கால் = three quarters past; நாலே கால் = 4:15, நாலரை = 4:30.",
+        "remember": "Also நாலு நாப்பத்தி அஞ்சு."
+      }
+    },
+    {
+      "id": "ta-l10-q051",
+      "sectionId": "s5",
+      "type": "meaning",
+      "prompt": "Which clock time is நாலு பத்து (naalu paththu)?",
+      "options": [
+        {
+          "text": "10:04"
+        },
+        {
+          "text": "4:30"
+        },
+        {
+          "text": "4:10"
+        },
+        {
+          "text": "14:00"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நாலு பத்து = 4:10",
+        "why": "Hour first, then minutes.",
+        "remember": "naalu = 4, paththu = 10."
+      }
+    },
+    {
+      "id": "ta-l10-q052",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "Say 12:35.",
+      "options": [
+        {
+          "text": "பன்னெண்டரை",
+          "roman": "pannendarai"
+        },
+        {
+          "text": "பன்னெண்டு முப்பத்தி அஞ்சு",
+          "roman": "pannendu muppaththi anju"
+        },
+        {
+          "text": "பதினொண்ணு முப்பத்தி அஞ்சு",
+          "roman": "padhinonnu muppaththi anju"
+        },
+        {
+          "text": "பன்னெண்டு நாப்பத்தி அஞ்சு",
+          "roman": "pannendu naappaththi anju"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "பன்னெண்டு முப்பத்தி அஞ்சு = 12:35",
+        "why": "பன்னெண்டு = 12; முப்பத்தி அஞ்சு = 35; பன்னெண்டரை = 12:30.",
+        "remember": "pannendu = 12."
+      }
+    },
+    {
+      "id": "ta-l10-q053",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked உங்க பேரு என்ன?, how do you begin your answer?",
+      "options": [
+        {
+          "text": "உங்க பேரு…",
+          "roman": "unga peru…"
+        },
+        {
+          "text": "என் பேரு…",
+          "roman": "en peru…"
+        },
+        {
+          "text": "என் வயசு…",
+          "roman": "en vayasu…"
+        },
+        {
+          "text": "நான் இருக்கேன்…",
+          "roman": "naan irukken…"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "என் பேரு ___ = My name is ___",
+        "why": "உங்க பேரு = your name; you answer with என் (my) பேரு.",
+        "remember": "en peru = my name."
+      }
+    },
+    {
+      "id": "ta-l10-q054",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this question mean?",
+      "promptNative": "நீங்க என்ன பண்றீங்க?",
+      "promptRoman": "neenga enna panreenga?",
+      "options": [
+        {
+          "text": "Where are you going?"
+        },
+        {
+          "text": "What do you like?"
+        },
+        {
+          "text": "What are you doing?"
+        },
+        {
+          "text": "What is your name?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நீங்க என்ன பண்றீங்க? = What are you doing?",
+        "why": "பண்ணு = do; பண்றீங்க = you (respectful) are doing.",
+        "remember": "pannu = do."
+      }
+    },
+    {
+      "id": "ta-l10-q055",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "The teacher reminds us of பண்ணு (pannu). When is it used?",
+      "options": [
+        {
+          "text": "After an English verb, e.g. try pannu, drive pannu"
+        },
+        {
+          "text": "Only to talk about the past"
+        },
+        {
+          "text": "To make a yes/no question"
+        },
+        {
+          "text": "To mean \"in\" or \"at\" a place"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "English verb + பண்ணு",
+        "why": "பண்ணு (do) lets you turn English verbs into Tamil ones.",
+        "remember": "learn pannu, drive pannu."
+      }
+    },
+    {
+      "id": "ta-l10-q056",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"Please try.\"",
+      "options": [
+        {
+          "text": "ட்ரை பண்ணு",
+          "roman": "try pannu"
+        },
+        {
+          "text": "ட்ரைவ் பண்ணுங்க",
+          "roman": "drive pannunga"
+        },
+        {
+          "text": "ட்ரை போங்க",
+          "roman": "try ponga"
+        },
+        {
+          "text": "ட்ரை பண்ணுங்க",
+          "roman": "try pannunga"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ட்ரை பண்ணுங்க = Please try",
+        "why": "Respectful -ங்க added to பண்ணு; ட்ரை பண்ணு is the informal command.",
+        "remember": "-nga = polite."
+      }
+    },
+    {
+      "id": "ta-l10-q057",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked நீங்க என்ன பண்றீங்க? during class, what would you reply?",
+      "options": [
+        {
+          "text": "எனக்கு தமிழ் தெரியாது",
+          "roman": "enakku thamizh theriyaadhu"
+        },
+        {
+          "text": "நான் சென்னையில இருக்கேன்",
+          "roman": "naan chennaiyila irukken"
+        },
+        {
+          "text": "நான் தமிழ் கத்துக்கிறேன்",
+          "roman": "naan thamizh kaththukkiren"
+        },
+        {
+          "text": "என் பேரு தமிழ்",
+          "roman": "en peru thamizh"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் தமிழ் கத்துக்கிறேன் = I am learning Tamil",
+        "why": "It answers \"what are you doing\" with an action verb in the present.",
+        "remember": "kaththukkiren = I am learning."
+      }
+    },
+    {
+      "id": "ta-l10-q058",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked உங்களுக்கு என்ன பிடிக்கும்?, which answer fits?",
+      "options": [
+        {
+          "text": "எனக்கு காபி ரொம்ப பிடிக்கும்",
+          "roman": "enakku kaapi romba pidikkum"
+        },
+        {
+          "text": "நான் காபி பிடிக்கிறேன்",
+          "roman": "naan kaapi pidikkiren"
+        },
+        {
+          "text": "உங்களுக்கு காபி பிடிக்கும்",
+          "roman": "ungalukku kaapi pidikkum"
+        },
+        {
+          "text": "எனக்கு காபி வேணாமா?",
+          "roman": "enakku kaapi venaamaa?"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "எனக்கு காபி ரொம்ப பிடிக்கும் = I like coffee very much",
+        "why": "பிடிக்கும் is a feeling verb: use எனக்கு, not நான்.",
+        "remember": "enakku + pidikkum."
+      }
+    },
+    {
+      "id": "ta-l10-q059",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked உங்களுக்கு தமிழ் தெரியுமா?, which is a natural answer?",
+      "options": [
+        {
+          "text": "நான் தமிழ் தெரியுமா",
+          "roman": "naan thamizh theriyumaa"
+        },
+        {
+          "text": "எனக்கு எட்டு மணிக்கு",
+          "roman": "enakku ettu manikku"
+        },
+        {
+          "text": "தமிழ் எங்க இருக்கு",
+          "roman": "thamizh enga irukku"
+        },
+        {
+          "text": "ஆமா, கொஞ்சம் தெரியும்",
+          "roman": "aamaa, konjam theriyum"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ஆமா, கொஞ்சம் தெரியும் = Yes, I know a little",
+        "why": "தெரியுமா? is a yes/no question, so start with ஆமா / இல்ல.",
+        "remember": "theriyum = know; konjam = a little."
+      }
+    },
+    {
+      "id": "ta-l10-q060",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this mean?",
+      "promptNative": "எத்தனை மணிக்கு சாப்பிடுவீங்க?",
+      "promptRoman": "eththanai manikku saappiduveenga?",
+      "options": [
+        {
+          "text": "How much will you eat?"
+        },
+        {
+          "text": "At what time will you eat?"
+        },
+        {
+          "text": "What did you eat?"
+        },
+        {
+          "text": "Did you eat on time?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "எத்தனை மணிக்கு சாப்பிடுவீங்க? = At what time will you eat?",
+        "why": "எத்தனை மணிக்கு = at what time; சாப்பிடுவீங்க = you will eat.",
+        "remember": "eththanai manikku = at what time."
+      }
+    },
+    {
+      "id": "ta-l10-q061",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked எத்தனை மணிக்கு ஸ்கூலுக்கு போவீங்க?, what would you reply?",
+      "options": [
+        {
+          "text": "ஒம்பது மணி நேரம்",
+          "roman": "ombadhu mani neram"
+        },
+        {
+          "text": "ஸ்கூல்ல படிக்கிறேன்",
+          "roman": "schoolla padikkiren"
+        },
+        {
+          "text": "ஒம்பது மணிக்கு போவேன்",
+          "roman": "ombadhu manikku poven"
+        },
+        {
+          "text": "ஒம்பதாம் தேதி",
+          "roman": "ombadhaam thedhi"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ஒம்பது மணிக்கு போவேன் = I go at nine",
+        "why": "-க்கு on மணி gives \"at … o'clock\"; மணி நேரம் is a duration.",
+        "remember": "manikku = at o'clock."
+      }
+    },
+    {
+      "id": "ta-l10-q062",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "Asked உங்க பிறந்த நாள் எப்போ?, which reply fits?",
+      "options": [
+        {
+          "text": "என் பிறந்த நாள் பத்தாம் தேதி",
+          "roman": "en pirandha naal paththaam thedhi"
+        },
+        {
+          "text": "என் பிறந்த நாள் பத்து மணி",
+          "roman": "en pirandha naal paththu mani"
+        },
+        {
+          "text": "என் பிறந்த நாள் பத்து வயசு",
+          "roman": "en pirandha naal paththu vayasu"
+        },
+        {
+          "text": "என் பிறந்த நாள் எங்க",
+          "roman": "en pirandha naal enga"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "என் பிறந்த நாள் பத்தாம் தேதி = My birthday is on the 10th",
+        "why": "Dates use -ஆம் தேதி (10th); மணி is clock time.",
+        "remember": "paththaam thedhi = the 10th."
+      }
+    },
+    {
+      "id": "ta-l10-q063",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "Name the body part: the head.",
+      "options": [
+        {
+          "text": "கழுத்து",
+          "roman": "kazhuththu"
+        },
+        {
+          "text": "கை",
+          "roman": "kai"
+        },
+        {
+          "text": "கால்",
+          "roman": "kaal"
+        },
+        {
+          "text": "தலை",
+          "roman": "thalai"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "தலை (thalai) = head",
+        "why": "கழுத்து = neck, கை = hand, கால் = leg.",
+        "remember": "thalai = head."
+      }
+    },
+    {
+      "id": "ta-l10-q064",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "What are toes in Tamil?",
+      "options": [
+        {
+          "text": "கை விரல்",
+          "roman": "kai viral"
+        },
+        {
+          "text": "கால் விரல்",
+          "roman": "kaal viral"
+        },
+        {
+          "text": "கால் முட்டி",
+          "roman": "kaal mutti"
+        },
+        {
+          "text": "தோள்பட்டை",
+          "roman": "tholpattai"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "கால் விரல் (kaal viral) = toes",
+        "why": "விரல் = finger/digit; கை விரல் = fingers.",
+        "remember": "leg + finger = toe."
+      }
+    },
+    {
+      "id": "ta-l10-q065",
+      "sectionId": "s7",
+      "type": "usage",
+      "prompt": "What do we use to smell?",
+      "options": [
+        {
+          "text": "வாய்",
+          "roman": "vaai"
+        },
+        {
+          "text": "காது",
+          "roman": "kaadhu"
+        },
+        {
+          "text": "மூக்கு",
+          "roman": "mookku"
+        },
+        {
+          "text": "கண்",
+          "roman": "kan"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "மூக்கு (mookku) = nose",
+        "why": "வாய் = mouth, காது = ear, கண் = eye.",
+        "remember": "mookku = nose."
+      }
+    },
+    {
+      "id": "ta-l10-q066",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "The part of the body where your arms begin is the…",
+      "options": [
+        {
+          "text": "தோள்பட்டை",
+          "roman": "tholpattai"
+        },
+        {
+          "text": "முதுகு",
+          "roman": "mudhugu"
+        },
+        {
+          "text": "வயிறு",
+          "roman": "vayiru"
+        },
+        {
+          "text": "கழுத்து",
+          "roman": "kazhuththu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "தோள்பட்டை (tholpattai) = shoulder",
+        "why": "முதுகு = back, வயிறு = stomach.",
+        "remember": "thol = shoulder."
+      }
+    },
+    {
+      "id": "ta-l10-q067",
+      "sectionId": "s7",
+      "type": "usage",
+      "prompt": "Which three body parts does the teacher list for eating?",
+      "options": [
+        {
+          "text": "கண், காது, மூக்கு",
+          "roman": "kan, kaadhu, mookku"
+        },
+        {
+          "text": "கை, வாய், பல்",
+          "roman": "kai, vaai, pal"
+        },
+        {
+          "text": "தலை, கழுத்து, கால்",
+          "roman": "thalai, kazhuththu, kaal"
+        },
+        {
+          "text": "கால், விரல், முட்டி",
+          "roman": "kaal, viral, mutti"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "கை, வாய், பல் = hand, mouth, teeth",
+        "why": "You pick food with the hand, put it in the mouth and chew with the teeth.",
+        "remember": "kai, vaai, pal."
+      }
+    },
+    {
+      "id": "ta-l10-q068",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "The part between your head and your shoulders is the…",
+      "options": [
+        {
+          "text": "நெஞ்சு",
+          "roman": "nenju"
+        },
+        {
+          "text": "நெத்தி",
+          "roman": "neththi"
+        },
+        {
+          "text": "முதுகு",
+          "roman": "mudhugu"
+        },
+        {
+          "text": "கழுத்து",
+          "roman": "kazhuththu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "கழுத்து (kazhuththu) = neck",
+        "why": "நெஞ்சு = chest, நெத்தி = forehead.",
+        "remember": "kazhuththu = neck."
+      }
+    },
+    {
+      "id": "ta-l10-q069",
+      "sectionId": "s7",
+      "type": "meaning",
+      "prompt": "What is நாக்கு (naakku)?",
+      "options": [
+        {
+          "text": "nose"
+        },
+        {
+          "text": "tongue"
+        },
+        {
+          "text": "tooth"
+        },
+        {
+          "text": "lip"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நாக்கு = tongue",
+        "why": "மூக்கு = nose (rhymes!), பல் = tooth.",
+        "remember": "naakku tastes, mookku smells."
+      }
+    },
+    {
+      "id": "ta-l10-q070",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What is a puppy in Tamil?",
+      "options": [
+        {
+          "text": "பூனை",
+          "roman": "poonai"
+        },
+        {
+          "text": "நாய்",
+          "roman": "naai"
+        },
+        {
+          "text": "நாய்க்குட்டி",
+          "roman": "naaikkutti"
+        },
+        {
+          "text": "மாடு",
+          "roman": "maadu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நாய்க்குட்டி (naaikkutti) = puppy",
+        "why": "நாய் = dog; குட்டி = young one.",
+        "remember": "naai + kutti = puppy."
+      }
+    },
+    {
+      "id": "ta-l10-q071",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What is \"basket\"?",
+      "options": [
+        {
+          "text": "கூடை",
+          "roman": "koodai"
+        },
+        {
+          "text": "பெட்டி",
+          "roman": "petti"
+        },
+        {
+          "text": "பை",
+          "roman": "pai"
+        },
+        {
+          "text": "மேசை",
+          "roman": "mesai"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கூடை (koodai) = basket",
+        "why": "பெட்டி = box, பை = bag, மேசை = table.",
+        "remember": "koodai = basket."
+      }
+    },
+    {
+      "id": "ta-l10-q072",
+      "sectionId": "s8",
+      "type": "grammar",
+      "prompt": "பழம் (pazham) = fruit. What is the plural \"fruits\"?",
+      "options": [
+        {
+          "text": "பழம்கள்",
+          "roman": "pazhamgal"
+        },
+        {
+          "text": "பழமா",
+          "roman": "pazhamaa"
+        },
+        {
+          "text": "பழத்துல",
+          "roman": "pazhaththula"
+        },
+        {
+          "text": "பழங்கள்",
+          "roman": "pazhangal"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பழங்கள் (pazhangal) = fruits",
+        "why": "Final -ம் becomes -ங்கள்; பழமா? is a question, பழத்துல = in the fruit.",
+        "remember": "-m → -ngal."
+      }
+    },
+    {
+      "id": "ta-l10-q073",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What is a மலை (malai)?",
+      "options": [
+        {
+          "text": "a tree"
+        },
+        {
+          "text": "a mountain"
+        },
+        {
+          "text": "a cloud"
+        },
+        {
+          "text": "a river"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மலை = mountain",
+        "why": "மரம் = tree; மேகம் = cloud.",
+        "remember": "malai = mountain."
+      }
+    },
+    {
+      "id": "ta-l10-q074",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What is \"sky\"?",
+      "options": [
+        {
+          "text": "வானம்",
+          "roman": "vaanam"
+        },
+        {
+          "text": "மேகம்",
+          "roman": "megam"
+        },
+        {
+          "text": "மலை",
+          "roman": "malai"
+        },
+        {
+          "text": "மரம்",
+          "roman": "maram"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "வானம் (vaanam) = sky",
+        "why": "மேகம் = cloud in the sky.",
+        "remember": "vaanam = sky."
+      }
+    },
+    {
+      "id": "ta-l10-q075",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "What is a kite?",
+      "options": [
+        {
+          "text": "படம்",
+          "roman": "padam"
+        },
+        {
+          "text": "பந்து",
+          "roman": "pandhu"
+        },
+        {
+          "text": "பழம்",
+          "roman": "pazham"
+        },
+        {
+          "text": "பட்டம்",
+          "roman": "pattam"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பட்டம் (pattam) = kite",
+        "why": "படம் = picture (no doubled ட்); பந்து = ball.",
+        "remember": "pattam = kite, padam = picture."
+      }
+    },
+    {
+      "id": "ta-l10-q076",
+      "sectionId": "s8",
+      "type": "usage",
+      "prompt": "Pointing at a hand someone asks இது பட்டமா? What do you say?",
+      "options": [
+        {
+          "text": "ஆமா, இது பட்டம்",
+          "roman": "aamaa, idhu pattam"
+        },
+        {
+          "text": "இல்ல, இது பட்டம்",
+          "roman": "illa, idhu pattam"
+        },
+        {
+          "text": "இல்ல, இது கை",
+          "roman": "illa, idhu kai"
+        },
+        {
+          "text": "ஆமா, இது கை இல்ல",
+          "roman": "aamaa, idhu kai illa"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இல்ல, இது கை = No, this is a hand",
+        "why": "பட்டமா? asks \"is it a kite?\"; it isn't, so இல்ல + the right noun.",
+        "remember": "illa + correct word."
+      }
+    },
+    {
+      "id": "ta-l10-q077",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "The teacher writes \"oil\" in Tamil. Which word is it?",
+      "options": [
+        {
+          "text": "பால்",
+          "roman": "paal"
+        },
+        {
+          "text": "தண்ணி",
+          "roman": "thanni"
+        },
+        {
+          "text": "எண்ணெய்",
+          "roman": "ennei"
+        },
+        {
+          "text": "உப்பு",
+          "roman": "uppu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "எண்ணெய் (ennei) = oil",
+        "why": "பால் = milk, தண்ணி = water.",
+        "remember": "ennei = oil."
+      }
+    },
+    {
+      "id": "ta-l10-q078",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "Order \"2½ kg of lentils\".",
+      "options": [
+        {
+          "text": "ரெண்டே கால் கிலோ பருப்பு",
+          "roman": "rende kaal kilo paruppu"
+        },
+        {
+          "text": "அரை கிலோ பருப்பு",
+          "roman": "arai kilo paruppu"
+        },
+        {
+          "text": "ரெண்டரை லிட்டர் பருப்பு",
+          "roman": "rendarai littar paruppu"
+        },
+        {
+          "text": "ரெண்டரை கிலோ பருப்பு",
+          "roman": "rendarai kilo paruppu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ரெண்டரை கிலோ பருப்பு",
+        "why": "ரெண்டு + அரை → ரெண்டரை (2½); ரெண்டே கால் = 2¼.",
+        "remember": "arai = half."
+      }
+    },
+    {
+      "id": "ta-l10-q079",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "Order \"1¼ kg of pepper\".",
+      "options": [
+        {
+          "text": "ஒண்ணே கால் கிலோ மிளகு",
+          "roman": "onne kaal kilo milagu"
+        },
+        {
+          "text": "ஒண்ணரை கிலோ மிளகு",
+          "roman": "onnarai kilo milagu"
+        },
+        {
+          "text": "கால் கிலோ மிளகு",
+          "roman": "kaal kilo milagu"
+        },
+        {
+          "text": "ஒண்ணே முக்கால் கிலோ மிளகு",
+          "roman": "onne mukkaal kilo milagu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "ஒண்ணே கால் கிலோ மிளகு = 1¼ kg pepper",
+        "why": "ஒண்ணு + -ஏ + கால் = one and a quarter; ஒண்ணரை = 1½, முக்கால் = ¾.",
+        "remember": "Like paththe kaal (10:15)."
+      }
+    },
+    {
+      "id": "ta-l10-q080",
+      "sectionId": "s9",
+      "type": "translate-to-english",
+      "prompt": "Translate the order:",
+      "promptNative": "மூணு லிட்டர் பால்",
+      "promptRoman": "moonu littar paal",
+      "options": [
+        {
+          "text": "3 kg of milk"
+        },
+        {
+          "text": "3 litres of milk"
+        },
+        {
+          "text": "½ litre of milk"
+        },
+        {
+          "text": "3 litres of oil"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மூணு லிட்டர் பால் = 3 litres of milk",
+        "why": "பால் = milk; எண்ணெய் would be oil.",
+        "remember": "number + unit + item."
+      }
+    },
+    {
+      "id": "ta-l10-q081",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "On the phone, say \"I need 1 kg of salt.\"",
+      "options": [
+        {
+          "text": "எனக்கு ஒரு கிலோ உப்பு வேணாம்",
+          "roman": "enakku oru kilo uppu venaam"
+        },
+        {
+          "text": "நான் ஒரு கிலோ உப்பு",
+          "roman": "naan oru kilo uppu"
+        },
+        {
+          "text": "எனக்கு ஒரு லிட்டர் உப்பு பிடிக்கும்",
+          "roman": "enakku oru littar uppu pidikkum"
+        },
+        {
+          "text": "எனக்கு ஒரு கிலோ உப்பு வேணும்",
+          "roman": "enakku oru kilo uppu venum"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "எனக்கு ஒரு கிலோ உப்பு வேணும்",
+        "why": "வேணும் = need/want (with எனக்கு); வேணாம் = don't want.",
+        "remember": "enakku ___ venum."
+      }
+    },
+    {
+      "id": "ta-l10-q082",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What are you asking for with this?",
+      "promptNative": "வீட்டுக்கு டெலிவரி பண்ணுங்க",
+      "promptRoman": "veettukku delivery pannunga",
+      "options": [
+        {
+          "text": "Please come to my home"
+        },
+        {
+          "text": "Please deliver it to my home"
+        },
+        {
+          "text": "I will pick it up"
+        },
+        {
+          "text": "Please clean the house"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "வீட்டுக்கு டெலிவரி பண்ணுங்க = please deliver home",
+        "why": "வீட்டுக்கு = to the house; English verb + பண்ணுங்க = please do.",
+        "remember": "veettukku = to the house."
+      }
+    },
+    {
+      "id": "ta-l10-q083",
+      "sectionId": "s9",
+      "type": "vocab",
+      "prompt": "Giving your address, what is \"street\"?",
+      "options": [
+        {
+          "text": "கதவு",
+          "roman": "kadhavu"
+        },
+        {
+          "text": "ஊரு",
+          "roman": "ooru"
+        },
+        {
+          "text": "தெரு",
+          "roman": "theru"
+        },
+        {
+          "text": "இடம்",
+          "roman": "idam"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "தெரு (theru) = street",
+        "why": "கதவு = door (கதவு எண் = door number), ஊரு = hometown.",
+        "remember": "theru = street."
+      }
+    },
+    {
+      "id": "ta-l10-q084",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What is கதவு எண் (kadhavu en) in an address?",
+      "options": [
+        {
+          "text": "door (house) number"
+        },
+        {
+          "text": "phone number"
+        },
+        {
+          "text": "postal code"
+        },
+        {
+          "text": "street name"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கதவு எண் = door number",
+        "why": "கதவு = door; எண் = number.",
+        "remember": "kadhavu = door."
+      }
+    },
+    {
+      "id": "ta-l10-q085",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What does முகவரி (mugavari) mean?",
+      "options": [
+        {
+          "text": "address"
+        },
+        {
+          "text": "name"
+        },
+        {
+          "text": "age"
+        },
+        {
+          "text": "phone"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "முகவரி = address",
+        "why": "People also say அட்ரஸ்.",
+        "remember": "mugavari = address."
+      }
+    },
+    {
+      "id": "ta-l10-q086",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "Introduce yourself: \"I live in Chennai.\"",
+      "options": [
+        {
+          "text": "நான் சென்னைக்கு போறேன்",
+          "roman": "naan chennaikku poren"
+        },
+        {
+          "text": "என் பேரு சென்னை",
+          "roman": "en peru chennai"
+        },
+        {
+          "text": "நான் சென்னையில இருக்கேன்",
+          "roman": "naan chennaiyila irukken"
+        },
+        {
+          "text": "எனக்கு சென்னை இருக்கு",
+          "roman": "enakku chennai irukku"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நான் சென்னையில இருக்கேன்",
+        "why": "place + -ல + இருக்கேன் = I am (live) in.",
+        "remember": "naan ___la irukken."
+      }
+    },
+    {
+      "id": "ta-l10-q087",
+      "sectionId": "s10",
+      "type": "meaning",
+      "prompt": "What does ஃப்ரிட்ஜுக்கு உள்ள (fridgekku ulla) mean?",
+      "options": [
+        {
+          "text": "on top of the fridge"
+        },
+        {
+          "text": "outside the fridge"
+        },
+        {
+          "text": "under the fridge"
+        },
+        {
+          "text": "inside the fridge"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "ஃப்ரிட்ஜுக்கு உள்ள = inside the fridge",
+        "why": "உள்ள = inside; மேல = on, வெளிய = outside, கீழ = under.",
+        "remember": "noun-kku ulla = inside."
+      }
+    },
+    {
+      "id": "ta-l10-q088",
+      "sectionId": "s10",
+      "type": "vocab",
+      "prompt": "What is \"grapes\"?",
+      "options": [
+        {
+          "text": "தர்பூசணி",
+          "roman": "tharboosani"
+        },
+        {
+          "text": "திராட்சை",
+          "roman": "thiraatchai"
+        },
+        {
+          "text": "தேங்காய்",
+          "roman": "thengaai"
+        },
+        {
+          "text": "பலாப்பழம்",
+          "roman": "palaappazham"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "திராட்சை (thiraatchai) = grapes",
+        "why": "தர்பூசணி = watermelon, தேங்காய் = coconut, பலாப்பழம் = jackfruit.",
+        "remember": "thiraatchai = grapes."
+      }
+    },
+    {
+      "id": "ta-l10-q089",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"There is a coconut on the second shelf.\"",
+      "options": [
+        {
+          "text": "முதல் ஷெல்ஃப்ல தேங்காய் இருக்கு",
+          "roman": "mudhal shelf-la thengaai irukku"
+        },
+        {
+          "text": "ரெண்டு ஷெல்ஃப்ல தேங்காய் இருக்கு",
+          "roman": "rendu shelf-la thengaai irukku"
+        },
+        {
+          "text": "ரெண்டாவது ஷெல்ஃப்ல தேங்காய் இருக்கு",
+          "roman": "rendaavadhu shelf-la thengaai irukku"
+        },
+        {
+          "text": "ரெண்டாவது ஷெல்ஃப்ல பலாப்பழம் இருக்கு",
+          "roman": "rendaavadhu shelf-la palaappazham irukku"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ரெண்டாவது ஷெல்ஃப்ல தேங்காய் இருக்கு",
+        "why": "ரெண்டாவது = second (ordinal); ரெண்டு = two shelves; பலாப்பழம் = jackfruit.",
+        "remember": "-aavadhu = -th."
+      }
+    },
+    {
+      "id": "ta-l10-q090",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"The watermelon is on the table.\"",
+      "options": [
+        {
+          "text": "மேசை கீழ தர்பூசணி இருக்கு",
+          "roman": "mesai keezha tharboosani irukku"
+        },
+        {
+          "text": "மேசை மேல தர்பூசணி இருக்கு",
+          "roman": "mesai mela tharboosani irukku"
+        },
+        {
+          "text": "கூடையில தர்பூசணி இருக்கு",
+          "roman": "koodaiyila tharboosani irukku"
+        },
+        {
+          "text": "மேசை மேல திராட்சை இருக்கு",
+          "roman": "mesai mela thiraatchai irukku"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "மேசை மேல தர்பூசணி இருக்கு",
+        "why": "மேல = on; கீழ = under; கூடையில = in the basket.",
+        "remember": "mesai mela = on the table."
+      }
+    },
+    {
+      "id": "ta-l10-q091",
+      "sectionId": "s10",
+      "type": "fill-blank",
+      "prompt": "Fill in \"in the basket\": ___ மாம்பழம் இருக்கு.",
+      "promptNative": "___ மாம்பழம் இருக்கு",
+      "promptRoman": "___ maambazham irukku",
+      "options": [
+        {
+          "text": "கூடையில",
+          "roman": "koodaiyila"
+        },
+        {
+          "text": "கூடைக்கு",
+          "roman": "koodaikku"
+        },
+        {
+          "text": "கூடை மேல",
+          "roman": "koodai mela"
+        },
+        {
+          "text": "கதவுல",
+          "roman": "kadhavula"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கூடையில மாம்பழம் இருக்கு = There is a mango in the basket",
+        "why": "-ல / -இல = in; கதவுல = in the door.",
+        "remember": "koodai + yila = in the basket."
+      }
+    },
+    {
+      "id": "ta-l10-q092",
+      "sectionId": "s10",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "மூணாவது ஷெல்ஃப்ல வாழைப்பழம் இருக்கு",
+      "promptRoman": "moonaavadhu shelf-la vaazhaippazham irukku",
+      "options": [
+        {
+          "text": "There are three bananas on the shelf."
+        },
+        {
+          "text": "There is a mango on the third shelf."
+        },
+        {
+          "text": "The banana is in the door."
+        },
+        {
+          "text": "There is a banana on the third shelf."
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "There is a banana on the third shelf.",
+        "why": "மூணாவது = third (not three); வாழைப்பழம் = banana.",
+        "remember": "moonu → moonaavadhu."
+      }
+    },
+    {
+      "id": "ta-l10-q093",
+      "sectionId": "s10",
+      "type": "usage",
+      "prompt": "The strawberries are in the fridge door. Which sentence says so?",
+      "options": [
+        {
+          "text": "கதவுல ஸ்ட்ராபெர்ரி இருக்கு",
+          "roman": "kadhavula strawberry irukku"
+        },
+        {
+          "text": "கதவுக்கு வெளிய ஸ்ட்ராபெர்ரி இருக்கு",
+          "roman": "kadhavukku veliya strawberry irukku"
+        },
+        {
+          "text": "மேசை மேல ஸ்ட்ராபெர்ரி இருக்கு",
+          "roman": "mesai mela strawberry irukku"
+        },
+        {
+          "text": "கூடையில ஸ்ட்ராபெர்ரி இருக்கு",
+          "roman": "koodaiyila strawberry irukku"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "கதவுல ஸ்ட்ராபெர்ரி இருக்கு",
+        "why": "கதவு (door) + -ல = in the door.",
+        "remember": "kadhavula = in the door."
+      }
+    },
+    {
+      "id": "ta-l10-q094",
+      "sectionId": "s10",
+      "type": "translate-to-tamil",
+      "prompt": "Use a colour: \"red strawberry\".",
+      "options": [
+        {
+          "text": "பச்ச ஸ்ட்ராபெர்ரி",
+          "roman": "pachcha strawberry"
+        },
+        {
+          "text": "மஞ்ச ஸ்ட்ராபெர்ரி",
+          "roman": "manja strawberry"
+        },
+        {
+          "text": "கருப்பு ஸ்ட்ராபெர்ரி",
+          "roman": "karuppu strawberry"
+        },
+        {
+          "text": "சிவப்பு ஸ்ட்ராபெர்ரி",
+          "roman": "sivappu strawberry"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "சிவப்பு ஸ்ட்ராபெர்ரி",
+        "why": "சிவப்பு = red; the colour goes before the noun.",
+        "remember": "colour + noun."
+      }
+    },
+    {
+      "id": "ta-l10-q095",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "What does this question mean?",
+      "promptNative": "இது என்ன இடம்?",
+      "promptRoman": "idhu enna idam?",
+      "options": [
+        {
+          "text": "What is this thing?"
+        },
+        {
+          "text": "What place is this?"
+        },
+        {
+          "text": "Where is this?"
+        },
+        {
+          "text": "Whose place is this?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இது என்ன இடம்? = What place is this?",
+        "why": "இடம் = place; என்ன = what.",
+        "remember": "idam = place."
+      }
+    },
+    {
+      "id": "ta-l10-q096",
+      "sectionId": "s11",
+      "type": "vocab",
+      "prompt": "What is \"library\" in Tamil?",
+      "options": [
+        {
+          "text": "பள்ளிக்கூடம்",
+          "roman": "pallikkoodam"
+        },
+        {
+          "text": "வீடு",
+          "roman": "veedu"
+        },
+        {
+          "text": "நூலகம்",
+          "roman": "noolagam"
+        },
+        {
+          "text": "அறை",
+          "roman": "arai"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நூலகம் (noolagam) = library",
+        "why": "Spoken often லைப்ரரி; பள்ளிக்கூடம் = school.",
+        "remember": "nool = book → noolagam."
+      }
+    },
+    {
+      "id": "ta-l10-q097",
+      "sectionId": "s11",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இங்க எத்தனை குழந்தைங்க இருக்காங்க?",
+      "promptRoman": "inga eththanai kuzhandhainga irukkaanga?",
+      "options": [
+        {
+          "text": "Where are the children?"
+        },
+        {
+          "text": "Are the children here?"
+        },
+        {
+          "text": "Whose children are these?"
+        },
+        {
+          "text": "How many children are here?"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "How many children are here?",
+        "why": "எத்தனை = how many; குழந்தைங்க = children; இருக்காங்க = are (people).",
+        "remember": "eththanai = how many."
+      }
+    },
+    {
+      "id": "ta-l10-q098",
+      "sectionId": "s11",
+      "type": "grammar",
+      "prompt": "குழந்தை (kuzhandhai) = child. What is the spoken plural?",
+      "options": [
+        {
+          "text": "குழந்தையா",
+          "roman": "kuzhandhaiyaa"
+        },
+        {
+          "text": "குழந்தைக்கு",
+          "roman": "kuzhandhaikku"
+        },
+        {
+          "text": "குழந்தைங்க",
+          "roman": "kuzhandhainga"
+        },
+        {
+          "text": "குழந்தையோட",
+          "roman": "kuzhandhaiyoda"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "குழந்தைங்க (kuzhandhainga) = children",
+        "why": "Written -கள் often becomes -ங்க in speech (குழந்தைகள் → குழந்தைங்க).",
+        "remember": "-gal → -nga in speech."
+      }
+    },
+    {
+      "id": "ta-l10-q099",
+      "sectionId": "s11",
+      "type": "translate-to-tamil",
+      "prompt": "Ask \"Is there a picture on the wall?\"",
+      "options": [
+        {
+          "text": "சுவர்ல படம் இருக்கு",
+          "roman": "suvarla padam irukku"
+        },
+        {
+          "text": "சுவர்ல படம் இருக்கா?",
+          "roman": "suvarla padam irukkaa?"
+        },
+        {
+          "text": "சுவர்ல பட்டம் இருக்கா?",
+          "roman": "suvarla pattam irukkaa?"
+        },
+        {
+          "text": "சுவர் மேல படம் எங்க?",
+          "roman": "suvar mela padam enga?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "சுவர்ல படம் இருக்கா?",
+        "why": "இருக்கு + -ஆ = இருக்கா? (is there?); பட்டம் = kite.",
+        "remember": "suvar = wall."
+      }
+    },
+    {
+      "id": "ta-l10-q100",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "What does this mean?",
+      "promptNative": "சோஃபா மேல ரெண்டு குழந்தைங்க உட்கார்ந்திருக்காங்க",
+      "promptRoman": "sofa mela rendu kuzhandhainga utkaarndhirukkaanga",
+      "options": [
+        {
+          "text": "Two children are sitting on the sofa."
+        },
+        {
+          "text": "Two children are under the sofa."
+        },
+        {
+          "text": "There are two sofas for the children."
+        },
+        {
+          "text": "Two children are reading on the carpet."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "Two children are sitting on the sofa.",
+        "why": "மேல = on; உட்கார்ந்திருக்காங்க = are sitting.",
+        "remember": "utkaar = sit."
+      }
+    },
+    {
+      "id": "ta-l10-q101",
+      "sectionId": "s11",
+      "type": "usage",
+      "prompt": "Asked ஷெல்ஃப்ல நிறைய புத்தகங்கள் இருக்கா?, what do you answer (yes)?",
+      "options": [
+        {
+          "text": "ஆமா, கம்மி புத்தகம் இருக்கு",
+          "roman": "aamaa, kammi puththagam irukku"
+        },
+        {
+          "text": "ஆமா, நிறைய புத்தகங்கள் இருக்கு",
+          "roman": "aamaa, niraiya puththagangal irukku"
+        },
+        {
+          "text": "இல்ல, நிறைய புத்தகங்கள் இருக்கு",
+          "roman": "illa, niraiya puththagangal irukku"
+        },
+        {
+          "text": "ஆமா, நிறைய புத்தகங்கள் இருக்கா?",
+          "roman": "aamaa, niraiya puththagangal irukkaa?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "ஆமா, நிறைய புத்தகங்கள் இருக்கு",
+        "why": "நிறைய = many; drop the question -ஆ in the answer.",
+        "remember": "niraiya = many, kammi = less."
+      }
+    },
+    {
+      "id": "ta-l10-q102",
+      "sectionId": "s11",
+      "type": "vocab",
+      "prompt": "In the library picture, what is the \"clock\"?",
+      "options": [
+        {
+          "text": "ஜன்னல்",
+          "roman": "jannal"
+        },
+        {
+          "text": "சுவர்",
+          "roman": "suvar"
+        },
+        {
+          "text": "கதவு",
+          "roman": "kadhavu"
+        },
+        {
+          "text": "கடிகாரம்",
+          "roman": "kadigaaram"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "கடிகாரம் (kadigaaram) = clock",
+        "why": "ஜன்னல் = window, சுவர் = wall, கதவு = door.",
+        "remember": "kadigaaram shows the mani."
+      }
+    },
+    {
+      "id": "ta-l10-q103",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "Describing a picture: what does this mean?",
+      "promptNative": "நிறைய வாழைப்பழம் இருக்கு",
+      "promptRoman": "niraiya vaazhaippazham irukku",
+      "options": [
+        {
+          "text": "There are a lot of bananas."
+        },
+        {
+          "text": "There are a few bananas."
+        },
+        {
+          "text": "I want a banana."
+        },
+        {
+          "text": "The banana is yellow."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நிறைய வாழைப்பழம் இருக்கு = There are a lot of bananas.",
+        "why": "நிறைய = a lot; கம்மி would be few.",
+        "remember": "niraiya = lots."
+      }
+    },
+    {
+      "id": "ta-l10-q104",
+      "sectionId": "s12",
+      "type": "translate-to-tamil",
+      "prompt": "Say \"The dress colour is blue.\"",
+      "options": [
+        {
+          "text": "டிரஸ் கலர் பச்சை",
+          "roman": "dress colour pachchai"
+        },
+        {
+          "text": "டிரஸ் கலர் மஞ்சள்",
+          "roman": "dress colour manjal"
+        },
+        {
+          "text": "டிரஸ் கலர் நீலம்",
+          "roman": "dress colour neelam"
+        },
+        {
+          "text": "டிரஸ் கலர் வெள்ளை",
+          "roman": "dress colour vellai"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "டிரஸ் கலர் நீலம்",
+        "why": "நீலம் = blue; பச்சை green, மஞ்சள் yellow, வெள்ளை white.",
+        "remember": "neelam = blue."
+      }
+    },
+    {
+      "id": "ta-l10-q105",
+      "sectionId": "s12",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "பிறந்த நாள் கொண்டாட்டம்",
+      "promptRoman": "pirandha naal kondaattam",
+      "options": [
+        {
+          "text": "birthday gift"
+        },
+        {
+          "text": "birth date"
+        },
+        {
+          "text": "wedding celebration"
+        },
+        {
+          "text": "birthday celebration"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "பிறந்த நாள் கொண்டாட்டம் = birthday celebration",
+        "why": "பிறந்த நாள் = birthday; கொண்டாட்டம் = celebration.",
+        "remember": "kondaattam = celebration."
+      }
+    },
+    {
+      "id": "ta-l10-q106",
+      "sectionId": "s12",
+      "type": "meaning",
+      "prompt": "The teacher's final advice — what does தமிழ்ல பேசுங்க (thamizhla pesunga) mean?",
+      "options": [
+        {
+          "text": "Please speak in Tamil."
+        },
+        {
+          "text": "Please read Tamil."
+        },
+        {
+          "text": "Please write in Tamil."
+        },
+        {
+          "text": "Please listen to Tamil."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "தமிழ்ல பேசுங்க = Please speak in Tamil.",
+        "why": "பேசு = speak; -ங்க = polite; தமிழ்ல = in Tamil.",
+        "remember": "pesu = speak."
+      }
+    },
+    {
+      "id": "ta-l10-q107",
+      "sectionId": "s12",
+      "type": "usage",
+      "prompt": "The class ends. How do you thank the teacher?",
+      "options": [
+        {
+          "text": "வணக்கம்",
+          "roman": "vanakkam"
+        },
+        {
+          "text": "நன்றி",
+          "roman": "nandri"
+        },
+        {
+          "text": "சரி",
+          "roman": "sari"
+        },
+        {
+          "text": "பதில்",
+          "roman": "badhil"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நன்றி (nandri) = thank you",
+        "why": "வணக்கம் = hello; சரி = okay.",
+        "remember": "nandri = thanks."
+      }
+    }
+  ]
+}

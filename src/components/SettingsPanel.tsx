@@ -13,16 +13,19 @@ export function SettingsPanel() {
             <button
                 type="button"
                 onClick={() => setOpen((o) => !o)}
-                className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-3 py-1.5 text-sm font-medium transition hover:bg-accent/10"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-border bg-card px-2.5 py-1.5 text-sm font-medium transition hover:bg-accent/10 sm:px-3"
                 aria-expanded={open}
+                aria-label="Settings"
+                title="Settings"
             >
-                <span aria-hidden>⚙️</span> Settings
+                <span aria-hidden>⚙️</span>
+                <span className="hidden sm:inline">Settings</span>
             </button>
 
             {open && (
                 <>
                     <div className="fixed inset-0 z-30" onClick={() => setOpen(false)} aria-hidden />
-                    <div className="absolute right-0 z-40 mt-2 w-72 rounded-xl border border-border bg-card p-4 shadow-xl">
+                    <div className="absolute right-0 z-40 mt-2 w-72 max-w-[calc(100vw-2rem)] rounded-xl border border-border bg-card p-4 shadow-xl">
                         <h3 className="mb-3 text-sm font-semibold">Display settings</h3>
 
                         <label className="mb-3 flex items-center justify-between gap-2 text-sm">
@@ -44,7 +47,7 @@ export function SettingsPanel() {
                                 </SchemeButton>
                             </div>
                             <p className="mt-1 text-xs text-muted">
-                                {scheme === "phonetic" ? "e.g. “ksha”, “aa”" : "e.g. “kṣa”, “ā”"}
+                                {scheme === "phonetic" ? "Plain letters, e.g. “ksh”, “ee”" : "Academic, with diacritics, e.g. “kṣ”, “ī”"}
                             </p>
                         </div>
 
@@ -52,7 +55,7 @@ export function SettingsPanel() {
                             <span>
                                 Pronunciation audio
                                 <span className="block text-xs text-muted">
-                                    Uses your device&apos;s voice for the language when available
+                                    Uses your device&apos;s voice for the current language, when it has one
                                 </span>
                             </span>
                             <Toggle on={audio} onClick={toggleAudio} />

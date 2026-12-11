@@ -329,13 +329,16 @@ function cleanNative(s: string): string {
         .trim();
 }
 
-/** Code points that are letters/marks but outside the language's block. */
+/**
+ * Code points outside the language's block (other than space and hyphen),
+ * including ASCII digits: a reading primer should not mix "12" into native text.
+ */
 function foreignChars(s: string, base: number): string[] {
     const bad: string[] = [];
     for (const ch of s) {
         const cp = ch.codePointAt(0)!;
         if (cp >= base && cp < base + 0x80) continue;
-        if (ch === " " || ch === "-" || /[0-9]/.test(ch)) continue;
+        if (ch === " " || ch === "-") continue;
         bad.push(ch);
     }
     return bad;
@@ -472,6 +475,11 @@ function importLanguage(lang: LangDef, drops: Drop[]): WordRow[] {
         if (fix && native === fix[0]) native = fix[1];
         if (!native || !english) {
             drops.push({ ...base, reason: "empty" });
+            continue;
+        }
+        if (/[0-9]/.test(native)) {
+            // vachana 510 "12 വർഷം" (twelve-year period) in mr/gu/bn/pa/ml
+            drops.push({ ...base, native, reason: "ascii-digits" });
             continue;
         }
         const foreign = foreignChars(native, lang.base);

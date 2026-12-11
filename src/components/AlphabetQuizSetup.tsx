@@ -7,14 +7,25 @@ import { useSettings } from "@/lib/romanization";
 import { useLanguage } from "@/lib/language-context";
 import { QuizRunner } from "@/components/QuizRunner";
 import { NativeText } from "@/components/NativeText";
-import { consonantCards, consonantGroups, gunintamFor, matraExampleConsonant, vowelCards } from "@/lib/alphabet";
+import {
+    consonantCards,
+    consonantGroups,
+    consonantRoman,
+    combinationCards,
+    isLoanVowel,
+    isNuktaLetter,
+    matraExampleConsonant,
+    standardComboConsonants,
+    standardComboVowels,
+    vowelCards,
+} from "@/lib/alphabet";
 
 type Category = "pure" | "combination" | "both";
 
 const AVAILABLE_MODES: QuizMode[] = ["native-to-roman", "roman-to-native", "audio-to-native"];
 
 export function AlphabetQuizSetup({ section }: { section: Section }) {
-    const { scheme } = useSettings();
+    const { scheme, pickRoman } = useSettings();
     const { alphabet, language } = useLanguage();
     const { vowels, consonants, vowelPool, consonantPool, groups, allVowelIds, allConsonantIds } = useMemo(
         () => ({
@@ -29,8 +40,8 @@ export function AlphabetQuizSetup({ section }: { section: Section }) {
         [alphabet],
     );
     const [category, setCategory] = useState<Category>("both");
-    const [selVowels, setSelVowels] = useState<Set<string>>(() => new Set(allVowelIds));
-    const [selConsonants, setSelConsonants] = useState<Set<string>>(() => new Set(allConsonantIds));
+    const [selVowels, setSelVowels] = useState<Set<string>>(() => new Set(standardComboVowels(alphabet).map((v) => v.id)));
+    const [selConsonants, setSelConsonants] = useState<Set<string>>(() => new Set(standardComboConsonants(alphabet).map((c) => c.id)));
     const [count, setCount] = useState(20);
     const [modes, setModes] = useState<QuizMode[]>([AVAILABLE_MODES[0]]);
     const [seedNum, setSeedNum] = useState(1);
@@ -44,14 +55,12 @@ export function AlphabetQuizSetup({ section }: { section: Section }) {
         const pureConsonants = consonantPool.filter((c) => selConsonants.has(c.id));
         const pure = [...pureVowels, ...pureConsonants];
 
-        const combos: Card[] = [];
-        for (const c of consonants) {
-            if (!selConsonants.has(c.id)) continue;
-            const all = gunintamFor(alphabet, c.id); // same order as vowels
-            vowels.forEach((v, idx) => {
-                if (selVowels.has(v.id)) combos.push(all[idx]);
-            });
-        }
+        // Non-standard pairs (nukta letters, borrowed ॉ/ॅ signs) are only drilled
+        // when the learner explicitly selected one of them.
+        const includeNonStandard =
+            consonants.some((c) => selConsonants.has(c.id) && isNuktaLetter(c)) ||
+            vowels.some((v) => selVowels.has(v.id) && isLoanVowel(v));
+        const combos = combinationCards(alphabet, selConsonants, selVowels, { includeNonStandard });
 
         if (category === "pure") return pure;
         if (category === "combination") return combos;
@@ -222,7 +231,7 @@ export function AlphabetQuizSetup({ section }: { section: Section }) {
                                             on={selConsonants.has(id)}
                                             onClick={() => toggleId(selConsonants, setSelConsonants, id)}
                                             native={c.native}
-                                            roman={`${scheme === "iso" ? c.onsetIso : c.onsetPhonetic}a`}
+                                            roman={pickRoman(consonantRoman(alphabet, c))}
                                         />
                                     );
                                 })}

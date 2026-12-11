@@ -48,6 +48,16 @@ export function normalizeEnglish(en: string | undefined): string {
 
 const normText = (t: string) => t.normalize("NFC").trim().toLowerCase();
 
+/**
+ * Text (native or romanized) compared for "would this also match the prompt?":
+ * case, punctuation and spacing are ignored ("Ravi." = "ravi", "ఏమిటి?" = "ఏమిటి").
+ */
+const textKey = (t: string) =>
+    normText(t)
+        .replace(/[.,!?;:"'«»“”‘’()…।॥-]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+
 const isEnglishMode = (mode: QuizMode) => mode === "native-to-en" || mode === "en-to-native";
 
 /** Cards that have what `mode` needs (English modes need an English meaning). */
@@ -93,11 +103,17 @@ function buildQuestion(
 ): QuizQuestion | null {
     const id = `q-${index}-${answer.id}`;
 
-    const ansNative = normText(answer.native);
-    const ansRoman = normText(romanOf(answer, scheme));
+    const ansNative = textKey(answer.native);
+    const ansRoman = textKey(romanOf(answer, scheme));
+    const ansIso = textKey(answer.roman.iso);
+    const ansPhonetic = textKey(answer.roman.phonetic);
     const ansEnglish = normalizeEnglish(answer.english);
-    const sameNative = (c: Card) => normText(c.native) === ansNative;
-    const sameRoman = (c: Card) => normText(romanOf(c, scheme)) === ansRoman;
+    const sameNative = (c: Card) => textKey(c.native) === ansNative;
+    const sameRoman = (c: Card) => textKey(romanOf(c, scheme)) === ansRoman;
+    // Either scheme: different letters share a phonetic spelling (ट/त = "ta",
+    // ख/ख़ = "kha", ক/কো = "ko") and the prompt follows the live scheme setting,
+    // which the learner can switch mid-quiz.
+    const sameEitherRoman = (c: Card) => textKey(c.roman.iso) === ansIso || textKey(c.roman.phonetic) === ansPhonetic;
     const sameEnglish = (c: Card) => normalizeEnglish(c.english) === ansEnglish;
 
     // Configure prompt + option rendering per mode.
@@ -114,7 +130,7 @@ function buildQuestion(
             prompt = answer.native;
             promptIsNative = true;
             labelOf = (c) => romanOf(c, scheme);
-            labelKey = (c) => normText(romanOf(c, scheme));
+            labelKey = (c) => textKey(romanOf(c, scheme));
             // Same spelling (the prompt) or same romanization (the label).
             conflicts = (c) => sameNative(c) || sameRoman(c);
             break;
@@ -122,9 +138,9 @@ function buildQuestion(
             prompt = romanOf(answer, scheme);
             optionsAreNative = true;
             labelOf = (c) => c.native;
-            labelKey = (c) => normText(c.native);
-            // A different letter / word romanized the same way also matches the prompt.
-            conflicts = (c) => sameNative(c) || sameRoman(c);
+            labelKey = (c) => textKey(c.native);
+            // A different letter / word romanized the same way (in either scheme) also matches the prompt.
+            conflicts = (c) => sameNative(c) || sameEitherRoman(c);
             break;
         case "native-to-en":
             prompt = answer.native;
@@ -137,7 +153,7 @@ function buildQuestion(
             prompt = answer.english ?? "";
             optionsAreNative = true;
             labelOf = (c) => c.native;
-            labelKey = (c) => normText(c.native);
+            labelKey = (c) => textKey(c.native);
             // A synonym (same English) would also be a right answer.
             conflicts = (c) => !usableFor(mode, c) || sameNative(c) || sameEnglish(c);
             break;
@@ -146,9 +162,9 @@ function buildQuestion(
             speak = answer.native;
             optionsAreNative = true;
             labelOf = (c) => c.native;
-            labelKey = (c) => normText(c.native);
+            labelKey = (c) => textKey(c.native);
             // Same spelling, or written differently but pronounced the same (same ISO).
-            conflicts = (c) => sameNative(c) || normText(c.roman.iso) === normText(answer.roman.iso);
+            conflicts = (c) => sameNative(c) || textKey(c.roman.iso) === ansIso;
             break;
     }
 

@@ -214,6 +214,8 @@ interface Lookup {
     consonantByChar: Map<string, { iso: string; phonetic: string; group: string }>;
     vowelByChar: Map<string, Sound>;
     matraBySign: Map<string, Sound>;
+    /** Curated nukta letters (base + nukta sign, NFC) -> onset sound, e.g. "ख़" -> k͟h. */
+    nuktaOnset: Map<string, Sound>;
 }
 
 const lookupCache = new WeakMap<AlphabetData, Map<string, Lookup>>();
@@ -239,6 +241,12 @@ function buildLookup(lang: LanguageConfig, alphabet: AlphabetData): Lookup {
         vowelByChar: new Map(alphabet.vowels.filter((v) => single(v.native)).map((v) => [v.native, { iso: v.iso, phonetic: v.phonetic }])),
         matraBySign: new Map(
             alphabet.vowels.filter((v) => v.sign && single(v.sign)).map((v) => [v.sign, { iso: v.iso, phonetic: v.phonetic }]),
+        ),
+        nuktaOnset: new Map(
+            alphabet.consonants
+                .map((c) => ({ c, chars: [...c.native.normalize("NFC")] }))
+                .filter(({ chars }) => chars.length === 2 && chars[1].codePointAt(0) === lang.unicodeBase + 0x3c)
+                .map(({ c, chars }) => [chars.join(""), s(c.onsetIso, c.onsetPhonetic)]),
         ),
     };
     perLang.set(lang.code, lookup);
@@ -317,11 +325,10 @@ function classify(ch: string, lk: Lookup): Segment | null {
         return { char: ch, iso: matra.iso, phonetic: matra.phonetic, kind: "matra", description: matraDescription(lk, off, matra) };
     }
 
-    if (!inBlock) {
-        if (/[0-9]/.test(ch)) return { char: ch, iso: ch, phonetic: ch, kind: "digit", description: "" };
-        if (/[.,!?;:'"«»“”‘’()\-–—…]/.test(ch)) return { char: ch, iso: ch, phonetic: ch, silent: true, kind: "punctuation", description: "" };
-        return { char: ch, iso: ch, phonetic: ch, kind: "other", description: "" };
-    }
+    // Anything outside the language's script block (Latin letters, ASCII digits,
+    // punctuation, other scripts) is not part of what is being read: skip it
+    // rather than describing "R + e + a + d" as letters.
+    if (!inBlock) return null;
 
     // Script-specific marks that share offsets with other marks.
     if (lang.script === "tamil" && off === 0x03) {
@@ -424,7 +431,7 @@ function onsetOf(val: string, inherent: string): string {
 /** The first half of a doubled consonant is unaspirated: ਮੱਖੀ = makkhī, ਮੱਛੀ = macchī (phonetic macchhee). */
 function geminatePrefix(onset: string, scheme: "iso" | "phonetic"): string {
     if (scheme === "phonetic" && (onset === "ch" || onset === "chh")) return "c";
-    if (onset.length > 1 && onset.endsWith("h") && !/^(sh|zh)$/.test(onset)) return onset.slice(0, -1);
+    if (onset.length > 1 && onset.endsWith("h") && !/^(sh|zh)$/.test(onset)) return onset.slice(0, -1).replace(/[\u0300-\u036f]+$/, ""); // k͟h -> k
     return onset;
 }
 
@@ -437,12 +444,17 @@ function romanizeAkshara(segments: Segment[], spoken: Spoken[], scheme: "iso" | 
     const inh = scheme === "iso" ? inherent.iso : inherent.phonetic;
     let out = "";
     let pendingInherent = false; // consonant waiting to learn its vowel
+    let onsetStart = -1; // where the last consonant's onset starts in `out`
     segments.forEach((seg, i) => {
         const val = spoken[i][scheme];
         if (seg.kind === "consonant") {
             if (pendingInherent) out += inh;
+            onsetStart = out.length;
             out += onsetOf(val, inh);
             pendingInherent = true;
+        } else if (seg.kind === "nukta" && val && onsetStart >= 0) {
+            // the nukta changes the consonant before it: ढ (ḍh) + ़ = ढ़ (ṛh)
+            out = out.slice(0, onsetStart) + onsetOf(val, inh);
         } else if (seg.kind === "matra") {
             out += val;
             pendingInherent = false;
@@ -479,7 +491,7 @@ function contextualize(segments: Segment[], lk: Lookup): Spoken[] {
     const dravidian = !isIndoAryan(lang);
     const spoken: Spoken[] = segments.map((x) => ({ iso: x.iso, phonetic: x.phonetic }));
     const isLetter = (x: Segment | undefined) => !!x && x.kind !== "punctuation" && x.kind !== "digit" && x.kind !== "other";
-    const onset = (i: number) => (segments[i].kind === "chillu" ? segments[i].iso : onsetOf(segments[i].iso, inherent.iso));
+    const onset = (i: number) => (segments[i].kind === "chillu" ? segments[i].iso : onsetOf(effectiveIso(segments, i), inherent.iso));
     const setPh = (i: number, ph: string) => {
         // consonants keep their inherent vowel (stripped / re-added by romanizeAkshara)
         spoken[i] = { iso: spoken[i].iso, phonetic: segments[i].kind === "consonant" ? ph + inherent.phonetic : ph };
@@ -523,7 +535,7 @@ function contextualize(segments: Segment[], lk: Lookup): Spoken[] {
             let ph: string;
             if (lang.script === "malayalam") ph = "m";
             else if (next?.kind === "consonant") {
-                const o = next.iso.charAt(0);
+                const o = effectiveIso(segments, i + 1).charAt(0);
                 ph = /[pbmv]/.test(o) || (dravidian && /[yrlśṣsh]/.test(o)) ? "m" : "n";
             } else ph = isLetter(next) ? "n" : dravidian ? "m" : "n";
             segments[i] = { ...seg, phonetic: ph };
@@ -580,13 +592,23 @@ function groupAksharas(segments: Segment[], lk: Lookup): Akshara[] {
     });
     // Gurmukhi addak doubles the next consonant (unaspirated): ਪੱਕਾ = pak + kaa, ਮੱਖੀ = mak + khee.
     aksharas.forEach((a, i) => {
-        const next = aksharas[i + 1]?.segments[0];
-        if (next?.kind === "consonant" && a.segments.some((x) => isAddak(x, lang))) {
-            a.iso += geminatePrefix(onsetOf(next.iso, inherent.iso), "iso");
-            a.phonetic += geminatePrefix(onsetOf(next.phonetic, inherent.phonetic), "phonetic");
+        const nextSegs = aksharas[i + 1]?.segments;
+        if (nextSegs?.[0]?.kind === "consonant" && a.segments.some((x) => isAddak(x, lang))) {
+            a.iso += geminatePrefix(onsetOf(effectiveIso(nextSegs, 0), inherent.iso), "iso");
+            a.phonetic += geminatePrefix(onsetOf(effectivePhonetic(nextSegs, 0), inherent.phonetic), "phonetic");
         }
     });
     return aksharas;
+}
+
+/** A consonant's sound as spoken: a following nukta that changes it wins (ड + ़ = ṛa). */
+function effectiveIso(segments: Segment[], i: number): string {
+    const n = segments[i + 1];
+    return segments[i].kind === "consonant" && n?.kind === "nukta" && n.iso ? n.iso : segments[i].iso;
+}
+function effectivePhonetic(segments: Segment[], i: number): string {
+    const n = segments[i + 1];
+    return segments[i].kind === "consonant" && n?.kind === "nukta" && n.phonetic ? n.phonetic : segments[i].phonetic;
 }
 
 function classifyAll(text: string, lk: Lookup): Segment[] {
@@ -595,13 +617,32 @@ function classifyAll(text: string, lk: Lookup): Segment[] {
     for (const ch of text.normalize("NFC")) {
         const seg = classify(ch, lk);
         if (!seg) continue;
-        // NFC splits nukta letters (ज़, ড়, ਫ਼ …) into base + nukta: give the
-        // consonant its nukta sound.
+        // NFC splits nukta letters (ज़, ড়, ਫ਼ …) into base + nukta. The base keeps
+        // its own name (ढ = ḍha); the nukta segment carries the changed sound
+        // (ढ + ़ → ढ़ = ṛha), which the akshara romanization then uses.
         const prev = out[out.length - 1];
         if (seg.kind === "nukta" && prev?.kind === "consonant") {
+            const curated = lk.nuktaOnset.get(prev.char + ch);
             const target = NUKTA_OF[prev.char.codePointAt(0)! - lang.unicodeBase];
-            const c = target !== undefined ? CONSONANT_AT[target] : undefined;
-            if (c) out[out.length - 1] = { ...prev, iso: c.iso + inherent.iso, phonetic: c.phonetic + inherent.phonetic, description: c.desc };
+            const fallback = target !== undefined ? CONSONANT_AT[target] : undefined;
+            const onset = curated ?? fallback;
+            if (onset) {
+                const iso = onset.iso + inherent.iso;
+                const phonetic = onset.phonetic + inherent.phonetic;
+                const what = fallback ? `: ${fallback.desc.replace(/^Consonant with nukta: /, "").replace(/\.$/, "")}` : "";
+                out.push({
+                    ...seg,
+                    iso,
+                    phonetic,
+                    silent: false,
+                    // phonetic names, or ISO where the phonetic spelling does not change (ख kha → ख़ k͟ha)
+                    description:
+                        phonetic === prev.phonetic
+                            ? `Nukta — turns ${prev.char} (${prev.iso}) into ${prev.char}${ch} (${iso})${what}.`
+                            : `Nukta — turns ${prev.char} (${prev.phonetic}) into ${prev.char}${ch} (${phonetic})${what}.`,
+                });
+                continue;
+            }
         }
         out.push(seg);
     }
@@ -635,9 +676,11 @@ export function breakdownByWords(text: string, lang: LanguageConfig, alphabet: A
         .split(/\s+/)
         .map((w) => w.replace(EDGE_PUNCT, ""))
         .filter((w) => w.length > 0)
-        .map((word) => {
+        .map((raw) => {
             const lk = buildLookup(lang, alphabet);
-            const segments = classifyAll(word, lk);
+            const segments = classifyAll(raw, lk);
+            // Show only what was broken down (foreign letters / punctuation are skipped).
+            const word = segments.map((x) => x.char).join("");
             return { word, segments, aksharas: groupAksharas(segments, lk) };
         })
         .filter((g) => g.segments.length > 0);

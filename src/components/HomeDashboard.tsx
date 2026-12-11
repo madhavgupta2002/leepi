@@ -16,7 +16,7 @@ export interface HomeSection {
     ids: string[];
 }
 
-export function HomeDashboard({ sections }: { sections: HomeSection[] }) {
+export function HomeDashboard({ sections, lessonsHref }: { sections: HomeSection[]; lessonsHref?: string }) {
     const { state, hydrated } = useProgress();
     const { language } = useLanguage();
     const base = `/${language.code}`;
@@ -47,6 +47,24 @@ export function HomeDashboard({ sections }: { sections: HomeSection[] }) {
                     </p>
                 )}
             </section>
+
+            {lessonsHref && (
+                <Link
+                    href={lessonsHref}
+                    className="flex items-center gap-4 rounded-2xl border border-accent bg-accent/10 p-5 transition hover:shadow-md"
+                >
+                    <span aria-hidden className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-accent text-xl text-white">
+                        ▶
+                    </span>
+                    <span className="min-w-0 flex-1">
+                        <span className="block font-bold">Video lessons</span>
+                        <span className="block text-sm text-muted">
+                            10 spoken-Tamil lessons with recaps, vocabulary and ~100 practice questions each.
+                        </span>
+                    </span>
+                    <span aria-hidden className="text-accent">→</span>
+                </Link>
+            )}
 
             <section className={`grid gap-4 ${sections.length >= 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
                 {sections.map((s, i) => {

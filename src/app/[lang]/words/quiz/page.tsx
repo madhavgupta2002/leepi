@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { PageHeader } from "@/components/PageHeader";
 import { QuizTabs } from "@/components/QuizTabs";
 import { curatedFor } from "@/data/curated-quizzes";
@@ -22,6 +23,21 @@ export default async function WordsQuizPage(props: LangParams) {
                 subtitle={`Match ${language.name} words to their sound and meaning.`}
                 action={{ href: `/${language.code}/words`, label: "← Back to cards" }}
             />
+            {language.code === "ta" && (
+                <Link
+                    href="/ta/lessons"
+                    className="mb-5 flex items-center gap-3 rounded-2xl border border-accent bg-accent/10 p-4 transition hover:shadow-md"
+                >
+                    <span aria-hidden className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-accent text-white">
+                        ▶
+                    </span>
+                    <span className="min-w-0 flex-1">
+                        <span className="block font-bold">Video lessons</span>
+                        <span className="block text-sm text-muted">Practice with ~100 questions per lesson, with instant solutions.</span>
+                    </span>
+                    <span aria-hidden className="text-accent">→</span>
+                </Link>
+            )}
             <QuizTabs
                 poolSource={corpusSource(language.code, "words")}
                 section="words"

@@ -20,6 +20,7 @@
   --color-border: var(--border);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
   --font-sans: var(--font-geist-sans);
   --font-native: var(--font-native);
 }
@@ -64,6 +65,21 @@ body {
   font-family: var(--font-native), system-ui, sans-serif;
   /* Indic scripts stack marks above and below the line. */
   line-height: 1.5;
+}
+
+/* Native words wrap only at spaces, never inside a word (no hyphens either);
+   components shrink the font instead when a word is too wide (useFitText). */
+.no-word-split {
+  overflow-wrap: normal;
+  word-break: keep-all;
+  hyphens: none;
+}
+
+/* Keyboard shortcut hints: hidden on touch-only devices. */
+@media (hover: none), (pointer: coarse) {
+  .key-hint {
+    display: none;
+  }
 }
 
 /* Flip card */

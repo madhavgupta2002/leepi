@@ -37,12 +37,18 @@ export default function AboutPage() {
                     Two romanization styles are supported and can be switched in Settings: a learner-friendly
                     phonetic spelling and academic ISO 15919. Romanization is hidden by default in cards and
                     quizzes because reading the script — not the romanization — is the skill being
-                    practised. Romanization is letter-by-letter, so for Hindi-family languages it may show
-                    an inherent “a” that is not pronounced (e.g. “kamala” for{" "}
+                    practised. Romanization follows pronunciation where it can: for Hindi, Marathi, Gujarati,
+                    Bengali and Punjabi the silent inherent “a” at the end of a word is dropped (
                     <span lang="hi-IN" data-lang="hi" className="native">
                         कमल
-                    </span>
-                    , said “kamal”).
+                    </span>{" "}
+                    is “kamal”, not “kamala”), and the phonetic style also drops most silent ones in the
+                    middle of a word (
+                    <span lang="hi-IN" data-lang="hi" className="native">
+                        मछली
+                    </span>{" "}
+                    is “machhlee”, while ISO keeps “machalī”). These rules are automatic, so a few words may
+                    still show an “a” that is not pronounced, or miss one that is.
                 </p>
 
                 <h2 className="text-base font-semibold text-foreground">Data sources</h2>

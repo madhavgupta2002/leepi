@@ -51,14 +51,14 @@ const alphabetReading: Q[] = [
     {
         prompt: "తో",
         promptIsNative: true,
-        options: [opt("too", true), opt("ta"), opt("ti"), opt("tu")],
-        explanation: "త (ta) + the long 'oo' sign ో = too.",
+        options: [opt("to", true), opt("ta"), opt("ti"), opt("tu")],
+        explanation: "త (ta) + the long 'ō' sign ో = to.",
     },
     {
         prompt: "నే",
         promptIsNative: true,
-        options: [opt("nae", true), opt("na"), opt("ni"), opt("nu")],
-        explanation: "న (na) + the long 'ē' sign ే = nae.",
+        options: [opt("ne", true), opt("na"), opt("ni"), opt("nu")],
+        explanation: "న (na) + the long 'ē' sign ే = ne.",
     },
     {
         prompt: "పు",
@@ -82,7 +82,7 @@ const alphabetOddOne: Q[] = [
     {
         prompt: "Which syllable says “tu”?",
         options: [opt("తు", true, true), opt("తూ", false, true), opt("తి", false, true), opt("తో", false, true)],
-        explanation: "తు = tu (short u). తూ = too, తి = ti, తో = too(long o).",
+        explanation: "తు = tu (short u). తూ = too (long u), తి = ti, తో = to (long o).",
     },
 ];
 
@@ -109,7 +109,9 @@ const wordsReading: Q[] = [
         explanation: "నీరు (neeru) = water.",
     },
     {
-        prompt: "Read it, then pick the meaning: ఇల్లు",
+        // Native-only prompt (the instruction is in the quiz description), so the
+        // character breakdown covers just the Telugu word.
+        prompt: "ఇల్లు",
         promptIsNative: true,
         options: [opt("house", true), opt("school"), opt("road"), opt("market")],
         explanation: "ఇల్లు (illu) = house.",

@@ -1,0 +1,3801 @@
+{
+  "id": "ta-l01",
+  "number": 1,
+  "title": "Tamil Pronouns, Basic Words & Sentence Structure",
+  "videoId": "UzccV8BZGO0",
+  "durationSec": 1911,
+  "summary": "Your first spoken-Tamil words — six nouns, enna / idhu / adhu, and three verbs — plus the Subject–Object–Verb order. The core is pronouns: subject pronouns with near/far and informal/respectful forms, the -kku forms used with feeling verbs like pidikkum, and the possessives (en, ennoda…). Afterwards you can say things like \"naan Arun\", \"enakku idli pidikkum\" and \"idhu en veedu\".",
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Welcome: spoken Tamil for beginners",
+      "startSec": 4,
+      "recap": [
+        "வணக்கம் (vanakkam) opens the class (hello / greetings); நன்றி (nandri) = thank you closes it.",
+        "This course teaches spoken (colloquial) Tamil as it is spoken in Tamil Nadu, not formal written Tamil.",
+        "Spoken Tamil is a simpler, shortened version of written Tamil and mixes in many English words.",
+        "Level one tip: use English words for nouns (class, student, apple) to start, and swap in Tamil words as you learn them.",
+        "Words are the building blocks: learn words first, then build sentences."
+      ],
+      "vocab": [
+        {
+          "native": "வணக்கம்",
+          "roman": "vanakkam",
+          "english": "hello / greetings"
+        },
+        {
+          "native": "நன்றி",
+          "roman": "nandri",
+          "english": "thank you"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "First nouns",
+      "startSec": 120,
+      "recap": [
+        "அருண் (Arun) = a person's name, used in the example sentences.",
+        "அம்மா (amma) = mother.",
+        "பேனா (pena) = pen.",
+        "இட்லி (idli) = a popular South Indian breakfast item (steamed rice cake).",
+        "புத்தகம் (puththagam) = book.",
+        "வீடு (veedu) = house."
+      ],
+      "vocab": [
+        {
+          "native": "அருண்",
+          "roman": "Arun",
+          "english": "Arun (a name)"
+        },
+        {
+          "native": "அம்மா",
+          "roman": "amma",
+          "english": "mother"
+        },
+        {
+          "native": "பேனா",
+          "roman": "pena",
+          "english": "pen"
+        },
+        {
+          "native": "இட்லி",
+          "roman": "idli",
+          "english": "idli (South Indian breakfast item)"
+        },
+        {
+          "native": "புத்தகம்",
+          "roman": "puththagam",
+          "english": "book"
+        },
+        {
+          "native": "வீடு",
+          "roman": "veedu",
+          "english": "house"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "What, this and that: enna, idhu, adhu",
+      "startSec": 211,
+      "recap": [
+        "என்ன (enna) = what: என்ன class? (enna class?) = What class?",
+        "இது (idhu) = this: இது Tamil class (idhu Tamil class) = This is a Tamil class.",
+        "அது (adhu) = that: அது English class (adhu English class) = That is an English class.",
+        "The opening இ (i) sound means near you; the opening அ (a) sound means away from you.",
+        "No word for \"is\" is needed: இது Tamil class already means \"This is a Tamil class\"."
+      ],
+      "vocab": [
+        {
+          "native": "என்ன",
+          "roman": "enna",
+          "english": "what"
+        },
+        {
+          "native": "இது",
+          "roman": "idhu",
+          "english": "this"
+        },
+        {
+          "native": "அது",
+          "roman": "adhu",
+          "english": "that"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "First verbs: padi, pidikkum, iru",
+      "startSec": 285,
+      "recap": [
+        "படி (padi) = read (also the command \"read!\").",
+        "பிடிக்கும் (pidikkum) = like (literally \"is liked\"); in everyday speech it is pronounced புடிக்கும் (pudikkum).",
+        "இரு (iru) = to be.",
+        "Revision: 6 nouns (Arun, amma, pena, idli, puththagam, veedu), 3 question/pointing words (enna, idhu, adhu), 3 verbs."
+      ],
+      "vocab": [
+        {
+          "native": "படி",
+          "roman": "padi",
+          "english": "read"
+        },
+        {
+          "native": "பிடிக்கும்",
+          "roman": "pidikkum",
+          "english": "like (is liked)",
+          "note": "Spoken: புடிக்கும் (pudikkum)"
+        },
+        {
+          "native": "இரு",
+          "roman": "iru",
+          "english": "to be"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Sentence structure: subject – object – verb",
+      "startSec": 392,
+      "recap": [
+        "Tamil order is Subject – Object – Verb; the verb always comes at the end.",
+        "English puts the verb in the middle (\"I like idli\"); Tamil puts it last.",
+        "I like idli = எனக்கு இட்லி பிடிக்கும் (enakku idli pidikkum).",
+        "I eat an apple = நான் apple சாப்பிடுகிறேன் (naan apple saappidugiren).",
+        "சாப்பிடு (saappidu) = eat (root verb); சாப்பிடுகிறேன் (saappidugiren) = I eat / I am eating."
+      ],
+      "vocab": [
+        {
+          "native": "சாப்பிடு",
+          "roman": "saappidu",
+          "english": "eat (root verb)"
+        },
+        {
+          "native": "சாப்பிடுகிறேன்",
+          "roman": "saappidugiren",
+          "english": "I eat / I am eating",
+          "note": "Often shortened in fast speech to சாப்பிடறேன் (saappidren)"
+        },
+        {
+          "native": "எனக்கு இட்லி பிடிக்கும்",
+          "roman": "enakku idli pidikkum",
+          "english": "I like idli"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Subject pronouns",
+      "startSec": 470,
+      "recap": [
+        "I = நான் (naan): நான் அருண் (naan Arun) = I am Arun.",
+        "We = நாங்க (naanga, listener NOT included) or நாம (naama, listener included): நாம படிப்போம் = let's study together; நாங்க படிக்கிறோம் = we (not you) are studying.",
+        "You = நீ (nee) for someone younger or close; நீங்க (neenga) for elders / respect, and the verb also takes -ங்க: நீ படி vs நீங்க படிங்க.",
+        "a / an = ஒரு (oru): நீங்க ஒரு student = You are a student.",
+        "He: இவன் / அவன் (ivan / avan) informal — final -ன் (n) marks male; இவர் / அவர் (ivar / avar) respectful — final -ர் (r).",
+        "She: இவள் / அவள் (ival / aval) informal — final -ள் (l) marks female; இவங்க / அவங்க (ivanga / avanga) respectful.",
+        "They = இவங்க / அவங்க too: அவங்க நண்பர்கள் (avanga nanbargal) = They are friends.",
+        "It (objects and animals) = இது / அது (idhu / adhu): இது ஒரு பேனா = This is a pen; அது ஒரு நாய் = That is a dog.",
+        "Throughout: இ (i-) = near you, அ (a-) = away from you."
+      ],
+      "vocab": [
+        {
+          "native": "நான்",
+          "roman": "naan",
+          "english": "I"
+        },
+        {
+          "native": "நாங்க",
+          "roman": "naanga",
+          "english": "we (not including the listener)",
+          "note": "Written: நாங்கள் (naangal)"
+        },
+        {
+          "native": "நாம",
+          "roman": "naama",
+          "english": "we (including the listener)",
+          "note": "Written: நாம் (naam)"
+        },
+        {
+          "native": "நாம படிப்போம்",
+          "roman": "naama padippom",
+          "english": "let's study (you and I together)"
+        },
+        {
+          "native": "நாங்க படிக்கிறோம்",
+          "roman": "naanga padikkirom",
+          "english": "we are studying (listener not included)"
+        },
+        {
+          "native": "நண்பர்கள்",
+          "roman": "nanbargal",
+          "english": "friends"
+        },
+        {
+          "native": "நீ",
+          "roman": "nee",
+          "english": "you (informal: younger / close)"
+        },
+        {
+          "native": "நீங்க",
+          "roman": "neenga",
+          "english": "you (respectful / formal)",
+          "note": "Written: நீங்கள் (neengal)"
+        },
+        {
+          "native": "நீ படி",
+          "roman": "nee padi",
+          "english": "(you) read! — informal"
+        },
+        {
+          "native": "நீங்க படிங்க",
+          "roman": "neenga padinga",
+          "english": "please read — respectful; -ங்க (-nga) is added to the verb too"
+        },
+        {
+          "native": "ஒரு",
+          "roman": "oru",
+          "english": "a / an"
+        },
+        {
+          "native": "மாணவி",
+          "roman": "maanavi",
+          "english": "student (female)"
+        },
+        {
+          "native": "இவன்",
+          "roman": "ivan",
+          "english": "he (informal, near)"
+        },
+        {
+          "native": "அவன்",
+          "roman": "avan",
+          "english": "he (informal, far)"
+        },
+        {
+          "native": "இவர்",
+          "roman": "ivar",
+          "english": "he (respectful, near)"
+        },
+        {
+          "native": "அவர்",
+          "roman": "avar",
+          "english": "he (respectful, far)"
+        },
+        {
+          "native": "இவள்",
+          "roman": "ival",
+          "english": "she (informal, near)"
+        },
+        {
+          "native": "அவள்",
+          "roman": "aval",
+          "english": "she (informal, far)"
+        },
+        {
+          "native": "இவங்க",
+          "roman": "ivanga",
+          "english": "she (respectful, near) / they (near)",
+          "note": "Can also be used for a respected man"
+        },
+        {
+          "native": "அவங்க",
+          "roman": "avanga",
+          "english": "she (respectful, far) / they (far)"
+        },
+        {
+          "native": "நாய்",
+          "roman": "naai",
+          "english": "dog"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "title": "Pronouns with feeling (non-motion) verbs: enakku…",
+      "startSec": 932,
+      "recap": [
+        "Non-motion verbs express feelings or states, not actions: like, know, need.",
+        "With them the pronoun takes -க்கு / -உக்கு (-kku / -ukku): நான் → எனக்கு (naan → enakku).",
+        "எனக்கு இட்லி பிடிக்கும் (enakku idli pidikkum) = I like idli — never நான் இட்லி பிடிக்கும்.",
+        "We: நாங்க → எங்களுக்கு (engalukku), நாம → நமக்கு (namakku): நமக்கு Tamil பிடிக்கும் = We (you and I) like Tamil.",
+        "You: நீ → உனக்கு (unakku), நீங்க → உங்களுக்கு (ungalukku).",
+        "He: இவனுக்கு / அவனுக்கு (ivanukku / avanukku) informal; இவருக்கு / அவருக்கு (ivarukku / avarukku) respectful.",
+        "She: இவளுக்கு / அவளுக்கு (ivalukku / avalukku) informal; இவங்களுக்கு / அவங்களுக்கு (ivangalukku / avangalukku) respectful — same for \"they\".",
+        "It: இது → இதுக்கு (idhukku), அது → அதுக்கு (adhukku)."
+      ],
+      "vocab": [
+        {
+          "native": "எனக்கு",
+          "roman": "enakku",
+          "english": "to me / I (with feeling verbs)"
+        },
+        {
+          "native": "எங்களுக்கு",
+          "roman": "engalukku",
+          "english": "to us / we (listener not included)"
+        },
+        {
+          "native": "நமக்கு",
+          "roman": "namakku",
+          "english": "to us / we (listener included)"
+        },
+        {
+          "native": "உனக்கு",
+          "roman": "unakku",
+          "english": "to you / you (informal)"
+        },
+        {
+          "native": "உங்களுக்கு",
+          "roman": "ungalukku",
+          "english": "to you / you (respectful)"
+        },
+        {
+          "native": "இவனுக்கு",
+          "roman": "ivanukku",
+          "english": "to him / he (informal, near)"
+        },
+        {
+          "native": "அவனுக்கு",
+          "roman": "avanukku",
+          "english": "to him / he (informal, far)"
+        },
+        {
+          "native": "இவருக்கு",
+          "roman": "ivarukku",
+          "english": "to him / he (respectful, near)"
+        },
+        {
+          "native": "அவருக்கு",
+          "roman": "avarukku",
+          "english": "to him / he (respectful, far)"
+        },
+        {
+          "native": "இவளுக்கு",
+          "roman": "ivalukku",
+          "english": "to her / she (informal, near)"
+        },
+        {
+          "native": "அவளுக்கு",
+          "roman": "avalukku",
+          "english": "to her / she (informal, far)"
+        },
+        {
+          "native": "இவங்களுக்கு",
+          "roman": "ivangalukku",
+          "english": "to her / she (respectful, near); to them (near)"
+        },
+        {
+          "native": "அவங்களுக்கு",
+          "roman": "avangalukku",
+          "english": "to her / she (respectful, far); to them (far)"
+        },
+        {
+          "native": "இதுக்கு",
+          "roman": "idhukku",
+          "english": "to it / it (near)"
+        },
+        {
+          "native": "அதுக்கு",
+          "roman": "adhukku",
+          "english": "to it / it (far)"
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "title": "Possessive adjectives: en, ennoda…",
+      "startSec": 1215,
+      "recap": [
+        "My = என் (en) or என்னோட (ennoda): இது என் பேனா / இது என்னோட பேனா = This is my pen.",
+        "The -ஓட (-oda) ending marks possession; the short and -oda forms can be used interchangeably.",
+        "Our (listener not included) = எங்க / எங்களோட (enga / engaloda): இது எங்க வீடு = This is our house.",
+        "Our (listener included) = நம்ம / நம்மோட (namma / nammoda): நம்ம class = our class.",
+        "Your: உன் / உன்னோட (un / unnoda) informal; உங்க / உங்களோட (unga / ungaloda) respectful: அது உன் வீடு = That is your house.",
+        "His: இவனோட / அவனோட (ivanoda / avanoda) informal; இவரோட / அவரோட (ivaroda / avaroda) respectful.",
+        "Her: இவளோட / அவளோட (ivaloda / avaloda) informal; இவங்களோட / அவங்களோட (ivangaloda / avangaloda) respectful — \"their\" is the same.",
+        "Its = இதோட / அதோட (idhoda / adhoda): இது இதோட வீடு = This is its house."
+      ],
+      "vocab": [
+        {
+          "native": "என்",
+          "roman": "en",
+          "english": "my"
+        },
+        {
+          "native": "என்னோட",
+          "roman": "ennoda",
+          "english": "my"
+        },
+        {
+          "native": "எங்க",
+          "roman": "enga",
+          "english": "our (listener not included)"
+        },
+        {
+          "native": "எங்களோட",
+          "roman": "engaloda",
+          "english": "our (listener not included)"
+        },
+        {
+          "native": "நம்ம",
+          "roman": "namma",
+          "english": "our (listener included)"
+        },
+        {
+          "native": "நம்மோட",
+          "roman": "nammoda",
+          "english": "our (listener included)"
+        },
+        {
+          "native": "உன்",
+          "roman": "un",
+          "english": "your (informal)"
+        },
+        {
+          "native": "உன்னோட",
+          "roman": "unnoda",
+          "english": "your (informal)"
+        },
+        {
+          "native": "உங்க",
+          "roman": "unga",
+          "english": "your (respectful)"
+        },
+        {
+          "native": "உங்களோட",
+          "roman": "ungaloda",
+          "english": "your (respectful)"
+        },
+        {
+          "native": "இவனோட",
+          "roman": "ivanoda",
+          "english": "his (informal, near)"
+        },
+        {
+          "native": "அவனோட",
+          "roman": "avanoda",
+          "english": "his (informal, far)"
+        },
+        {
+          "native": "இவரோட",
+          "roman": "ivaroda",
+          "english": "his (respectful, near)"
+        },
+        {
+          "native": "அவரோட",
+          "roman": "avaroda",
+          "english": "his (respectful, far)"
+        },
+        {
+          "native": "இவளோட",
+          "roman": "ivaloda",
+          "english": "her (informal, near)"
+        },
+        {
+          "native": "அவளோட",
+          "roman": "avaloda",
+          "english": "her (informal, far)"
+        },
+        {
+          "native": "இவங்களோட",
+          "roman": "ivangaloda",
+          "english": "her (respectful, near) / their (near)"
+        },
+        {
+          "native": "அவங்களோட",
+          "roman": "avangaloda",
+          "english": "her (respectful, far) / their (far)"
+        },
+        {
+          "native": "இதோட",
+          "roman": "idhoda",
+          "english": "its (near)"
+        },
+        {
+          "native": "அதோட",
+          "roman": "adhoda",
+          "english": "its (far)"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "title": "The case marker -kku: to, for, at",
+      "startSec": 1607,
+      "recap": [
+        "The -க்கு / -உக்கு (-kku / -ukku) seen in எனக்கு is a case marker added to nouns and pronouns.",
+        "It usually means \"to\" or \"for\", and sometimes \"at\".",
+        "To someone: அவனுக்கு குடு (avanukku kudu) = give it to him.",
+        "For feelings: எனக்கு பிடிக்கும் (enakku pidikkum) = I like (it is liked to me).",
+        "Time: அஞ்சு மணிக்கு (anju manikku) = at five o'clock.",
+        "Place: வீட்டுக்கு போ (veettukku po) = go home (to the house)."
+      ],
+      "vocab": [
+        {
+          "native": "குடு",
+          "roman": "kudu",
+          "english": "give"
+        },
+        {
+          "native": "அவனுக்கு குடு",
+          "roman": "avanukku kudu",
+          "english": "give (it) to him"
+        },
+        {
+          "native": "அஞ்சு மணிக்கு",
+          "roman": "anju manikku",
+          "english": "at five o'clock"
+        },
+        {
+          "native": "போ",
+          "roman": "po",
+          "english": "go"
+        },
+        {
+          "native": "வீட்டுக்கு போ",
+          "roman": "veettukku po",
+          "english": "go home / go to the house",
+          "note": "வீடு + -க்கு → வீட்டுக்கு (veedu → veettukku)"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Who and what; dropping the subject",
+      "startSec": 1680,
+      "recap": [
+        "இது என் பேனா (idhu en pena) = This is my pen; அது என் பேனா (adhu en pena) = That is my pen.",
+        "யாரு (yaaru) = who; என்ன (enna) = what.",
+        "நான் புத்தகம் படிக்கிறேன் (naan puththagam padikkiren) = I am reading a book — verb last.",
+        "அவன் சாப்பாடு சாப்பிடுகிறான் (avan saappaadu saappidugiraan) = He is eating food; சாப்பாடு (saappaadu) = food.",
+        "The subject can be dropped: the ending of படிக்கிறேன் (-en) already shows \"I\", so படிக்கிறேன் alone = I am reading."
+      ],
+      "vocab": [
+        {
+          "native": "யாரு",
+          "roman": "yaaru",
+          "english": "who",
+          "note": "Written: யார் (yaar)"
+        },
+        {
+          "native": "நான் புத்தகம் படிக்கிறேன்",
+          "roman": "naan puththagam padikkiren",
+          "english": "I am reading a book"
+        },
+        {
+          "native": "படிக்கிறேன்",
+          "roman": "padikkiren",
+          "english": "I am reading / I read"
+        },
+        {
+          "native": "சாப்பாடு",
+          "roman": "saappaadu",
+          "english": "food / a meal"
+        },
+        {
+          "native": "அவன் சாப்பாடு சாப்பிடுகிறான்",
+          "roman": "avan saappaadu saappidugiraan",
+          "english": "he is eating food"
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "Practice: fill in the blanks",
+      "startSec": 1770,
+      "recap": [
+        "___ அருண் → இவர் அருண் (ivar Arun): Arun is male, so not இவள்.",
+        "___ friends → நாங்க friends (naanga friends): \"friends\" is plural, so not நான்.",
+        "இவள் student, not இது student: இது / அது are for objects and animals.",
+        "___ இட்லி பிடிக்கும் → எனக்கு இட்லி பிடிக்கும்: பிடிக்கும் is a non-motion verb.",
+        "அம்மாவுக்கு ___ பிடிக்கும் → அம்மாவுக்கு தோசை பிடிக்கும் (ammavukku dosai pidikkum) = Amma likes dosa."
+      ],
+      "vocab": [
+        {
+          "native": "அம்மாவுக்கு",
+          "roman": "ammavukku",
+          "english": "to Amma / Amma (with feeling verbs)"
+        },
+        {
+          "native": "தோசை",
+          "roman": "dosai",
+          "english": "dosa (South Indian pancake)"
+        },
+        {
+          "native": "அம்மாவுக்கு தோசை பிடிக்கும்",
+          "roman": "ammavukku dosai pidikkum",
+          "english": "Amma likes dosa"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ta-l01-q001",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "What does this greeting mean?",
+      "promptNative": "வணக்கம்",
+      "promptRoman": "vanakkam",
+      "options": [
+        {
+          "text": "Hello / greetings"
+        },
+        {
+          "text": "Thank you"
+        },
+        {
+          "text": "Sorry"
+        },
+        {
+          "text": "See you tomorrow"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "வணக்கம் (vanakkam) = hello / greetings",
+        "why": "The teacher opens the class with it; nandri is the \"thank you\" at the end.",
+        "remember": "Vanakkam to begin, nandri to finish."
+      }
+    },
+    {
+      "id": "ta-l01-q002",
+      "sectionId": "s1",
+      "type": "meaning",
+      "prompt": "What does the teacher say at the very end of the class?",
+      "promptNative": "நன்றி",
+      "promptRoman": "nandri",
+      "options": [
+        {
+          "text": "Hello"
+        },
+        {
+          "text": "Thank you"
+        },
+        {
+          "text": "Please sit down"
+        },
+        {
+          "text": "Good morning"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நன்றி (nandri) = thank you",
+        "why": "She signs off with \"nandri, vanakkam\" — thanks, then goodbye greeting.",
+        "remember": "Nandri = thanks."
+      }
+    },
+    {
+      "id": "ta-l01-q003",
+      "sectionId": "s1",
+      "type": "usage",
+      "prompt": "Which kind of Tamil does this course teach?",
+      "options": [
+        {
+          "text": "Formal written (literary) Tamil"
+        },
+        {
+          "text": "Classical poetry Tamil"
+        },
+        {
+          "text": "Newsreader Tamil only"
+        },
+        {
+          "text": "Spoken Tamil as used in Tamil Nadu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "Spoken (colloquial) Tamil, as people speak in Tamil Nadu",
+        "why": "The teacher says spoken Tamil differs from written Tamil and is the easier version.",
+        "remember": "Learn to speak first; written forms appear only as notes."
+      }
+    },
+    {
+      "id": "ta-l01-q004",
+      "sectionId": "s1",
+      "type": "usage",
+      "prompt": "At beginner level, what does the teacher suggest for nouns you don't know yet?",
+      "options": [
+        {
+          "text": "Skip the sentence entirely"
+        },
+        {
+          "text": "Always use the formal written noun"
+        },
+        {
+          "text": "Use the English word for now and swap in Tamil later"
+        },
+        {
+          "text": "Put the noun after the verb"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "Use English nouns to start (e.g. \"naanga friends\")",
+        "why": "Spoken Tamil in Tamil Nadu already mixes in many English words.",
+        "remember": "English noun now, Tamil noun later."
+      }
+    },
+    {
+      "id": "ta-l01-q005",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "What is the Tamil word for \"mother\"?",
+      "options": [
+        {
+          "text": "பேனா",
+          "roman": "pena"
+        },
+        {
+          "text": "அம்மா",
+          "roman": "amma"
+        },
+        {
+          "text": "வீடு",
+          "roman": "veedu"
+        },
+        {
+          "text": "இட்லி",
+          "roman": "idli"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அம்மா (amma) = mother",
+        "why": "It is the second noun taught; pena is pen, veedu is house.",
+        "remember": "Amma = mother, the same in many Indian languages."
+      }
+    },
+    {
+      "id": "ta-l01-q006",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "பேனா",
+      "promptRoman": "pena",
+      "options": [
+        {
+          "text": "Pen"
+        },
+        {
+          "text": "Book"
+        },
+        {
+          "text": "House"
+        },
+        {
+          "text": "Mother"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "பேனா (pena) = pen",
+        "why": "It is the third noun in the list; book is puththagam.",
+        "remember": "Pena sounds like \"pen-a\"."
+      }
+    },
+    {
+      "id": "ta-l01-q007",
+      "sectionId": "s2",
+      "type": "vocab",
+      "prompt": "How do you say \"book\" in Tamil?",
+      "options": [
+        {
+          "text": "பேனா",
+          "roman": "pena"
+        },
+        {
+          "text": "வீடு",
+          "roman": "veedu"
+        },
+        {
+          "text": "புத்தகம்",
+          "roman": "puththagam"
+        },
+        {
+          "text": "இட்லி",
+          "roman": "idli"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "புத்தகம் (puththagam) = book",
+        "why": "Pena is the pen you write with; puththagam is what you read.",
+        "remember": "Puththagam — a long word for a thick book."
+      }
+    },
+    {
+      "id": "ta-l01-q008",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "வீடு",
+      "promptRoman": "veedu",
+      "options": [
+        {
+          "text": "Book"
+        },
+        {
+          "text": "Pen"
+        },
+        {
+          "text": "Breakfast"
+        },
+        {
+          "text": "House"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "வீடு (veedu) = house",
+        "why": "It is the last of the six nouns.",
+        "remember": "Veedu = home sweet home."
+      }
+    },
+    {
+      "id": "ta-l01-q009",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "What is இட்லி (idli)?",
+      "options": [
+        {
+          "text": "A popular South Indian breakfast item"
+        },
+        {
+          "text": "A kind of pen"
+        },
+        {
+          "text": "A Tamil book"
+        },
+        {
+          "text": "A person's name"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இட்லி (idli) = South Indian breakfast item (steamed rice cake)",
+        "why": "The teacher calls it a popular South Indian breakfast item and uses it in every \"like\" sentence.",
+        "remember": "Idli is the star of \"enakku idli pidikkum\"."
+      }
+    },
+    {
+      "id": "ta-l01-q010",
+      "sectionId": "s2",
+      "type": "meaning",
+      "prompt": "In this lesson, what is அருண் (Arun)?",
+      "options": [
+        {
+          "text": "Mother"
+        },
+        {
+          "text": "A person's name"
+        },
+        {
+          "text": "A house"
+        },
+        {
+          "text": "A book"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அருண் (Arun) = a person's name",
+        "why": "It is the first noun, used in sentences like \"naan Arun\" / \"ivar Arun\".",
+        "remember": "Arun = our example man."
+      }
+    },
+    {
+      "id": "ta-l01-q011",
+      "sectionId": "s2",
+      "type": "reading",
+      "prompt": "How is this word read?",
+      "promptNative": "புத்தகம்",
+      "promptRoman": "puththagam",
+      "options": [
+        {
+          "text": "pena"
+        },
+        {
+          "text": "veedu"
+        },
+        {
+          "text": "idli"
+        },
+        {
+          "text": "puththagam"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "புத்தகம் = puththagam (book)",
+        "why": "The long word with the doubled த்த (ththa) is puththagam.",
+        "remember": "Puththagam: pu-ththa-gam."
+      }
+    },
+    {
+      "id": "ta-l01-q012",
+      "sectionId": "s2",
+      "type": "usage",
+      "prompt": "Which of these is something you read?",
+      "options": [
+        {
+          "text": "இட்லி",
+          "roman": "idli"
+        },
+        {
+          "text": "அம்மா",
+          "roman": "amma"
+        },
+        {
+          "text": "புத்தகம்",
+          "roman": "puththagam"
+        },
+        {
+          "text": "வீடு",
+          "roman": "veedu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "புத்தகம் (puththagam) = book",
+        "why": "Idli is food, amma is mother, veedu is a house.",
+        "remember": "You read a puththagam, you eat an idli."
+      }
+    },
+    {
+      "id": "ta-l01-q013",
+      "sectionId": "s3",
+      "type": "vocab",
+      "prompt": "How do you say \"what\" in Tamil?",
+      "options": [
+        {
+          "text": "இது",
+          "roman": "idhu"
+        },
+        {
+          "text": "அது",
+          "roman": "adhu"
+        },
+        {
+          "text": "யாரு",
+          "roman": "yaaru"
+        },
+        {
+          "text": "என்ன",
+          "roman": "enna"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "என்ன (enna) = what",
+        "why": "Idhu = this, adhu = that, yaaru = who.",
+        "remember": "Enna? = What?"
+      }
+    },
+    {
+      "id": "ta-l01-q014",
+      "sectionId": "s3",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "இது",
+      "promptRoman": "idhu",
+      "options": [
+        {
+          "text": "this"
+        },
+        {
+          "text": "that"
+        },
+        {
+          "text": "what"
+        },
+        {
+          "text": "who"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இது (idhu) = this",
+        "why": "The opening இ (i) sound means near you.",
+        "remember": "i = in reach: idhu."
+      }
+    },
+    {
+      "id": "ta-l01-q015",
+      "sectionId": "s3",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "அது",
+      "promptRoman": "adhu",
+      "options": [
+        {
+          "text": "this"
+        },
+        {
+          "text": "what"
+        },
+        {
+          "text": "that"
+        },
+        {
+          "text": "who"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அது (adhu) = that",
+        "why": "The opening அ (a) sound means away from you.",
+        "remember": "a = away: adhu."
+      }
+    },
+    {
+      "id": "ta-l01-q016",
+      "sectionId": "s3",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "என்ன class?",
+      "promptRoman": "enna class?",
+      "options": [
+        {
+          "text": "This class."
+        },
+        {
+          "text": "What class?"
+        },
+        {
+          "text": "That class."
+        },
+        {
+          "text": "Whose class?"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "என்ன class? = What class?",
+        "why": "Enna = what; there is no separate word for \"is\".",
+        "remember": "Enna + noun? = What + noun?"
+      }
+    },
+    {
+      "id": "ta-l01-q017",
+      "sectionId": "s3",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"This is a Tamil class.\"",
+      "options": [
+        {
+          "text": "அது Tamil class",
+          "roman": "adhu Tamil class"
+        },
+        {
+          "text": "என்ன Tamil class?",
+          "roman": "enna Tamil class?"
+        },
+        {
+          "text": "இது Tamil class",
+          "roman": "idhu Tamil class"
+        },
+        {
+          "text": "இது English class",
+          "roman": "idhu English class"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இது Tamil class (idhu Tamil class)",
+        "why": "Idhu = this (near); no \"is\" needed in Tamil.",
+        "remember": "Pointing close → idhu."
+      }
+    },
+    {
+      "id": "ta-l01-q018",
+      "sectionId": "s3",
+      "type": "grammar",
+      "prompt": "In இது and அது, what does the opening இ (i) sound signal?",
+      "options": [
+        {
+          "text": "The thing is near you"
+        },
+        {
+          "text": "The thing is far away"
+        },
+        {
+          "text": "The thing is plural"
+        },
+        {
+          "text": "The sentence is a question"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இ (i) = near; அ (a) = far",
+        "why": "The same i-/a- pair returns in ivan/avan, ival/aval, ivar/avar.",
+        "remember": "i = in here, a = away."
+      }
+    },
+    {
+      "id": "ta-l01-q019",
+      "sectionId": "s3",
+      "type": "fill-blank",
+      "prompt": "You point to a classroom far away. Complete: \"___ English class\" (That is an English class).",
+      "options": [
+        {
+          "text": "இது",
+          "roman": "idhu"
+        },
+        {
+          "text": "என்ன",
+          "roman": "enna"
+        },
+        {
+          "text": "நான்",
+          "roman": "naan"
+        },
+        {
+          "text": "அது",
+          "roman": "adhu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அது English class (adhu English class)",
+        "why": "Far away → அ (a) form adhu; idhu would mean \"this\".",
+        "remember": "Far finger-point = adhu."
+      }
+    },
+    {
+      "id": "ta-l01-q020",
+      "sectionId": "s4",
+      "type": "vocab",
+      "prompt": "Which verb means \"read\"?",
+      "options": [
+        {
+          "text": "இரு",
+          "roman": "iru"
+        },
+        {
+          "text": "படி",
+          "roman": "padi"
+        },
+        {
+          "text": "பிடிக்கும்",
+          "roman": "pidikkum"
+        },
+        {
+          "text": "சாப்பிடு",
+          "roman": "saappidu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "படி (padi) = read",
+        "why": "Iru = to be, pidikkum = like, saappidu = eat.",
+        "remember": "Padi = read — \"padi, padi!\" says every Tamil parent."
+      }
+    },
+    {
+      "id": "ta-l01-q021",
+      "sectionId": "s4",
+      "type": "meaning",
+      "prompt": "What does this verb mean?",
+      "promptNative": "இரு",
+      "promptRoman": "iru",
+      "options": [
+        {
+          "text": "to read"
+        },
+        {
+          "text": "to like"
+        },
+        {
+          "text": "to eat"
+        },
+        {
+          "text": "to be"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இரு (iru) = to be",
+        "why": "It is the third verb taught, after padi and pidikkum.",
+        "remember": "Iru = be (here, exist)."
+      }
+    },
+    {
+      "id": "ta-l01-q022",
+      "sectionId": "s4",
+      "type": "meaning",
+      "prompt": "What does this verb mean?",
+      "promptNative": "பிடிக்கும்",
+      "promptRoman": "pidikkum",
+      "options": [
+        {
+          "text": "read"
+        },
+        {
+          "text": "be"
+        },
+        {
+          "text": "like (is liked)"
+        },
+        {
+          "text": "eat"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "பிடிக்கும் (pidikkum) = like",
+        "why": "It is a feeling verb: enakku idli pidikkum = I like idli.",
+        "remember": "Pidikkum = like."
+      }
+    },
+    {
+      "id": "ta-l01-q023",
+      "sectionId": "s4",
+      "type": "usage",
+      "prompt": "How does the teacher say பிடிக்கும் is usually pronounced in everyday speech?",
+      "options": [
+        {
+          "text": "புடிக்கும்",
+          "roman": "pudikkum"
+        },
+        {
+          "text": "படிக்கும்",
+          "roman": "padikkum"
+        },
+        {
+          "text": "பிடிக்கிறேன்",
+          "roman": "pidikkiren"
+        },
+        {
+          "text": "புடிங்க",
+          "roman": "pudinga"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "புடிக்கும் (pudikkum)",
+        "why": "Colloquially the first vowel becomes u; padikkum would be about reading.",
+        "remember": "Written pi-, spoken pu-: pudikkum."
+      }
+    },
+    {
+      "id": "ta-l01-q024",
+      "sectionId": "s4",
+      "type": "grammar",
+      "prompt": "Which group lists only the three verbs from this part of the lesson?",
+      "options": [
+        {
+          "text": "enna, idhu, adhu"
+        },
+        {
+          "text": "padi, pidikkum, iru"
+        },
+        {
+          "text": "amma, pena, veedu"
+        },
+        {
+          "text": "naan, nee, avan"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "padi (read), pidikkum (like), iru (to be)",
+        "why": "Enna/idhu/adhu are question and pointing words; amma/pena/veedu are nouns.",
+        "remember": "Read, like, be: padi, pidikkum, iru."
+      }
+    },
+    {
+      "id": "ta-l01-q025",
+      "sectionId": "s5",
+      "type": "grammar",
+      "prompt": "What is the basic word order of a Tamil sentence?",
+      "options": [
+        {
+          "text": "Subject – Verb – Object"
+        },
+        {
+          "text": "Subject – Object – Verb"
+        },
+        {
+          "text": "Verb – Subject – Object"
+        },
+        {
+          "text": "Object – Verb – Subject"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "Subject – Object – Verb (SOV)",
+        "why": "English is SVO; Tamil moves the verb to the end.",
+        "remember": "Tamil saves the verb for last."
+      }
+    },
+    {
+      "id": "ta-l01-q026",
+      "sectionId": "s5",
+      "type": "grammar",
+      "prompt": "Where does the verb go in a Tamil sentence?",
+      "options": [
+        {
+          "text": "At the start"
+        },
+        {
+          "text": "In the middle, like English"
+        },
+        {
+          "text": "At the end"
+        },
+        {
+          "text": "Straight after the subject"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "At the end of the sentence",
+        "why": "The teacher stresses the verb always comes last, unlike English.",
+        "remember": "Verb = full stop of the sentence."
+      }
+    },
+    {
+      "id": "ta-l01-q027",
+      "sectionId": "s5",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"I like idli.\"",
+      "options": [
+        {
+          "text": "நான் இட்லி பிடிக்கும்",
+          "roman": "naan idli pidikkum"
+        },
+        {
+          "text": "எனக்கு பிடிக்கும் இட்லி",
+          "roman": "enakku pidikkum idli"
+        },
+        {
+          "text": "பிடிக்கும் எனக்கு இட்லி",
+          "roman": "pidikkum enakku idli"
+        },
+        {
+          "text": "எனக்கு இட்லி பிடிக்கும்",
+          "roman": "enakku idli pidikkum"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "எனக்கு இட்லி பிடிக்கும் (enakku idli pidikkum)",
+        "why": "Verb last, and a feeling verb takes enakku, not naan.",
+        "remember": "Enakku + thing + pidikkum."
+      }
+    },
+    {
+      "id": "ta-l01-q028",
+      "sectionId": "s5",
+      "type": "meaning",
+      "prompt": "What does this root verb mean?",
+      "promptNative": "சாப்பிடு",
+      "promptRoman": "saappidu",
+      "options": [
+        {
+          "text": "eat"
+        },
+        {
+          "text": "read"
+        },
+        {
+          "text": "like"
+        },
+        {
+          "text": "be"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "சாப்பிடு (saappidu) = eat",
+        "why": "It is the root of saappidugiren (I eat).",
+        "remember": "Saappidu → saappaadu (food): eat the food."
+      }
+    },
+    {
+      "id": "ta-l01-q029",
+      "sectionId": "s5",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "நான் apple சாப்பிடுகிறேன்",
+      "promptRoman": "naan apple saappidugiren",
+      "options": [
+        {
+          "text": "I like apples."
+        },
+        {
+          "text": "You eat an apple."
+        },
+        {
+          "text": "I eat / am eating an apple."
+        },
+        {
+          "text": "I read about apples."
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "I eat (am eating) an apple.",
+        "why": "Naan = I, saappidugiren = I eat; the verb sits at the end.",
+        "remember": "Naan … saappidugiren = I … eat."
+      }
+    },
+    {
+      "id": "ta-l01-q030",
+      "sectionId": "s5",
+      "type": "fill-blank",
+      "prompt": "Complete \"I eat an apple\":",
+      "promptNative": "நான் apple ___",
+      "promptRoman": "naan apple ___",
+      "options": [
+        {
+          "text": "சாப்பிடு",
+          "roman": "saappidu"
+        },
+        {
+          "text": "சாப்பிடுகிறேன்",
+          "roman": "saappidugiren"
+        },
+        {
+          "text": "பிடிக்கும்",
+          "roman": "pidikkum"
+        },
+        {
+          "text": "படி",
+          "roman": "padi"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நான் apple சாப்பிடுகிறேன்",
+        "why": "The -கிறேன் (-kiren) ending gives \"I eat / am eating\"; bare saappidu is just the root (eat!).",
+        "remember": "Root + -kiren = I am …ing."
+      }
+    },
+    {
+      "id": "ta-l01-q031",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "How do you say \"I\" in Tamil?",
+      "options": [
+        {
+          "text": "நீ",
+          "roman": "nee"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        },
+        {
+          "text": "அவன்",
+          "roman": "avan"
+        },
+        {
+          "text": "நான்",
+          "roman": "naan"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நான் (naan) = I",
+        "why": "Nee = you, naama = we (incl. you), avan = he.",
+        "remember": "Naan = I, the first word of self-introductions."
+      }
+    },
+    {
+      "id": "ta-l01-q032",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"I am Arun.\"",
+      "options": [
+        {
+          "text": "நான் அருண்",
+          "roman": "naan Arun"
+        },
+        {
+          "text": "நீ அருண்",
+          "roman": "nee Arun"
+        },
+        {
+          "text": "எனக்கு அருண்",
+          "roman": "enakku Arun"
+        },
+        {
+          "text": "என் அருண்",
+          "roman": "en Arun"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நான் அருண் (naan Arun)",
+        "why": "Subject + name, no \"am\" needed; enakku is only for feeling verbs.",
+        "remember": "Naan + name = introduce yourself."
+      }
+    },
+    {
+      "id": "ta-l01-q033",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "Which word for \"we\" includes the listener (you and me)?",
+      "options": [
+        {
+          "text": "நாங்க",
+          "roman": "naanga"
+        },
+        {
+          "text": "நீங்க",
+          "roman": "neenga"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        },
+        {
+          "text": "அவங்க",
+          "roman": "avanga"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நாம (naama) = we, including the listener",
+        "why": "Naanga leaves the listener out.",
+        "remember": "naaMa = Me And you."
+      }
+    },
+    {
+      "id": "ta-l01-q034",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "Which word for \"we\" leaves the listener out?",
+      "options": [
+        {
+          "text": "நாங்க",
+          "roman": "naanga"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        },
+        {
+          "text": "நீங்க",
+          "roman": "neenga"
+        },
+        {
+          "text": "இவங்க",
+          "roman": "ivanga"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நாங்க (naanga) = we, not including the listener",
+        "why": "Naama would pull the listener into the group.",
+        "remember": "Naanga = \"my group, not you\"."
+      }
+    },
+    {
+      "id": "ta-l01-q035",
+      "sectionId": "s6",
+      "type": "translate-to-english",
+      "prompt": "What does the teacher mean by this?",
+      "promptNative": "நாம படிப்போம்",
+      "promptRoman": "naama padippom",
+      "options": [
+        {
+          "text": "We (not you) are studying."
+        },
+        {
+          "text": "Let's study together (you and I)."
+        },
+        {
+          "text": "You all, study!"
+        },
+        {
+          "text": "They are studying."
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நாம படிப்போம் = let's study together",
+        "why": "Naama includes the listener, so the teacher and student study together.",
+        "remember": "Naama = you + me."
+      }
+    },
+    {
+      "id": "ta-l01-q036",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this sentence mean?",
+      "promptNative": "நாங்க படிக்கிறோம்",
+      "promptRoman": "naanga padikkirom",
+      "options": [
+        {
+          "text": "Let's study together."
+        },
+        {
+          "text": "Please study."
+        },
+        {
+          "text": "He is studying."
+        },
+        {
+          "text": "We are studying (the listener isn't part of it)."
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நாங்க படிக்கிறோம் = we are studying (not you)",
+        "why": "Naanga excludes the person you are talking to.",
+        "remember": "Naanga = us, not you."
+      }
+    },
+    {
+      "id": "ta-l01-q037",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "You tell a stranger: \"We are friends.\" (the stranger is not in the group)",
+      "options": [
+        {
+          "text": "நான் நண்பர்கள்",
+          "roman": "naan nanbargal"
+        },
+        {
+          "text": "நாம நண்பர்கள்",
+          "roman": "naama nanbargal"
+        },
+        {
+          "text": "அது நண்பர்கள்",
+          "roman": "adhu nanbargal"
+        },
+        {
+          "text": "நாங்க நண்பர்கள்",
+          "roman": "naanga nanbargal"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நாங்க நண்பர்கள் (naanga nanbargal)",
+        "why": "The listener is outside the group, so naanga, not naama; naan is singular.",
+        "remember": "Stranger listening → naanga."
+      }
+    },
+    {
+      "id": "ta-l01-q038",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "நண்பர்கள்",
+      "promptRoman": "nanbargal",
+      "options": [
+        {
+          "text": "students"
+        },
+        {
+          "text": "friends"
+        },
+        {
+          "text": "mothers"
+        },
+        {
+          "text": "dogs"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நண்பர்கள் (nanbargal) = friends",
+        "why": "The teacher gives it as the Tamil for the English \"friends\".",
+        "remember": "Nanbargal: -gal marks plural, \"friends\"."
+      }
+    },
+    {
+      "id": "ta-l01-q039",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "You are talking to your younger cousin. Which \"you\" fits?",
+      "options": [
+        {
+          "text": "நீ",
+          "roman": "nee"
+        },
+        {
+          "text": "நீங்க",
+          "roman": "neenga"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        },
+        {
+          "text": "அவர்",
+          "roman": "avar"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நீ (nee) = you (informal)",
+        "why": "Nee is for someone younger or close; neenga is the respectful form.",
+        "remember": "Nee for near and dear (and younger)."
+      }
+    },
+    {
+      "id": "ta-l01-q040",
+      "sectionId": "s6",
+      "type": "usage",
+      "prompt": "You are talking to your teacher. Which \"you\" fits?",
+      "options": [
+        {
+          "text": "நீ",
+          "roman": "nee"
+        },
+        {
+          "text": "நாங்க",
+          "roman": "naanga"
+        },
+        {
+          "text": "நீங்க",
+          "roman": "neenga"
+        },
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நீங்க (neenga) = you (respectful)",
+        "why": "Elders and anyone you respect get neenga.",
+        "remember": "Respect adds -nga."
+      }
+    },
+    {
+      "id": "ta-l01-q041",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Ask an elder politely: \"Please read.\"",
+      "options": [
+        {
+          "text": "நீங்க படிங்க",
+          "roman": "neenga padinga"
+        },
+        {
+          "text": "நீ படி",
+          "roman": "nee padi"
+        },
+        {
+          "text": "நீங்க படி",
+          "roman": "neenga padi"
+        },
+        {
+          "text": "நீ படிங்க",
+          "roman": "nee padinga"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நீங்க படிங்க (neenga padinga)",
+        "why": "With neenga the verb also takes -ங்க (-nga); nee padi is the informal pair.",
+        "remember": "Respect on both ends: neenga … padinga."
+      }
+    },
+    {
+      "id": "ta-l01-q042",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "What is the Tamil for the article \"a / an\"?",
+      "options": [
+        {
+          "text": "இது",
+          "roman": "idhu"
+        },
+        {
+          "text": "என்",
+          "roman": "en"
+        },
+        {
+          "text": "ஒரு",
+          "roman": "oru"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "ஒரு (oru) = a / an",
+        "why": "Oru literally means \"one\"; idhu is \"this\".",
+        "remember": "Oru = one = a."
+      }
+    },
+    {
+      "id": "ta-l01-q043",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Translate respectfully: \"You are a student.\"",
+      "options": [
+        {
+          "text": "நீ ஒரு student",
+          "roman": "nee oru student"
+        },
+        {
+          "text": "நீங்க ஒரு student",
+          "roman": "neenga oru student"
+        },
+        {
+          "text": "நான் ஒரு student",
+          "roman": "naan oru student"
+        },
+        {
+          "text": "நீங்க student ஒரு",
+          "roman": "neenga student oru"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "நீங்க ஒரு student (neenga oru student)",
+        "why": "Respectful you = neenga, and oru comes before the noun.",
+        "remember": "Neenga + oru + noun."
+      }
+    },
+    {
+      "id": "ta-l01-q044",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "மாணவி",
+      "promptRoman": "maanavi",
+      "options": [
+        {
+          "text": "friend"
+        },
+        {
+          "text": "mother"
+        },
+        {
+          "text": "dog"
+        },
+        {
+          "text": "student (female)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "மாணவி (maanavi) = (female) student",
+        "why": "The teacher gives it as the Tamil for \"student\": ival oru maanavi.",
+        "remember": "Maanavi = the student in the classroom."
+      }
+    },
+    {
+      "id": "ta-l01-q045",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "In இவன் / அவன் (ivan / avan), what does the final -ன் (-n) sound tell you?",
+      "options": [
+        {
+          "text": "The person is female"
+        },
+        {
+          "text": "The person is respected"
+        },
+        {
+          "text": "It is an object or animal"
+        },
+        {
+          "text": "The person is male (informal)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "Final -ன் (n) = male, informal",
+        "why": "-ள் (l) marks female (ival); -ர் (r) marks respect (ivar).",
+        "remember": "ivaN = maN."
+      }
+    },
+    {
+      "id": "ta-l01-q046",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Arun is standing far away. Say respectfully: \"He is Arun.\"",
+      "options": [
+        {
+          "text": "இவர் அருண்",
+          "roman": "ivar Arun"
+        },
+        {
+          "text": "அவர் அருண்",
+          "roman": "avar Arun"
+        },
+        {
+          "text": "அவன் அருண்",
+          "roman": "avan Arun"
+        },
+        {
+          "text": "அவள் அருண்",
+          "roman": "aval Arun"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அவர் அருண் (avar Arun)",
+        "why": "Far → அ (a-); respectful → -ர் (r); ivar is near, avan is informal.",
+        "remember": "a- far + -r respect = avar."
+      }
+    },
+    {
+      "id": "ta-l01-q047",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "Which word means \"she\" (informal, near you)?",
+      "options": [
+        {
+          "text": "அவள்",
+          "roman": "aval"
+        },
+        {
+          "text": "இவன்",
+          "roman": "ivan"
+        },
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        },
+        {
+          "text": "இவங்க",
+          "roman": "ivanga"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இவள் (ival) = she (informal, near)",
+        "why": "i- = near, -ள் (l) = female; ivanga is the respectful form.",
+        "remember": "ivaL = Lady nearby."
+      }
+    },
+    {
+      "id": "ta-l01-q048",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Informally, about a girl far away: \"She is a student.\"",
+      "options": [
+        {
+          "text": "அவள் ஒரு மாணவி",
+          "roman": "aval oru maanavi"
+        },
+        {
+          "text": "இவள் ஒரு மாணவி",
+          "roman": "ival oru maanavi"
+        },
+        {
+          "text": "அவன் ஒரு மாணவி",
+          "roman": "avan oru maanavi"
+        },
+        {
+          "text": "அது ஒரு மாணவி",
+          "roman": "adhu oru maanavi"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவள் ஒரு மாணவி (aval oru maanavi)",
+        "why": "Far → aval; avan is male; adhu is for things and animals.",
+        "remember": "a- far + -l female = aval."
+      }
+    },
+    {
+      "id": "ta-l01-q049",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "Which word is the respectful \"she\" (near you)?",
+      "options": [
+        {
+          "text": "இவங்க",
+          "roman": "ivanga"
+        },
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        },
+        {
+          "text": "இவன்",
+          "roman": "ivan"
+        },
+        {
+          "text": "இது",
+          "roman": "idhu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இவங்க (ivanga) = she (respectful, near)",
+        "why": "Ival is the informal she; ivanga adds respect.",
+        "remember": "Respect → -nga again: ivanga."
+      }
+    },
+    {
+      "id": "ta-l01-q050",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "A group of people far away: \"They are friends.\"",
+      "options": [
+        {
+          "text": "இவங்க நண்பர்கள்",
+          "roman": "ivanga nanbargal"
+        },
+        {
+          "text": "அவன் நண்பர்கள்",
+          "roman": "avan nanbargal"
+        },
+        {
+          "text": "அது நண்பர்கள்",
+          "roman": "adhu nanbargal"
+        },
+        {
+          "text": "அவங்க நண்பர்கள்",
+          "roman": "avanga nanbargal"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அவங்க நண்பர்கள் (avanga nanbargal)",
+        "why": "\"They\" uses the same word as respectful she; far → avanga, near → ivanga.",
+        "remember": "They = avanga / ivanga."
+      }
+    },
+    {
+      "id": "ta-l01-q051",
+      "sectionId": "s6",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இது ஒரு பேனா",
+      "promptRoman": "idhu oru pena",
+      "options": [
+        {
+          "text": "That is a pen."
+        },
+        {
+          "text": "This is my pen."
+        },
+        {
+          "text": "This is a pen."
+        },
+        {
+          "text": "Is this a pen?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இது ஒரு பேனா = This is a pen.",
+        "why": "Idhu = this (near), oru = a, pena = pen.",
+        "remember": "Idhu oru … = This is a …"
+      }
+    },
+    {
+      "id": "ta-l01-q052",
+      "sectionId": "s6",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"That is a dog.\"",
+      "options": [
+        {
+          "text": "இது ஒரு நாய்",
+          "roman": "idhu oru naai"
+        },
+        {
+          "text": "அது ஒரு நாய்",
+          "roman": "adhu oru naai"
+        },
+        {
+          "text": "அவன் ஒரு நாய்",
+          "roman": "avan oru naai"
+        },
+        {
+          "text": "அது ஒரு பேனா",
+          "roman": "adhu oru pena"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அது ஒரு நாய் (adhu oru naai)",
+        "why": "Animals use idhu/adhu; \"that\" → adhu; நாய் (naai) = dog.",
+        "remember": "Adhu oru naai — that is a dog."
+      }
+    },
+    {
+      "id": "ta-l01-q053",
+      "sectionId": "s6",
+      "type": "grammar",
+      "prompt": "Which pronoun pair do you use for objects and animals?",
+      "options": [
+        {
+          "text": "இவன் / அவன்",
+          "roman": "ivan / avan"
+        },
+        {
+          "text": "இது / அது",
+          "roman": "idhu / adhu"
+        },
+        {
+          "text": "இவள் / அவள்",
+          "roman": "ival / aval"
+        },
+        {
+          "text": "இவர் / அவர்",
+          "roman": "ivar / avar"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இது / அது (idhu / adhu) = it",
+        "why": "The others are for people: he (ivan, ivar) and she (ival).",
+        "remember": "Things and pets → idhu / adhu."
+      }
+    },
+    {
+      "id": "ta-l01-q054",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this pronoun mean?",
+      "promptNative": "அவர்",
+      "promptRoman": "avar",
+      "options": [
+        {
+          "text": "he (informal, near)"
+        },
+        {
+          "text": "she (informal, far)"
+        },
+        {
+          "text": "he (respectful, far)"
+        },
+        {
+          "text": "they (near)"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அவர் (avar) = he, respectful, far away",
+        "why": "a- = far, -ர் (r) = respect.",
+        "remember": "avaR = Respect, far away."
+      }
+    },
+    {
+      "id": "ta-l01-q055",
+      "sectionId": "s6",
+      "type": "vocab",
+      "prompt": "Which word means \"he\" (respectful, near you)?",
+      "options": [
+        {
+          "text": "இவர்",
+          "roman": "ivar"
+        },
+        {
+          "text": "அவர்",
+          "roman": "avar"
+        },
+        {
+          "text": "இவன்",
+          "roman": "ivan"
+        },
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இவர் (ivar) = he (respectful, near)",
+        "why": "i- = near; -ர் (r) = respect; ivan is informal.",
+        "remember": "i + r = respected man nearby."
+      }
+    },
+    {
+      "id": "ta-l01-q056",
+      "sectionId": "s6",
+      "type": "meaning",
+      "prompt": "What does this pronoun mean?",
+      "promptNative": "அவன்",
+      "promptRoman": "avan",
+      "options": [
+        {
+          "text": "he (respectful, near)"
+        },
+        {
+          "text": "she (informal, far)"
+        },
+        {
+          "text": "it (far)"
+        },
+        {
+          "text": "he (informal, far)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அவன் (avan) = he, informal, far away",
+        "why": "a- = far, -ன் (n) = male, informal.",
+        "remember": "avaN = a man over there."
+      }
+    },
+    {
+      "id": "ta-l01-q057",
+      "sectionId": "s7",
+      "type": "grammar",
+      "prompt": "What is a \"non-motion\" verb in this lesson?",
+      "options": [
+        {
+          "text": "Any verb of moving, like \"go\""
+        },
+        {
+          "text": "A verb in the past tense"
+        },
+        {
+          "text": "A verb expressing a feeling or state (like, know, need)"
+        },
+        {
+          "text": "A command such as \"read!\""
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "Non-motion verbs express feelings / states, not actions",
+        "why": "The teacher's examples: I like, I know, I need.",
+        "remember": "No action, just a feeling → non-motion."
+      }
+    },
+    {
+      "id": "ta-l01-q058",
+      "sectionId": "s7",
+      "type": "grammar",
+      "prompt": "Before a non-motion verb like பிடிக்கும், நான் (naan) becomes…",
+      "options": [
+        {
+          "text": "எனக்கு",
+          "roman": "enakku"
+        },
+        {
+          "text": "என்",
+          "roman": "en"
+        },
+        {
+          "text": "நான்",
+          "roman": "naan"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நான் → எனக்கு (enakku)",
+        "why": "Feeling verbs need the -க்கு (-kku) form; en means \"my\".",
+        "remember": "Feeling? → enakku."
+      }
+    },
+    {
+      "id": "ta-l01-q059",
+      "sectionId": "s7",
+      "type": "fill-blank",
+      "prompt": "You (informal) like idli. Fill the blank:",
+      "promptNative": "___ இட்லி பிடிக்கும்",
+      "promptRoman": "___ idli pidikkum",
+      "options": [
+        {
+          "text": "நீ",
+          "roman": "nee"
+        },
+        {
+          "text": "உங்களுக்கு",
+          "roman": "ungalukku"
+        },
+        {
+          "text": "எனக்கு",
+          "roman": "enakku"
+        },
+        {
+          "text": "உனக்கு",
+          "roman": "unakku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "உனக்கு இட்லி பிடிக்கும் (unakku idli pidikkum)",
+        "why": "Informal nee becomes unakku; ungalukku is the respectful one.",
+        "remember": "nee → unakku."
+      }
+    },
+    {
+      "id": "ta-l01-q060",
+      "sectionId": "s7",
+      "type": "translate-to-tamil",
+      "prompt": "Translate respectfully: \"You like idli.\"",
+      "options": [
+        {
+          "text": "நீங்க இட்லி பிடிக்கும்",
+          "roman": "neenga idli pidikkum"
+        },
+        {
+          "text": "உங்களுக்கு இட்லி பிடிக்கும்",
+          "roman": "ungalukku idli pidikkum"
+        },
+        {
+          "text": "உனக்கு இட்லி பிடிக்கும்",
+          "roman": "unakku idli pidikkum"
+        },
+        {
+          "text": "உங்க இட்லி பிடிக்கும்",
+          "roman": "unga idli pidikkum"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உங்களுக்கு இட்லி பிடிக்கும்",
+        "why": "Neenga becomes ungalukku with feeling verbs; unga means \"your\".",
+        "remember": "neenga → ungalukku."
+      }
+    },
+    {
+      "id": "ta-l01-q061",
+      "sectionId": "s7",
+      "type": "fill-blank",
+      "prompt": "\"We (you and I) like Tamil.\" Fill the blank:",
+      "promptNative": "___ Tamil பிடிக்கும்",
+      "promptRoman": "___ Tamil pidikkum",
+      "options": [
+        {
+          "text": "எங்களுக்கு",
+          "roman": "engalukku"
+        },
+        {
+          "text": "நாம",
+          "roman": "naama"
+        },
+        {
+          "text": "நமக்கு",
+          "roman": "namakku"
+        },
+        {
+          "text": "உங்களுக்கு",
+          "roman": "ungalukku"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நமக்கு Tamil பிடிக்கும் (namakku Tamil pidikkum)",
+        "why": "Listener included → naama → namakku; engalukku leaves the listener out.",
+        "remember": "naama → namakku."
+      }
+    },
+    {
+      "id": "ta-l01-q062",
+      "sectionId": "s7",
+      "type": "meaning",
+      "prompt": "What does this form mean?",
+      "promptNative": "எங்களுக்கு",
+      "promptRoman": "engalukku",
+      "options": [
+        {
+          "text": "to us / we (listener not included)"
+        },
+        {
+          "text": "to us (including you)"
+        },
+        {
+          "text": "to you all"
+        },
+        {
+          "text": "to them"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "எங்களுக்கு (engalukku) = we (not you), with feeling verbs",
+        "why": "It comes from naanga; naama gives namakku.",
+        "remember": "naanga → engalukku."
+      }
+    },
+    {
+      "id": "ta-l01-q063",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "He (informal, near) + a feeling verb: which form?",
+      "options": [
+        {
+          "text": "இவன்",
+          "roman": "ivan"
+        },
+        {
+          "text": "இவருக்கு",
+          "roman": "ivarukku"
+        },
+        {
+          "text": "இவளுக்கு",
+          "roman": "ivalukku"
+        },
+        {
+          "text": "இவனுக்கு",
+          "roman": "ivanukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இவனுக்கு (ivanukku)",
+        "why": "Ivan + -உக்கு (-ukku); ivarukku is respectful, ivalukku is \"her\".",
+        "remember": "ivan → ivanukku."
+      }
+    },
+    {
+      "id": "ta-l01-q064",
+      "sectionId": "s7",
+      "type": "translate-to-tamil",
+      "prompt": "He (respectful, far away) likes idli.",
+      "options": [
+        {
+          "text": "அவர் இட்லி பிடிக்கும்",
+          "roman": "avar idli pidikkum"
+        },
+        {
+          "text": "அவருக்கு இட்லி பிடிக்கும்",
+          "roman": "avarukku idli pidikkum"
+        },
+        {
+          "text": "அவனுக்கு இட்லி பிடிக்கும்",
+          "roman": "avanukku idli pidikkum"
+        },
+        {
+          "text": "அவளுக்கு இட்லி பிடிக்கும்",
+          "roman": "avalukku idli pidikkum"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அவருக்கு இட்லி பிடிக்கும்",
+        "why": "Avar + -ukku = avarukku; plain avar is wrong before pidikkum.",
+        "remember": "avar → avarukku."
+      }
+    },
+    {
+      "id": "ta-l01-q065",
+      "sectionId": "s7",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இவளுக்கு இட்லி பிடிக்கும்",
+      "promptRoman": "ivalukku idli pidikkum",
+      "options": [
+        {
+          "text": "She is eating idli."
+        },
+        {
+          "text": "He likes idli."
+        },
+        {
+          "text": "She likes idli."
+        },
+        {
+          "text": "Give her the idli."
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இவளுக்கு இட்லி பிடிக்கும் = She (informal, near) likes idli.",
+        "why": "Ival + -ukku = ivalukku; the -l marks \"she\".",
+        "remember": "ival → ivalukku."
+      }
+    },
+    {
+      "id": "ta-l01-q066",
+      "sectionId": "s7",
+      "type": "vocab",
+      "prompt": "Respectful \"she\" (far away) before a feeling verb becomes…",
+      "options": [
+        {
+          "text": "அவங்களுக்கு",
+          "roman": "avangalukku"
+        },
+        {
+          "text": "அவங்க",
+          "roman": "avanga"
+        },
+        {
+          "text": "அவளுக்கு",
+          "roman": "avalukku"
+        },
+        {
+          "text": "அவருக்கு",
+          "roman": "avarukku"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவங்களுக்கு (avangalukku)",
+        "why": "Avanga + -lukku; avalukku is the informal she, avarukku is \"he\".",
+        "remember": "avanga → avangalukku."
+      }
+    },
+    {
+      "id": "ta-l01-q067",
+      "sectionId": "s7",
+      "type": "translate-to-tamil",
+      "prompt": "\"They (near you) like idli.\"",
+      "options": [
+        {
+          "text": "இவங்க இட்லி பிடிக்கும்",
+          "roman": "ivanga idli pidikkum"
+        },
+        {
+          "text": "இவங்களுக்கு இட்லி பிடிக்கும்",
+          "roman": "ivangalukku idli pidikkum"
+        },
+        {
+          "text": "இவனுக்கு இட்லி பிடிக்கும்",
+          "roman": "ivanukku idli pidikkum"
+        },
+        {
+          "text": "இதுக்கு இட்லி பிடிக்கும்",
+          "roman": "idhukku idli pidikkum"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இவங்களுக்கு இட்லி பிடிக்கும்",
+        "why": "\"They\" works like respectful she: ivanga → ivangalukku.",
+        "remember": "They like → ivangalukku / avangalukku."
+      }
+    },
+    {
+      "id": "ta-l01-q068",
+      "sectionId": "s7",
+      "type": "fill-blank",
+      "prompt": "\"It (the dog over there) likes idli.\" Fill the blank:",
+      "promptNative": "___ இட்லி பிடிக்கும்",
+      "promptRoman": "___ idli pidikkum",
+      "options": [
+        {
+          "text": "அது",
+          "roman": "adhu"
+        },
+        {
+          "text": "இதுக்கு",
+          "roman": "idhukku"
+        },
+        {
+          "text": "அவனுக்கு",
+          "roman": "avanukku"
+        },
+        {
+          "text": "அதுக்கு",
+          "roman": "adhukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அதுக்கு இட்லி பிடிக்கும் (adhukku idli pidikkum)",
+        "why": "Far → adhu → adhukku; idhukku is for an animal near you.",
+        "remember": "adhu → adhukku."
+      }
+    },
+    {
+      "id": "ta-l01-q069",
+      "sectionId": "s7",
+      "type": "meaning",
+      "prompt": "What does this form mean?",
+      "promptNative": "இதுக்கு",
+      "promptRoman": "idhukku",
+      "options": [
+        {
+          "text": "to him (near)"
+        },
+        {
+          "text": "to it / it (near) — with a feeling verb"
+        },
+        {
+          "text": "to her (near)"
+        },
+        {
+          "text": "its"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இதுக்கு (idhukku) = to it / it likes (near)",
+        "why": "Idhu + -kku; \"its\" is idhoda.",
+        "remember": "idhu → idhukku."
+      }
+    },
+    {
+      "id": "ta-l01-q070",
+      "sectionId": "s7",
+      "type": "grammar",
+      "prompt": "What ending do pronouns take before a non-motion verb?",
+      "options": [
+        {
+          "text": "-ஓட",
+          "roman": "-oda"
+        },
+        {
+          "text": "-ங்க",
+          "roman": "-nga"
+        },
+        {
+          "text": "-க்கு",
+          "roman": "-kku"
+        },
+        {
+          "text": "-ன்",
+          "roman": "-n"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "-க்கு / -உக்கு (-kku / -ukku)",
+        "why": "-oda marks possession, -nga respect, -n a male.",
+        "remember": "Feeling verbs want -kku."
+      }
+    },
+    {
+      "id": "ta-l01-q071",
+      "sectionId": "s7",
+      "type": "grammar",
+      "prompt": "Which sentence correctly says \"He (informal, far) likes idli\"?",
+      "options": [
+        {
+          "text": "அவனுக்கு இட்லி பிடிக்கும்",
+          "roman": "avanukku idli pidikkum"
+        },
+        {
+          "text": "அவன் இட்லி பிடிக்கும்",
+          "roman": "avan idli pidikkum"
+        },
+        {
+          "text": "அவனோட இட்லி பிடிக்கும்",
+          "roman": "avanoda idli pidikkum"
+        },
+        {
+          "text": "அவன் பிடிக்கும் இட்லி",
+          "roman": "avan pidikkum idli"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவனுக்கு இட்லி பிடிக்கும்",
+        "why": "Feeling verb → -ukku form, and the verb goes last; avanoda means \"his\".",
+        "remember": "avan → avanukku."
+      }
+    },
+    {
+      "id": "ta-l01-q072",
+      "sectionId": "s7",
+      "type": "grammar",
+      "prompt": "With feeling verbs, நீ and நீங்க become…",
+      "options": [
+        {
+          "text": "enakku, engalukku"
+        },
+        {
+          "text": "un, unga"
+        },
+        {
+          "text": "namakku, unakku"
+        },
+        {
+          "text": "unakku, ungalukku"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நீ → உனக்கு (unakku), நீங்க → உங்களுக்கு (ungalukku)",
+        "why": "Enakku/engalukku come from naan/naanga; un/unga mean \"your\".",
+        "remember": "nee/neenga → unakku/ungalukku."
+      }
+    },
+    {
+      "id": "ta-l01-q073",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "How do you say \"my\" (short form)?",
+      "options": [
+        {
+          "text": "எனக்கு",
+          "roman": "enakku"
+        },
+        {
+          "text": "என்",
+          "roman": "en"
+        },
+        {
+          "text": "நான்",
+          "roman": "naan"
+        },
+        {
+          "text": "உன்",
+          "roman": "un"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "என் (en) = my",
+        "why": "Enakku is \"to me\" for feeling verbs; un is \"your\".",
+        "remember": "En = my; ennoda = my too."
+      }
+    },
+    {
+      "id": "ta-l01-q074",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"This is my pen.\"",
+      "options": [
+        {
+          "text": "இது என் பேனா",
+          "roman": "idhu en pena"
+        },
+        {
+          "text": "இது எனக்கு பேனா",
+          "roman": "idhu enakku pena"
+        },
+        {
+          "text": "அது என் பேனா",
+          "roman": "adhu en pena"
+        },
+        {
+          "text": "இது உன் பேனா",
+          "roman": "idhu un pena"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இது என் பேனா (idhu en pena)",
+        "why": "Possession uses en, not enakku; \"this\" → idhu.",
+        "remember": "Idhu en … = this is my …"
+      }
+    },
+    {
+      "id": "ta-l01-q075",
+      "sectionId": "s8",
+      "type": "grammar",
+      "prompt": "What does the -ஓட (-oda) ending in என்னோட (ennoda) mark?",
+      "options": [
+        {
+          "text": "A question"
+        },
+        {
+          "text": "Respect"
+        },
+        {
+          "text": "Plural"
+        },
+        {
+          "text": "Possession (\"my\", \"of me\")"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "-ஓட (-oda) marks a possessive",
+        "why": "The teacher: \"oda denotes it's a possessive adjective — something you possess\".",
+        "remember": "-oda = owned."
+      }
+    },
+    {
+      "id": "ta-l01-q076",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "\"Our\" when the listener is NOT included (short form):",
+      "options": [
+        {
+          "text": "நம்ம",
+          "roman": "namma"
+        },
+        {
+          "text": "உங்க",
+          "roman": "unga"
+        },
+        {
+          "text": "எங்க",
+          "roman": "enga"
+        },
+        {
+          "text": "எங்களுக்கு",
+          "roman": "engalukku"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "எங்க (enga) = our (not yours)",
+        "why": "It comes from naanga; namma includes the listener.",
+        "remember": "naanga → enga / engaloda."
+      }
+    },
+    {
+      "id": "ta-l01-q077",
+      "sectionId": "s8",
+      "type": "usage",
+      "prompt": "Talking to a classmate about the class you share: \"our class\"",
+      "options": [
+        {
+          "text": "எங்க class",
+          "roman": "enga class"
+        },
+        {
+          "text": "உங்க class",
+          "roman": "unga class"
+        },
+        {
+          "text": "நம்ம class",
+          "roman": "namma class"
+        },
+        {
+          "text": "என் class",
+          "roman": "en class"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "நம்ம class (namma class)",
+        "why": "The listener is in the class too, so the inclusive namma.",
+        "remember": "Shared with the listener → namma."
+      }
+    },
+    {
+      "id": "ta-l01-q078",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "நம்மோட",
+      "promptRoman": "nammoda",
+      "options": [
+        {
+          "text": "our (not including you)"
+        },
+        {
+          "text": "your (respectful)"
+        },
+        {
+          "text": "their"
+        },
+        {
+          "text": "our (including you)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "நம்மோட (nammoda) = our, listener included",
+        "why": "From naama; engaloda would leave the listener out.",
+        "remember": "naama → namma / nammoda."
+      }
+    },
+    {
+      "id": "ta-l01-q079",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "Informally: \"That is your house.\"",
+      "options": [
+        {
+          "text": "அது உன் வீடு",
+          "roman": "adhu un veedu"
+        },
+        {
+          "text": "அது என் வீடு",
+          "roman": "adhu en veedu"
+        },
+        {
+          "text": "இது உன் வீடு",
+          "roman": "idhu un veedu"
+        },
+        {
+          "text": "அது உங்க வீடு",
+          "roman": "adhu unga veedu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அது உன் வீடு (adhu un veedu)",
+        "why": "Informal your = un; unga is respectful; \"that\" → adhu.",
+        "remember": "nee → un / unnoda."
+      }
+    },
+    {
+      "id": "ta-l01-q080",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "Which word is the long form of \"your\" (respectful)?",
+      "options": [
+        {
+          "text": "உன்னோட",
+          "roman": "unnoda"
+        },
+        {
+          "text": "உங்களோட",
+          "roman": "ungaloda"
+        },
+        {
+          "text": "எங்களோட",
+          "roman": "engaloda"
+        },
+        {
+          "text": "உங்களுக்கு",
+          "roman": "ungalukku"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உங்களோட (ungaloda) = your (respectful)",
+        "why": "Unnoda is informal; ungalukku is \"to you\" for feeling verbs.",
+        "remember": "neenga → unga / ungaloda."
+      }
+    },
+    {
+      "id": "ta-l01-q081",
+      "sectionId": "s8",
+      "type": "fill-blank",
+      "prompt": "\"This is your house\" (respectful, short form). Fill the blank:",
+      "promptNative": "இது ___ வீடு",
+      "promptRoman": "idhu ___ veedu",
+      "options": [
+        {
+          "text": "உன்",
+          "roman": "un"
+        },
+        {
+          "text": "எங்க",
+          "roman": "enga"
+        },
+        {
+          "text": "உங்களுக்கு",
+          "roman": "ungalukku"
+        },
+        {
+          "text": "உங்க",
+          "roman": "unga"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இது உங்க வீடு (idhu unga veedu)",
+        "why": "Respectful your = unga (or ungaloda); un is informal.",
+        "remember": "Respect → unga."
+      }
+    },
+    {
+      "id": "ta-l01-q082",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "உன்னோட",
+      "promptRoman": "unnoda",
+      "options": [
+        {
+          "text": "my"
+        },
+        {
+          "text": "your (informal)"
+        },
+        {
+          "text": "your (respectful)"
+        },
+        {
+          "text": "his"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "உன்னோட (unnoda) = your (informal)",
+        "why": "Un + -oda; ennoda is \"my\", ungaloda is respectful.",
+        "remember": "un-noda = yours (to a friend)."
+      }
+    },
+    {
+      "id": "ta-l01-q083",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "\"His\" (informal, near you):",
+      "options": [
+        {
+          "text": "இவனுக்கு",
+          "roman": "ivanukku"
+        },
+        {
+          "text": "இவரோட",
+          "roman": "ivaroda"
+        },
+        {
+          "text": "இவனோட",
+          "roman": "ivanoda"
+        },
+        {
+          "text": "இவளோட",
+          "roman": "ivaloda"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இவனோட (ivanoda) = his (informal, near)",
+        "why": "Ivan + -oda; ivanukku is \"to him\", ivaroda is respectful.",
+        "remember": "ivan + oda = his."
+      }
+    },
+    {
+      "id": "ta-l01-q084",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "He is respected and his house is far away: \"That is his house.\"",
+      "options": [
+        {
+          "text": "அது அவரோட வீடு",
+          "roman": "adhu avaroda veedu"
+        },
+        {
+          "text": "அது அவனோட வீடு",
+          "roman": "adhu avanoda veedu"
+        },
+        {
+          "text": "அது அவருக்கு வீடு",
+          "roman": "adhu avarukku veedu"
+        },
+        {
+          "text": "அது இவரோட வீடு",
+          "roman": "adhu ivaroda veedu"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அது அவரோட வீடு (adhu avaroda veedu)",
+        "why": "Respect + far → avar + -oda; avarukku means \"to him\".",
+        "remember": "avar → avaroda."
+      }
+    },
+    {
+      "id": "ta-l01-q085",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "அவனோட",
+      "promptRoman": "avanoda",
+      "options": [
+        {
+          "text": "his (informal, far)"
+        },
+        {
+          "text": "to him"
+        },
+        {
+          "text": "his (respectful)"
+        },
+        {
+          "text": "her (informal)"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவனோட (avanoda) = his (informal, far)",
+        "why": "Avan + -oda for possession; \"to him\" is avanukku.",
+        "remember": "-oda owns, -ukku receives."
+      }
+    },
+    {
+      "id": "ta-l01-q086",
+      "sectionId": "s8",
+      "type": "vocab",
+      "prompt": "\"Her\" (informal, near you):",
+      "options": [
+        {
+          "text": "இவளுக்கு",
+          "roman": "ivalukku"
+        },
+        {
+          "text": "இவனோட",
+          "roman": "ivanoda"
+        },
+        {
+          "text": "இவளோட",
+          "roman": "ivaloda"
+        },
+        {
+          "text": "இவங்களோட",
+          "roman": "ivangaloda"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இவளோட (ivaloda) = her (informal, near)",
+        "why": "Ival + -oda; ivangaloda is the respectful her.",
+        "remember": "ival → ivaloda."
+      }
+    },
+    {
+      "id": "ta-l01-q087",
+      "sectionId": "s8",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "அது அவளோட பேனா",
+      "promptRoman": "adhu avaloda pena",
+      "options": [
+        {
+          "text": "That is his pen."
+        },
+        {
+          "text": "She likes that pen."
+        },
+        {
+          "text": "This is her pen."
+        },
+        {
+          "text": "That is her pen."
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அது அவளோட பேனா = That is her pen.",
+        "why": "Adhu = that; aval + -oda = her.",
+        "remember": "avaloda = her (over there)."
+      }
+    },
+    {
+      "id": "ta-l01-q088",
+      "sectionId": "s8",
+      "type": "grammar",
+      "prompt": "Respectful \"her\" and \"their\" share which forms?",
+      "options": [
+        {
+          "text": "இவளோட / அவளோட",
+          "roman": "ivaloda / avaloda"
+        },
+        {
+          "text": "இவங்களோட / அவங்களோட",
+          "roman": "ivangaloda / avangaloda"
+        },
+        {
+          "text": "இவரோட / அவரோட",
+          "roman": "ivaroda / avaroda"
+        },
+        {
+          "text": "இதோட / அதோட",
+          "roman": "idhoda / adhoda"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இவங்களோட / அவங்களோட (ivangaloda / avangaloda)",
+        "why": "Ivanga/avanga is both respectful she and they, so the possessive matches.",
+        "remember": "ivanga + loda = her (respectful) / their."
+      }
+    },
+    {
+      "id": "ta-l01-q089",
+      "sectionId": "s8",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"This is its house.\"",
+      "options": [
+        {
+          "text": "இது இதுக்கு வீடு",
+          "roman": "idhu idhukku veedu"
+        },
+        {
+          "text": "இது இவனோட வீடு",
+          "roman": "idhu ivanoda veedu"
+        },
+        {
+          "text": "இது இதோட வீடு",
+          "roman": "idhu idhoda veedu"
+        },
+        {
+          "text": "இது என் வீடு",
+          "roman": "idhu en veedu"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "இது இதோட வீடு (idhu idhoda veedu)",
+        "why": "Its = idhu + -oda; idhukku is \"to it\".",
+        "remember": "idhu → idhoda."
+      }
+    },
+    {
+      "id": "ta-l01-q090",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "அதோட",
+      "promptRoman": "adhoda",
+      "options": [
+        {
+          "text": "to it"
+        },
+        {
+          "text": "its (far)"
+        },
+        {
+          "text": "that one"
+        },
+        {
+          "text": "her"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அதோட (adhoda) = its (far)",
+        "why": "Adhu + -oda; adhukku would be \"to it\".",
+        "remember": "adhu → adhoda."
+      }
+    },
+    {
+      "id": "ta-l01-q091",
+      "sectionId": "s8",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "இது எங்களோட வீடு",
+      "promptRoman": "idhu engaloda veedu",
+      "options": [
+        {
+          "text": "This is our house (the listener isn't part of \"our\")."
+        },
+        {
+          "text": "This is your house."
+        },
+        {
+          "text": "Let's go to our house."
+        },
+        {
+          "text": "We like this house."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "இது எங்களோட வீடு = This is our house (not yours).",
+        "why": "Engaloda comes from naanga, which excludes the listener.",
+        "remember": "naanga → engaloda."
+      }
+    },
+    {
+      "id": "ta-l01-q092",
+      "sectionId": "s8",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "இவரோட",
+      "promptRoman": "ivaroda",
+      "options": [
+        {
+          "text": "his (informal, near)"
+        },
+        {
+          "text": "her (respectful)"
+        },
+        {
+          "text": "to him (respectful)"
+        },
+        {
+          "text": "his (respectful, near)"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இவரோட (ivaroda) = his (respectful, near)",
+        "why": "Ivar (respectful he) + -oda; ivarukku is \"to him\".",
+        "remember": "ivar → ivaroda."
+      }
+    },
+    {
+      "id": "ta-l01-q093",
+      "sectionId": "s9",
+      "type": "grammar",
+      "prompt": "The suffix -க்கு / -உக்கு usually means…",
+      "options": [
+        {
+          "text": "\"to\" / \"for\" (sometimes \"at\")"
+        },
+        {
+          "text": "\"my\" / \"of\""
+        },
+        {
+          "text": "\"from\""
+        },
+        {
+          "text": "\"and\""
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "-kku / -ukku = to, for, sometimes at",
+        "why": "It is a case marker on nouns and pronouns; \"my/of\" is -oda.",
+        "remember": "-kku points the way: to / for / at."
+      }
+    },
+    {
+      "id": "ta-l01-q094",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"Give it to him.\"",
+      "options": [
+        {
+          "text": "அவனோட குடு",
+          "roman": "avanoda kudu"
+        },
+        {
+          "text": "அவன் குடு",
+          "roman": "avan kudu"
+        },
+        {
+          "text": "எனக்கு குடு",
+          "roman": "enakku kudu"
+        },
+        {
+          "text": "அவனுக்கு குடு",
+          "roman": "avanukku kudu"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அவனுக்கு குடு (avanukku kudu)",
+        "why": "\"To him\" = avan + -ukku; enakku kudu would be \"give it to me\".",
+        "remember": "To someone → -ukku."
+      }
+    },
+    {
+      "id": "ta-l01-q095",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What does this verb mean?",
+      "promptNative": "குடு",
+      "promptRoman": "kudu",
+      "options": [
+        {
+          "text": "go"
+        },
+        {
+          "text": "give"
+        },
+        {
+          "text": "read"
+        },
+        {
+          "text": "eat"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "குடு (kudu) = give",
+        "why": "Used in avanukku kudu = give (it) to him; go is po.",
+        "remember": "Kudu = give."
+      }
+    },
+    {
+      "id": "ta-l01-q096",
+      "sectionId": "s9",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "அஞ்சு மணிக்கு",
+      "promptRoman": "anju manikku",
+      "options": [
+        {
+          "text": "five hours"
+        },
+        {
+          "text": "for five people"
+        },
+        {
+          "text": "at five o'clock"
+        },
+        {
+          "text": "to five houses"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அஞ்சு மணிக்கு = at five o'clock",
+        "why": "With a time, -kku means \"at\".",
+        "remember": "Time + -kku = at that time."
+      }
+    },
+    {
+      "id": "ta-l01-q097",
+      "sectionId": "s9",
+      "type": "translate-to-tamil",
+      "prompt": "Translate: \"Go home (to the house).\"",
+      "options": [
+        {
+          "text": "வீடு போ",
+          "roman": "veedu po"
+        },
+        {
+          "text": "வீட்டோட போ",
+          "roman": "veettoda po"
+        },
+        {
+          "text": "வீட்டுக்கு குடு",
+          "roman": "veettukku kudu"
+        },
+        {
+          "text": "வீட்டுக்கு போ",
+          "roman": "veettukku po"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "வீட்டுக்கு போ (veettukku po)",
+        "why": "Place + -kku = to that place; veedu becomes veettukku; kudu means give.",
+        "remember": "Go to a place → place-kku po."
+      }
+    },
+    {
+      "id": "ta-l01-q098",
+      "sectionId": "s9",
+      "type": "meaning",
+      "prompt": "What does this verb mean?",
+      "promptNative": "போ",
+      "promptRoman": "po",
+      "options": [
+        {
+          "text": "give"
+        },
+        {
+          "text": "read"
+        },
+        {
+          "text": "go"
+        },
+        {
+          "text": "be"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "போ (po) = go",
+        "why": "Used in veettukku po = go home; kudu is give.",
+        "remember": "Po = go."
+      }
+    },
+    {
+      "id": "ta-l01-q099",
+      "sectionId": "s10",
+      "type": "vocab",
+      "prompt": "How do you say \"who\" in spoken Tamil?",
+      "options": [
+        {
+          "text": "என்ன",
+          "roman": "enna"
+        },
+        {
+          "text": "யாரு",
+          "roman": "yaaru"
+        },
+        {
+          "text": "இது",
+          "roman": "idhu"
+        },
+        {
+          "text": "அது",
+          "roman": "adhu"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "யாரு (yaaru) = who",
+        "why": "Enna = what; idhu/adhu = this/that.",
+        "remember": "Yaaru? = Who?"
+      }
+    },
+    {
+      "id": "ta-l01-q100",
+      "sectionId": "s10",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "நான் புத்தகம் படிக்கிறேன்",
+      "promptRoman": "naan puththagam padikkiren",
+      "options": [
+        {
+          "text": "I am reading a book."
+        },
+        {
+          "text": "I like books."
+        },
+        {
+          "text": "Read the book!"
+        },
+        {
+          "text": "You are reading a book."
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நான் புத்தகம் படிக்கிறேன் = I am reading a book.",
+        "why": "Subject (naan), object (puththagam), verb last (padikkiren).",
+        "remember": "S-O-V: naan – puththagam – padikkiren."
+      }
+    },
+    {
+      "id": "ta-l01-q101",
+      "sectionId": "s10",
+      "type": "grammar",
+      "prompt": "Why can படிக்கிறேன் (padikkiren) stand alone as a full sentence?",
+      "options": [
+        {
+          "text": "Tamil sentences never have subjects"
+        },
+        {
+          "text": "Its -en ending already shows the subject is \"I\""
+        },
+        {
+          "text": "It is a command"
+        },
+        {
+          "text": "The object \"book\" is always understood"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "The verb ending marks the subject, so naan can be dropped",
+        "why": "Padikkiren = naan padikkiren; the subject is built into the verb.",
+        "remember": "-en ending = \"I\" built in."
+      }
+    },
+    {
+      "id": "ta-l01-q102",
+      "sectionId": "s10",
+      "type": "meaning",
+      "prompt": "What does this word mean?",
+      "promptNative": "சாப்பாடு",
+      "promptRoman": "saappaadu",
+      "options": [
+        {
+          "text": "eat!"
+        },
+        {
+          "text": "I eat"
+        },
+        {
+          "text": "book"
+        },
+        {
+          "text": "food / a meal"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "சாப்பாடு (saappaadu) = food",
+        "why": "It is the noun; saappidu is the verb \"eat\".",
+        "remember": "saappaadu (food) is what you saappidu (eat)."
+      }
+    },
+    {
+      "id": "ta-l01-q103",
+      "sectionId": "s10",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
+      "promptNative": "அவன் சாப்பாடு சாப்பிடுகிறான்",
+      "promptRoman": "avan saappaadu saappidugiraan",
+      "options": [
+        {
+          "text": "He is eating food."
+        },
+        {
+          "text": "I am eating food."
+        },
+        {
+          "text": "He likes food."
+        },
+        {
+          "text": "Eat the food!"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "அவன் சாப்பாடு சாப்பிடுகிறான் = He is eating food.",
+        "why": "Avan = he; the -ஆன் (-aan) verb ending matches \"he\", -ஏன் (-en) would be \"I\".",
+        "remember": "-en = I, -aan = he."
+      }
+    },
+    {
+      "id": "ta-l01-q104",
+      "sectionId": "s10",
+      "type": "usage",
+      "prompt": "You see someone across the room. Ask \"Who is that?\"",
+      "options": [
+        {
+          "text": "அது என்ன?",
+          "roman": "adhu enna?"
+        },
+        {
+          "text": "இது யாரு?",
+          "roman": "idhu yaaru?"
+        },
+        {
+          "text": "அது யாரு?",
+          "roman": "adhu yaaru?"
+        },
+        {
+          "text": "யாரு படி?",
+          "roman": "yaaru padi?"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "அது யாரு? (adhu yaaru?)",
+        "why": "Far → adhu; asking about a person → yaaru; enna asks \"what\".",
+        "remember": "Person → yaaru, thing → enna."
+      }
+    },
+    {
+      "id": "ta-l01-q105",
+      "sectionId": "s11",
+      "type": "fill-blank",
+      "prompt": "Practice: which word fits the blank?",
+      "promptNative": "___ அருண்",
+      "promptRoman": "___ Arun",
+      "options": [
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        },
+        {
+          "text": "இது",
+          "roman": "idhu"
+        },
+        {
+          "text": "நாங்க",
+          "roman": "naanga"
+        },
+        {
+          "text": "இவர்",
+          "roman": "ivar"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "இவர் அருண் (ivar Arun)",
+        "why": "Arun is a man: ival is \"she\", idhu is for things.",
+        "remember": "Man + respect → ivar."
+      }
+    },
+    {
+      "id": "ta-l01-q106",
+      "sectionId": "s11",
+      "type": "fill-blank",
+      "prompt": "Practice: which word fits \"___ friends\"?",
+      "options": [
+        {
+          "text": "நாங்க",
+          "roman": "naanga"
+        },
+        {
+          "text": "நான்",
+          "roman": "naan"
+        },
+        {
+          "text": "இது",
+          "roman": "idhu"
+        },
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        }
+      ],
+      "answer": 0,
+      "solution": {
+        "answer": "நாங்க friends (naanga friends)",
+        "why": "\"Friends\" is plural, so a plural \"we\" is needed, not naan (I).",
+        "remember": "Plural noun → plural pronoun."
+      }
+    },
+    {
+      "id": "ta-l01-q107",
+      "sectionId": "s11",
+      "type": "grammar",
+      "prompt": "Practice: which is correct for \"She is a student\"?",
+      "options": [
+        {
+          "text": "இது student",
+          "roman": "idhu student"
+        },
+        {
+          "text": "இவள் student",
+          "roman": "ival student"
+        },
+        {
+          "text": "அது student",
+          "roman": "adhu student"
+        },
+        {
+          "text": "இதுக்கு student",
+          "roman": "idhukku student"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "இவள் student (ival student)",
+        "why": "Idhu / adhu are for animals and objects, not people.",
+        "remember": "People get ival / ivan, things get idhu."
+      }
+    },
+    {
+      "id": "ta-l01-q108",
+      "sectionId": "s11",
+      "type": "fill-blank",
+      "prompt": "Practice: choose the right word for \"I like idli\".",
+      "promptNative": "___ இட்லி பிடிக்கும்",
+      "promptRoman": "___ idli pidikkum",
+      "options": [
+        {
+          "text": "நான்",
+          "roman": "naan"
+        },
+        {
+          "text": "நாங்க",
+          "roman": "naanga"
+        },
+        {
+          "text": "எனக்கு",
+          "roman": "enakku"
+        },
+        {
+          "text": "என்",
+          "roman": "en"
+        }
+      ],
+      "answer": 2,
+      "solution": {
+        "answer": "எனக்கு இட்லி பிடிக்கும்",
+        "why": "Pidikkum is a non-motion verb, so naan → enakku.",
+        "remember": "Feeling verb → enakku, never naan."
+      }
+    },
+    {
+      "id": "ta-l01-q109",
+      "sectionId": "s11",
+      "type": "fill-blank",
+      "prompt": "Practice: complete \"Amma likes ___\".",
+      "promptNative": "அம்மாவுக்கு ___ பிடிக்கும்",
+      "promptRoman": "ammavukku ___ pidikkum",
+      "options": [
+        {
+          "text": "அம்மா",
+          "roman": "amma"
+        },
+        {
+          "text": "நான்",
+          "roman": "naan"
+        },
+        {
+          "text": "இவள்",
+          "roman": "ival"
+        },
+        {
+          "text": "தோசை",
+          "roman": "dosai"
+        }
+      ],
+      "answer": 3,
+      "solution": {
+        "answer": "அம்மாவுக்கு தோசை பிடிக்கும் (ammavukku dosai pidikkum)",
+        "why": "The blank is the object (the thing liked); Amma is already the subject.",
+        "remember": "Liker-kku + thing + pidikkum."
+      }
+    },
+    {
+      "id": "ta-l01-q110",
+      "sectionId": "s11",
+      "type": "meaning",
+      "prompt": "In அம்மாவுக்கு தோசை பிடிக்கும், what does அம்மாவுக்கு mean?",
+      "options": [
+        {
+          "text": "Amma's"
+        },
+        {
+          "text": "Amma (likes) — \"to Amma\""
+        },
+        {
+          "text": "Amma is"
+        },
+        {
+          "text": "Amma and"
+        }
+      ],
+      "answer": 1,
+      "solution": {
+        "answer": "அம்மாவுக்கு (ammavukku) = to Amma; the -kku form used with pidikkum",
+        "why": "Nouns take -ukku before a feeling verb, just like pronouns (enakku).",
+        "remember": "amma → ammavukku, naan → enakku."
+      }
+    }
+  ]
+}
