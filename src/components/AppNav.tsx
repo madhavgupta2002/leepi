@@ -1,34 +1,46 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useParams, usePathname } from "next/navigation";
 import { SettingsPanel } from "@/components/SettingsPanel";
 import { RomajiToggle } from "@/components/RomajiToggle";
-
-const LINKS = [
-    { href: "/", label: "Home" },
-    { href: "/alphabet", label: "Alphabet" },
-    { href: "/words", label: "Words" },
-    { href: "/sentences", label: "Sentences" },
-    { href: "/progress", label: "Progress" },
-];
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { getLanguage, logoGlyph } from "@/lib/languages";
 
 export function AppNav() {
     const pathname = usePathname();
+    const params = useParams<{ lang?: string }>();
+    const language = params?.lang ? getLanguage(params.lang) : undefined;
 
-    const isActive = (href: string) =>
-        href === "/" ? pathname === "/" : pathname.startsWith(href);
+    const base = language ? `/${language.code}` : "";
+    const links = language
+        ? [
+              { href: `${base}/alphabet`, label: "Alphabet" },
+              { href: `${base}/words`, label: "Words" },
+              ...(language.hasSentences ? [{ href: `${base}/sentences`, label: "Sentences" }] : []),
+              { href: `${base}/progress`, label: "Progress" },
+          ]
+        : [{ href: "/about", label: "About" }];
+
+    const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
     return (
-        <header className="sticky top-0 z-20 border-b border-border bg-background/80 backdrop-blur">
-            <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
-                <Link href="/" className="flex items-center gap-2 font-bold">
-                    <span className="telugu text-2xl text-accent">లి</span>
+        <header
+            className="sticky top-0 z-20 border-b border-border bg-background/80 backdrop-blur"
+            data-lang={language?.code ?? "te"}
+        >
+            <div className="mx-auto flex max-w-5xl items-center gap-2 px-4 py-3 sm:gap-3">
+                <Link href={language ? base : "/"} className="flex items-center gap-2 font-bold" title="Leepi home">
+                    <span lang={language?.bcp47 ?? "te-IN"} className="native text-2xl text-accent" aria-hidden>
+                        {language ? logoGlyph(language) : "లి"}
+                    </span>
                     <span className="hidden sm:inline">Leepi</span>
                 </Link>
 
-                <nav className="ml-2 flex flex-1 items-center gap-1 overflow-x-auto">
-                    {LINKS.slice(1).map((l) => (
+                <LanguageSwitcher current={language} pathname={pathname} />
+
+                <nav className="flex flex-1 items-center gap-1 overflow-x-auto">
+                    {links.map((l) => (
                         <Link
                             key={l.href}
                             href={l.href}

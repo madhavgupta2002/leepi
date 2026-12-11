@@ -4,10 +4,15 @@ import { useState } from "react";
 import type { Card } from "@/lib/types";
 import { Romanized, useSettings } from "@/lib/romanization";
 import { SpeakButton } from "@/components/SpeakButton";
+import { NativeText } from "@/components/NativeText";
+import { useLanguage } from "@/lib/language-context";
+import { cardSizeClass } from "@/lib/glyph";
 
 export function Flashcard({ card, masteryLevel }: { card: Card; masteryLevel?: number }) {
     const [flipped, setFlipped] = useState(false);
-    const { pickRoman, globalReveal } = useSettings(); return (
+    const { pickRoman, globalReveal } = useSettings();
+    const { language } = useLanguage();
+    return (
         <div className="[perspective:1200px]">
             <div
                 role="button"
@@ -24,16 +29,17 @@ export function Flashcard({ card, masteryLevel }: { card: Card; masteryLevel?: n
                 {/* Front */}
                 <div className="flip-face absolute inset-0 flex flex-col items-center justify-center gap-2 rounded-2xl border border-border bg-card p-4 shadow-sm">
                     {typeof masteryLevel === "number" && <MasteryDots level={masteryLevel} />}
-                    <div
-                        className={`telugu w-full wrap-break-word px-2 text-center leading-tight ${teluguSizeClass(card.telugu)}`}
+                    <NativeText
+                        as="div"
+                        className={`w-full wrap-break-word px-2 text-center leading-tight ${cardSizeClass(card.native, language)}`}
                     >
-                        {card.telugu}
-                    </div>
+                        {card.native}
+                    </NativeText>
                     {globalReveal && (
                         <div className="text-sm text-amber-700 dark:text-amber-300">{pickRoman(card.roman)}</div>
                     )}
                     <div className="absolute bottom-2 right-2">
-                        <SpeakButton text={card.telugu} size="sm" />
+                        <SpeakButton text={card.native} size="sm" />
                     </div>
                     <span className="absolute bottom-2 left-3 text-[10px] uppercase tracking-wide text-muted">
                         tap to flip
@@ -46,7 +52,7 @@ export function Flashcard({ card, masteryLevel }: { card: Card; masteryLevel?: n
                     {card.english && <div className="text-sm font-medium">{card.english}</div>}
                     {card.example && (
                         <div className="mt-1 rounded-lg bg-card/70 px-3 py-1.5 text-xs">
-                            <span className="telugu text-base">{card.example.telugu}</span>{" "}
+                            <NativeText className="text-base">{card.example.native}</NativeText>{" "}
                             <span className="text-muted">— {card.example.english}</span>
                             <div className="mt-0.5">
                                 <Romanized roman={card.example.roman} />
@@ -57,15 +63,6 @@ export function Flashcard({ card, masteryLevel }: { card: Card; masteryLevel?: n
             </div>
         </div>
     );
-}
-
-/** Scale the Telugu glyph size down for longer words so they never overflow the card. */
-function teluguSizeClass(text: string): string {
-    const n = [...text.replace(/\s+/g, "")].length;
-    if (n <= 4) return "text-5xl sm:text-6xl";
-    if (n <= 7) return "text-4xl sm:text-5xl";
-    if (n <= 10) return "text-3xl sm:text-4xl";
-    return "text-2xl sm:text-3xl";
 }
 
 function MasteryDots({ level }: { level: number }) {

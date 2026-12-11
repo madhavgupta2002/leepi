@@ -1,0 +1,85 @@
+import type { AlphabetData } from "@/lib/alphabet-types";
+
+// Hand-curated Kannada alphabet (ಕನ್ನಡ ವರ್ಣಮಾಲೆ): 13 ಸ್ವರಗಳು, 34 ವ್ಯಂಜನಗಳು
+// (ವರ್ಗೀಯ + ಅವರ್ಗೀಯ, ending with ಳ). The historical ಱ and ೞ are omitted.
+// Single-letter romanizations are curated, not auto-transliterated.
+// Ids follow the shared scheme (v-a, c-ka, mod-anusvara, conj-kka) — do not rename.
+export const ALPHABET: AlphabetData = {
+    // ಸ್ವರಗಳು — vowels
+    vowels: [
+        { id: "v-a", native: "ಅ", sign: "", iso: "a", phonetic: "a", example: { native: "ಅಮ್ಮ", iso: "amma", phonetic: "amma", english: "mother" } },
+        { id: "v-aa", native: "ಆ", sign: "ಾ", iso: "ā", phonetic: "aa", example: { native: "ಆನೆ", iso: "āne", phonetic: "aane", english: "elephant" } },
+        { id: "v-i", native: "ಇ", sign: "ಿ", iso: "i", phonetic: "i", example: { native: "ಇಲಿ", iso: "ili", phonetic: "ili", english: "mouse" } },
+        { id: "v-ii", native: "ಈ", sign: "ೀ", iso: "ī", phonetic: "ee", example: { native: "ಈರುಳ್ಳಿ", iso: "īruḷḷi", phonetic: "eerulli", english: "onion" } },
+        { id: "v-u", native: "ಉ", sign: "ು", iso: "u", phonetic: "u", example: { native: "ಉಂಗುರ", iso: "uṁgura", phonetic: "ungura", english: "ring" } },
+        { id: "v-uu", native: "ಊ", sign: "ೂ", iso: "ū", phonetic: "oo", example: { native: "ಊಟ", iso: "ūṭa", phonetic: "oota", english: "meal" } },
+        { id: "v-ru", native: "ಋ", sign: "ೃ", iso: "r̥", phonetic: "ru", example: { native: "ಋಷಿ", iso: "r̥ṣi", phonetic: "rushi", english: "sage" } },
+        { id: "v-e", native: "ಎ", sign: "ೆ", iso: "e", phonetic: "e", example: { native: "ಎಲೆ", iso: "ele", phonetic: "ele", english: "leaf" } },
+        { id: "v-ee", native: "ಏ", sign: "ೇ", iso: "ē", phonetic: "ae", example: { native: "ಏಣಿ", iso: "ēṇi", phonetic: "aeni", english: "ladder" } },
+        { id: "v-ai", native: "ಐ", sign: "ೈ", iso: "ai", phonetic: "ai", example: { native: "ಐದು", iso: "aidu", phonetic: "aidu", english: "five" } },
+        { id: "v-o", native: "ಒ", sign: "ೊ", iso: "o", phonetic: "o", example: { native: "ಒಂಟೆ", iso: "oṁṭe", phonetic: "onte", english: "camel" } },
+        { id: "v-oo", native: "ಓ", sign: "ೋ", iso: "ō", phonetic: "oo", example: { native: "ಓಲೆ", iso: "ōle", phonetic: "oole", english: "earring" } },
+        { id: "v-au", native: "ಔ", sign: "ೌ", iso: "au", phonetic: "au", example: { native: "ಔಷಧ", iso: "auṣadha", phonetic: "aushadha", english: "medicine" } },
+    ],
+    // ವ್ಯಂಜನಗಳು — consonants
+    consonants: [
+        { id: "c-ka", native: "ಕ", onsetIso: "k", onsetPhonetic: "k", group: "Velar", example: { native: "ಕಪ್ಪೆ", iso: "kappe", phonetic: "kappe", english: "frog" } },
+        { id: "c-kha", native: "ಖ", onsetIso: "kh", onsetPhonetic: "kh", group: "Velar", example: { native: "ಖಡ್ಗ", iso: "khaḍga", phonetic: "khadga", english: "sword" } },
+        { id: "c-ga", native: "ಗ", onsetIso: "g", onsetPhonetic: "g", group: "Velar", example: { native: "ಗಡಿಯಾರ", iso: "gaḍiyāra", phonetic: "gadiyaara", english: "clock" } },
+        { id: "c-gha", native: "ಘ", onsetIso: "gh", onsetPhonetic: "gh", group: "Velar", example: { native: "ಘಂಟೆ", iso: "ghaṁṭe", phonetic: "ghante", english: "bell" } },
+        { id: "c-nga", native: "ಙ", onsetIso: "ṅ", onsetPhonetic: "ng", group: "Velar", example: { native: "ವಾಙ್ಮಯ", iso: "vāṅmaya", phonetic: "vaangmaya", english: "literature" } },
+        { id: "c-ca", native: "ಚ", onsetIso: "c", onsetPhonetic: "ch", group: "Palatal", example: { native: "ಚಮಚ", iso: "camaca", phonetic: "chamacha", english: "spoon" } },
+        { id: "c-cha", native: "ಛ", onsetIso: "ch", onsetPhonetic: "chh", group: "Palatal", example: { native: "ಛತ್ರಿ", iso: "chatri", phonetic: "chhatri", english: "umbrella" } },
+        { id: "c-ja", native: "ಜ", onsetIso: "j", onsetPhonetic: "j", group: "Palatal", example: { native: "ಜಿಂಕೆ", iso: "jiṁke", phonetic: "jinke", english: "deer" } },
+        { id: "c-jha", native: "ಝ", onsetIso: "jh", onsetPhonetic: "jh", group: "Palatal", example: { native: "ಝರಿ", iso: "jhari", phonetic: "jhari", english: "stream" } },
+        { id: "c-nya", native: "ಞ", onsetIso: "ñ", onsetPhonetic: "ny", group: "Palatal", example: { native: "ಜ್ಞಾನ", iso: "jñāna", phonetic: "jnaana", english: "knowledge" } },
+        { id: "c-tta", native: "ಟ", onsetIso: "ṭ", onsetPhonetic: "t", group: "Retroflex", example: { native: "ಟಗರು", iso: "ṭagaru", phonetic: "tagaru", english: "ram (male sheep)" } },
+        { id: "c-ttha", native: "ಠ", onsetIso: "ṭh", onsetPhonetic: "th", group: "Retroflex", example: { native: "ಠೀವಿ", iso: "ṭhīvi", phonetic: "theevi", english: "dignity" } },
+        { id: "c-dda", native: "ಡ", onsetIso: "ḍ", onsetPhonetic: "d", group: "Retroflex", example: { native: "ಡಬ್ಬ", iso: "ḍabba", phonetic: "dabba", english: "box" } },
+        { id: "c-ddha", native: "ಢ", onsetIso: "ḍh", onsetPhonetic: "dh", group: "Retroflex", example: { native: "ಢಕ್ಕೆ", iso: "ḍhakke", phonetic: "dhakke", english: "large drum" } },
+        { id: "c-nna", native: "ಣ", onsetIso: "ṇ", onsetPhonetic: "n", group: "Retroflex", example: { native: "ಬಾಣ", iso: "bāṇa", phonetic: "baana", english: "arrow" } },
+        { id: "c-ta", native: "ತ", onsetIso: "t", onsetPhonetic: "t", group: "Dental", example: { native: "ತಲೆ", iso: "tale", phonetic: "tale", english: "head" } },
+        { id: "c-tha", native: "ಥ", onsetIso: "th", onsetPhonetic: "th", group: "Dental", example: { native: "ರಥ", iso: "ratha", phonetic: "ratha", english: "chariot" } },
+        { id: "c-da", native: "ದ", onsetIso: "d", onsetPhonetic: "d", group: "Dental", example: { native: "ದನ", iso: "dana", phonetic: "dana", english: "cattle" } },
+        { id: "c-dha", native: "ಧ", onsetIso: "dh", onsetPhonetic: "dh", group: "Dental", example: { native: "ಧ್ವಜ", iso: "dhvaja", phonetic: "dhvaja", english: "flag" } },
+        { id: "c-na", native: "ನ", onsetIso: "n", onsetPhonetic: "n", group: "Dental", example: { native: "ನವಿಲು", iso: "navilu", phonetic: "navilu", english: "peacock" } },
+        { id: "c-pa", native: "ಪ", onsetIso: "p", onsetPhonetic: "p", group: "Labial", example: { native: "ಪುಸ್ತಕ", iso: "pustaka", phonetic: "pustaka", english: "book" } },
+        { id: "c-pha", native: "ಫ", onsetIso: "ph", onsetPhonetic: "ph", group: "Labial", example: { native: "ಫಲ", iso: "phala", phonetic: "phala", english: "fruit" } },
+        { id: "c-ba", native: "ಬ", onsetIso: "b", onsetPhonetic: "b", group: "Labial", example: { native: "ಬಾಳೆಹಣ್ಣು", iso: "bāḷehaṇṇu", phonetic: "baalehannu", english: "banana" } },
+        { id: "c-bha", native: "ಭ", onsetIso: "bh", onsetPhonetic: "bh", group: "Labial", example: { native: "ಭೂಮಿ", iso: "bhūmi", phonetic: "bhoomi", english: "earth" } },
+        { id: "c-ma", native: "ಮ", onsetIso: "m", onsetPhonetic: "m", group: "Labial", example: { native: "ಮನೆ", iso: "mane", phonetic: "mane", english: "house" } },
+        { id: "c-ya", native: "ಯ", onsetIso: "y", onsetPhonetic: "y", group: "Approximant", example: { native: "ಯಂತ್ರ", iso: "yaṁtra", phonetic: "yantra", english: "machine" } },
+        { id: "c-ra", native: "ರ", onsetIso: "r", onsetPhonetic: "r", group: "Approximant", example: { native: "ರೈಲು", iso: "railu", phonetic: "railu", english: "train" } },
+        { id: "c-la", native: "ಲ", onsetIso: "l", onsetPhonetic: "l", group: "Approximant", example: { native: "ಲೋಟ", iso: "lōṭa", phonetic: "loota", english: "tumbler (cup)" } },
+        { id: "c-va", native: "ವ", onsetIso: "v", onsetPhonetic: "v", group: "Approximant", example: { native: "ವಜ್ರ", iso: "vajra", phonetic: "vajra", english: "diamond" } },
+        { id: "c-sha", native: "ಶ", onsetIso: "ś", onsetPhonetic: "sh", group: "Sibilant", example: { native: "ಶಂಖ", iso: "śaṁkha", phonetic: "shankha", english: "conch" } },
+        { id: "c-ssa", native: "ಷ", onsetIso: "ṣ", onsetPhonetic: "sh", group: "Sibilant", example: { native: "ಷಟ್ಕೋನ", iso: "ṣaṭkōna", phonetic: "shatkoona", english: "hexagon" } },
+        { id: "c-sa", native: "ಸ", onsetIso: "s", onsetPhonetic: "s", group: "Sibilant", example: { native: "ಸೇಬು", iso: "sēbu", phonetic: "saebu", english: "apple" } },
+        { id: "c-ha", native: "ಹ", onsetIso: "h", onsetPhonetic: "h", group: "Sibilant", example: { native: "ಹಸು", iso: "hasu", phonetic: "hasu", english: "cow" } },
+        { id: "c-lla", native: "ಳ", onsetIso: "ḷ", onsetPhonetic: "l", group: "Other", example: { native: "ಗಾಳಿ", iso: "gāḷi", phonetic: "gaali", english: "wind" } },
+    ],
+    modifiers: [
+        { id: "mod-anusvara", native: "ಂ", iso: "ṁ", phonetic: "m", english: "Anusvara (ಅನುಸ್ವಾರ / ಸೊನ್ನೆ) — nasal 'm'/'n' sound, e.g. ಅಂ (am)", example: { native: "ಅಂಗಡಿ", iso: "aṁgaḍi", phonetic: "angadi", english: "shop" } },
+        { id: "mod-visarga", native: "ಃ", iso: "ḥ", phonetic: "h", english: "Visarga (ವಿಸರ್ಗ) — a breathy 'h', e.g. ಅಃ (ah)", example: { native: "ದುಃಖ", iso: "duḥkha", phonetic: "dukha", english: "sorrow" } },
+        { id: "mod-virama", native: "್", iso: "(halant)", phonetic: "(halant)", english: "Halant (ಹಲಂತ / ವಿರಾಮ) — removes the inherent 'a' (seen at the end of loanwords)", example: { native: "ಬಸ್", iso: "bas", phonetic: "bas", english: "bus" } },
+    ],
+    // ಒತ್ತಕ್ಷರಗಳು — conjuncts (the second consonant is written as an ಒತ್ತು below)
+    conjuncts: [
+        { id: "conj-kka", native: "ಕ್ಕ", iso: "kka", phonetic: "kka", english: "double k", example: { native: "ಅಕ್ಕ", iso: "akka", phonetic: "akka", english: "elder sister" } },
+        { id: "conj-mma", native: "ಮ್ಮ", iso: "mma", phonetic: "mma", english: "double m", example: { native: "ತಮ್ಮ", iso: "tamma", phonetic: "tamma", english: "younger brother" } },
+        { id: "conj-lla", native: "ಲ್ಲ", iso: "lla", phonetic: "lla", english: "double l", example: { native: "ಹಲ್ಲು", iso: "hallu", phonetic: "hallu", english: "tooth" } },
+        { id: "conj-nna", native: "ಣ್ಣ", iso: "ṇṇa", phonetic: "nna", english: "double ṇ", example: { native: "ಹಣ್ಣು", iso: "haṇṇu", phonetic: "hannu", english: "fruit" } },
+        { id: "conj-tra", native: "ತ್ರ", iso: "tra", phonetic: "tra", english: "t + r cluster", example: { native: "ಮಿತ್ರ", iso: "mitra", phonetic: "mitra", english: "friend" } },
+        { id: "conj-pra", native: "ಪ್ರ", iso: "pra", phonetic: "pra", english: "p + r cluster", example: { native: "ಪ್ರೀತಿ", iso: "prīti", phonetic: "preeti", english: "love" } },
+        { id: "conj-ska", native: "ಸ್ಕ", iso: "ska", phonetic: "ska", english: "s + k cluster", example: { native: "ನಮಸ್ಕಾರ", iso: "namaskāra", phonetic: "namaskaara", english: "greetings" } },
+        { id: "conj-ksha", native: "ಕ್ಷ", iso: "kṣa", phonetic: "ksha", english: "k + ṣ cluster", example: { native: "ಕ್ಷಮೆ", iso: "kṣame", phonetic: "kshame", english: "forgiveness" } },
+    ],
+    comboConsonants: ["c-ka", "c-ga", "c-ca", "c-ja", "c-ta", "c-da", "c-na", "c-pa", "c-ba", "c-ma", "c-ra", "c-la"],
+    labels: {
+        vowels: "ಸ್ವರಗಳು (Vowels)",
+        consonants: "ವ್ಯಂಜನಗಳು (Consonants)",
+        combinations: "ಕಾಗುಣಿತ (Kagunita)",
+        conjuncts: "ಒತ್ತಕ್ಷರಗಳು (Conjuncts)",
+        matraExample: "ಕ",
+    },
+};

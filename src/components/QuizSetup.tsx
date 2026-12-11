@@ -2,22 +2,38 @@
 
 import { useMemo, useState } from "react";
 import type { Card, QuizMode, Section } from "@/lib/types";
-import { generateQuiz, MODE_LABELS } from "@/lib/quiz";
+import type { CorpusSource } from "@/lib/corpus-data";
+import { useCorpus } from "@/lib/use-corpus";
+import { generateQuiz, modeLabel } from "@/lib/quiz";
+import { useLanguage } from "@/lib/language-context";
 import { useSettings } from "@/lib/romanization";
 import { QuizRunner } from "@/components/QuizRunner";
 
+const NO_CARDS: Card[] = [];
+
 export function QuizSetup({
-    pool,
+    pool: givenPool = NO_CARDS,
+    source,
     section,
     availableModes,
     title,
 }: {
-    pool: Card[];
+    /** Answer pool, when it is small enough to pass as props. */
+    pool?: Card[];
+    /** Static asset holding the full answer pool; fetched on mount. */
+    source?: CorpusSource;
     section: Section;
     availableModes: QuizMode[];
     title: string;
 }) {
+    const { cards: pool, status, retry } = useCorpus(
+        section === "sentences" ? "sentences" : "words",
+        source?.url,
+        givenPool,
+    );
+    const poolSize = source ? source.total : pool.length;
     const { scheme } = useSettings();
+    const { language } = useLanguage();
     const [count, setCount] = useState(10);
     const [modes, setModes] = useState<QuizMode[]>([availableModes[0]]);
     const [seedNum, setSeedNum] = useState(1);
@@ -25,7 +41,7 @@ export function QuizSetup({
     // Snapshot scheme at start so changing it mid-quiz doesn't reshuffle.
     const [frozenScheme, setFrozenScheme] = useState(scheme);
 
-    const maxCount = Math.min(50, pool.length);
+    const maxCount = Math.min(50, poolSize);
 
     const questions = useMemo(() => {
         if (!started) return [];
@@ -34,10 +50,10 @@ export function QuizSetup({
             count: Math.min(count, maxCount),
             modes: modes.length ? modes : [availableModes[0]],
             section,
-            seed: `${section}|${modes.join(",")}|${count}|${seedNum}`,
+            seed: `${language.code}|${section}|${modes.join(",")}|${count}|${seedNum}`,
             scheme: frozenScheme,
         });
-    }, [started, pool, count, modes, section, seedNum, frozenScheme, availableModes, maxCount]);
+    }, [started, pool, count, modes, section, seedNum, frozenScheme, availableModes, maxCount, language.code]);
 
     function toggleMode(m: QuizMode) {
         setModes((prev) => (prev.includes(m) ? prev.filter((x) => x !== m) : [...prev, m]));
@@ -48,13 +64,17 @@ export function QuizSetup({
             <QuizRunner
                 questions={questions}
                 section={section}
-                modeLabel={modes.map((m) => MODE_LABELS[m]).join(" · ")}
+                modeLabel={modes.map((m) => modeLabel(m, language.name)).join(" · ")}
                 onExit={() => {
                     setStarted(false);
                     setSeedNum((n) => n + 1); // fresh deterministic set next time
                 }}
             />
         );
+    }
+
+    if (poolSize < 2) {
+        return <p className="text-muted">Not enough {language.name} items for a quiz yet — check back soon.</p>;
     }
 
     return (
@@ -71,7 +91,7 @@ export function QuizSetup({
                 </label>
                 <input
                     type="range"
-                    min={3}
+                    min={Math.min(3, maxCount)}
                     max={maxCount}
                     value={Math.min(count, maxCount)}
                     onChange={(e) => setCount(Number(e.target.value))}
@@ -95,7 +115,7 @@ export function QuizSetup({
                                 className={`rounded-lg border px-3 py-1.5 text-sm transition ${on ? "border-accent bg-accent/15 text-accent" : "border-border hover:bg-accent/10"
                                     }`}
                             >
-                                {MODE_LABELS[m]}
+                                {modeLabel(m, language.name)}
                             </button>
                         );
                     })}
@@ -105,10 +125,10 @@ export function QuizSetup({
             <div className="mt-5 flex items-center gap-2">
                 <button
                     onClick={() => { setFrozenScheme(scheme); setStarted(true); }}
-                    disabled={modes.length === 0}
+                    disabled={modes.length === 0 || status !== "ready"}
                     className="flex-1 rounded-lg bg-accent px-4 py-2.5 font-medium text-white transition hover:opacity-90 disabled:opacity-40"
                 >
-                    Start quiz
+                    {status === "loading" ? "Loading…" : "Start quiz"}
                 </button>
                 <button
                     onClick={() => setSeedNum((n) => n + 1)}
@@ -118,6 +138,14 @@ export function QuizSetup({
                     🎲 New set
                 </button>
             </div>
+            {status === "error" && (
+                <p className="mt-3 text-sm text-muted">
+                    Couldn&apos;t load the quiz items.{" "}
+                    <button type="button" onClick={retry} className="text-accent underline">
+                        Retry
+                    </button>
+                </p>
+            )}
         </div>
     );
 }

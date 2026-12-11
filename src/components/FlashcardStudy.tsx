@@ -3,7 +3,10 @@
 import { useCallback, useEffect, useState } from "react";
 import type { Card } from "@/lib/types";
 import { useSettings } from "@/lib/romanization";
-import { speakTelugu } from "@/lib/speech";
+import { speak } from "@/lib/speech";
+import { useLanguage } from "@/lib/language-context";
+import { fullscreenSizeClass } from "@/lib/glyph";
+import { NativeText } from "@/components/NativeText";
 import { SpeakButton } from "@/components/SpeakButton";
 import { ProgressBar } from "@/components/ProgressBar";
 import { WordBreakdown } from "@/components/WordBreakdown";
@@ -19,6 +22,7 @@ export function FlashcardStudy({
     onClose: () => void;
 }) {
     const { pickRoman, globalReveal, audio, autoSpeak, toggleAutoSpeak } = useSettings();
+    const { language } = useLanguage();
     const [index, setIndex] = useState(startIndex);
     const [flipped, setFlipped] = useState(false);
     const [autoReveal, setAutoReveal] = useState(false);
@@ -29,9 +33,9 @@ export function FlashcardStudy({
     // Auto-play the current card's pronunciation when it changes, if enabled.
     useEffect(() => {
         if (audio && autoSpeak && card) {
-            speakTelugu(card.telugu);
+            speak(card.native, language);
         }
-    }, [index, audio, autoSpeak, card]);
+    }, [index, audio, autoSpeak, card, language]);
 
     const go = useCallback(
         (delta: number) => {
@@ -136,12 +140,15 @@ export function FlashcardStudy({
                             </span>
                         )}
                         <div className="absolute right-5 top-5">
-                            <SpeakButton text={card.telugu} />
+                            <SpeakButton text={card.native} />
                         </div>
 
-                        <div className={`telugu max-w-full wrap-break-word px-2 leading-tight ${fullscreenSizeClass(card.telugu)}`}>
-                            {card.telugu}
-                        </div>
+                        <NativeText
+                            as="div"
+                            className={`max-w-full wrap-break-word px-2 leading-tight ${fullscreenSizeClass(card.native, language)}`}
+                        >
+                            {card.native}
+                        </NativeText>
 
                         {showRoman ? (
                             <div className="space-y-2">
@@ -149,7 +156,7 @@ export function FlashcardStudy({
                                 {card.english && <div className="text-lg font-medium">{card.english}</div>}
                                 {card.example && (
                                     <div className="mt-2 rounded-xl bg-card/70 px-4 py-2 text-sm">
-                                        <span className="telugu text-lg">{card.example.telugu}</span>{" "}
+                                        <NativeText className="text-lg">{card.example.native}</NativeText>{" "}
                                         <span className="text-muted">— {card.example.english}</span>
                                         <div className="text-amber-700 dark:text-amber-300">{pickRoman(card.example.roman)}</div>
                                     </div>
@@ -160,7 +167,7 @@ export function FlashcardStudy({
                         )}
                     </button>
 
-                    {showRoman && <WordBreakdown text={card.telugu} className="mt-4" />}
+                    {showRoman && <WordBreakdown text={card.native} className="mt-4" />}
                 </div>
             </div>
 
@@ -194,12 +201,4 @@ export function FlashcardStudy({
             </p>
         </div>
     );
-}
-
-/** Scale the fullscreen Telugu glyph down for long words so they never overflow. */
-function fullscreenSizeClass(text: string): string {
-    const n = [...text.replace(/\s+/g, "")].length;
-    if (n <= 8) return "text-6xl sm:text-7xl";
-    if (n <= 14) return "text-5xl sm:text-6xl";
-    return "text-4xl sm:text-5xl";
 }

@@ -1,0 +1,882 @@
+[
+  {
+    "id": "s-1",
+    "native": "నా పేరు రవి.",
+    "iso": "nā pēru ravi.",
+    "phonetic": "naa peru ravi.",
+    "english": "My name is Ravi.",
+    "level": 1
+  },
+  {
+    "id": "s-2",
+    "native": "నీ పేరు ఏమిటి?",
+    "iso": "nī pēru ēmiṭi?",
+    "phonetic": "nee peru emiti?",
+    "english": "What is your name?",
+    "level": 1
+  },
+  {
+    "id": "s-3",
+    "native": "నేను బాగున్నాను.",
+    "iso": "nēnu bāgunnānu.",
+    "phonetic": "nenu baagunnaanu.",
+    "english": "I am fine.",
+    "level": 1
+  },
+  {
+    "id": "s-4",
+    "native": "నువ్వు ఎలా ఉన్నావు?",
+    "iso": "nuvvu elā unnāvu?",
+    "phonetic": "nuvvu elaa unnaavu?",
+    "english": "How are you?",
+    "level": 1
+  },
+  {
+    "id": "s-5",
+    "native": "ఇది నా ఇల్లు.",
+    "iso": "idi nā illu.",
+    "phonetic": "idi naa illu.",
+    "english": "This is my house.",
+    "level": 1
+  },
+  {
+    "id": "s-6",
+    "native": "అది ఒక చెట్టు.",
+    "iso": "adi oka ceṭṭu.",
+    "phonetic": "adi oka chettu.",
+    "english": "That is a tree.",
+    "level": 1
+  },
+  {
+    "id": "s-7",
+    "native": "నాకు నీళ్ళు కావాలి.",
+    "iso": "nāku nīḷḷu kāvāli.",
+    "phonetic": "naaku neellu kaavaali.",
+    "english": "I want water.",
+    "level": 1
+  },
+  {
+    "id": "s-8",
+    "native": "నాకు ఆకలి వేస్తోంది.",
+    "iso": "nāku ākali vēstōṁdi.",
+    "phonetic": "naaku aakali vestondi.",
+    "english": "I am hungry.",
+    "level": 1
+  },
+  {
+    "id": "s-9",
+    "native": "ఇది చాలా బాగుంది.",
+    "iso": "idi cālā bāguṁdi.",
+    "phonetic": "idi chaalaa baagundi.",
+    "english": "This is very good.",
+    "level": 1
+  },
+  {
+    "id": "s-10",
+    "native": "నేను తెలుగు నేర్చుకుంటున్నాను.",
+    "iso": "nēnu telugu nērcukuṁṭunnānu.",
+    "phonetic": "nenu telugu nerchukuntunnaanu.",
+    "english": "I am learning Telugu.",
+    "level": 1
+  },
+  {
+    "id": "s-11",
+    "native": "దయచేసి ఇక్కడ కూర్చోండి.",
+    "iso": "dayacēsi ikkaḍa kūrcōṁḍi.",
+    "phonetic": "dayachesi ikkada koorchondi.",
+    "english": "Please sit here.",
+    "level": 1
+  },
+  {
+    "id": "s-12",
+    "native": "మీకు ధన్యవాదాలు.",
+    "iso": "mīku dhanyavādālu.",
+    "phonetic": "meeku dhanyavaadaalu.",
+    "english": "Thank you.",
+    "level": 1
+  },
+  {
+    "id": "s-13",
+    "native": "నాకు అర్థం కాలేదు.",
+    "iso": "nāku arthaṁ kālēdu.",
+    "phonetic": "naaku artham kaaledu.",
+    "english": "I did not understand.",
+    "level": 1
+  },
+  {
+    "id": "s-14",
+    "native": "మెల్లగా మాట్లాడండి.",
+    "iso": "mellagā māṭlāḍaṁḍi.",
+    "phonetic": "mellagaa maatlaadandi.",
+    "english": "Please speak slowly.",
+    "level": 1
+  },
+  {
+    "id": "s-15",
+    "native": "ఇది ఎంత?",
+    "iso": "idi eṁta?",
+    "phonetic": "idi enta?",
+    "english": "How much is this?",
+    "level": 1
+  },
+  {
+    "id": "s-16",
+    "native": "నేను బడికి వెళుతున్నాను.",
+    "iso": "nēnu baḍiki veḷutunnānu.",
+    "phonetic": "nenu badiki velutunnaanu.",
+    "english": "I am going to school.",
+    "level": 1
+  },
+  {
+    "id": "s-17",
+    "native": "అమ్మ వంట చేస్తోంది.",
+    "iso": "amma vaṁṭa cēstōṁdi.",
+    "phonetic": "amma vanta chestondi.",
+    "english": "Mother is cooking.",
+    "level": 1
+  },
+  {
+    "id": "s-18",
+    "native": "పిల్లలు ఆడుతున్నారు.",
+    "iso": "pillalu āḍutunnāru.",
+    "phonetic": "pillalu aadutunnaaru.",
+    "english": "The children are playing.",
+    "level": 1
+  },
+  {
+    "id": "s-19",
+    "native": "సూర్యుడు ఉదయిస్తున్నాడు.",
+    "iso": "sūryuḍu udayistunnāḍu.",
+    "phonetic": "sooryudu udayistunnaadu.",
+    "english": "The sun is rising.",
+    "level": 1
+  },
+  {
+    "id": "s-20",
+    "native": "ఆకాశం నీలంగా ఉంది.",
+    "iso": "ākāśaṁ nīlaṁgā uṁdi.",
+    "phonetic": "aakaasham neelangaa undi.",
+    "english": "The sky is blue.",
+    "level": 1
+  },
+  {
+    "id": "s-21",
+    "native": "ఈ రోజు వాన పడుతోంది.",
+    "iso": "ī rōju vāna paḍutōṁdi.",
+    "phonetic": "ee roju vaana padutondi.",
+    "english": "It is raining today.",
+    "level": 2
+  },
+  {
+    "id": "s-22",
+    "native": "నాకు ఈ పుస్తకం నచ్చింది.",
+    "iso": "nāku ī pustakaṁ nacciṁdi.",
+    "phonetic": "naaku ee pustakam nacchindi.",
+    "english": "I like this book.",
+    "level": 2
+  },
+  {
+    "id": "s-23",
+    "native": "మేము స్నేహితులం.",
+    "iso": "mēmu snēhitulaṁ.",
+    "phonetic": "memu snehitulam.",
+    "english": "We are friends.",
+    "level": 1
+  },
+  {
+    "id": "s-24",
+    "native": "నేను రేపు వస్తాను.",
+    "iso": "nēnu rēpu vastānu.",
+    "phonetic": "nenu repu vastaanu.",
+    "english": "I will come tomorrow.",
+    "level": 1
+  },
+  {
+    "id": "s-25",
+    "native": "అతను బాగా పాడతాడు.",
+    "iso": "atanu bāgā pāḍatāḍu.",
+    "phonetic": "atanu baagaa paadataadu.",
+    "english": "He sings well.",
+    "level": 1
+  },
+  {
+    "id": "s-26",
+    "native": "ఆమె చక్కగా రాస్తుంది.",
+    "iso": "āme cakkagā rāstuṁdi.",
+    "phonetic": "aame chakkagaa raastundi.",
+    "english": "She writes nicely.",
+    "level": 1
+  },
+  {
+    "id": "s-27",
+    "native": "మాకు తెలుగు ఇష్టం.",
+    "iso": "māku telugu iṣṭaṁ.",
+    "phonetic": "maaku telugu ishtam.",
+    "english": "We like Telugu.",
+    "level": 1
+  },
+  {
+    "id": "s-28",
+    "native": "ఇక్కడికి రండి.",
+    "iso": "ikkaḍiki raṁḍi.",
+    "phonetic": "ikkadiki randi.",
+    "english": "Come here.",
+    "level": 1
+  },
+  {
+    "id": "s-29",
+    "native": "తలుపు మూసేయండి.",
+    "iso": "talupu mūsēyaṁḍi.",
+    "phonetic": "talupu mooseyandi.",
+    "english": "Close the door.",
+    "level": 1
+  },
+  {
+    "id": "s-30",
+    "native": "నాకు సహాయం చేయండి.",
+    "iso": "nāku sahāyaṁ cēyaṁḍi.",
+    "phonetic": "naaku sahaayam cheyandi.",
+    "english": "Please help me.",
+    "level": 1
+  },
+  {
+    "id": "s-31",
+    "native": "ఇది నా మిత్రుడు.",
+    "iso": "idi nā mitruḍu.",
+    "phonetic": "idi naa mitrudu.",
+    "english": "This is my friend.",
+    "level": 1
+  },
+  {
+    "id": "s-32",
+    "native": "రేపు ఆదివారం.",
+    "iso": "rēpu ādivāraṁ.",
+    "phonetic": "repu aadivaaram.",
+    "english": "Tomorrow is Sunday.",
+    "level": 1
+  },
+  {
+    "id": "s-33",
+    "native": "నాకు పాలు ఇష్టం.",
+    "iso": "nāku pālu iṣṭaṁ.",
+    "phonetic": "naaku paalu ishtam.",
+    "english": "I like milk.",
+    "level": 1
+  },
+  {
+    "id": "s-34",
+    "native": "పిల్లి పాలు తాగుతోంది.",
+    "iso": "pilli pālu tāgutōṁdi.",
+    "phonetic": "pilli paalu taagutondi.",
+    "english": "The cat is drinking milk.",
+    "level": 1
+  },
+  {
+    "id": "s-35",
+    "native": "నేను భోజనం చేశాను.",
+    "iso": "nēnu bhōjanaṁ cēśānu.",
+    "phonetic": "nenu bhojanam cheshaanu.",
+    "english": "I have eaten food.",
+    "level": 1
+  },
+  {
+    "id": "s-36",
+    "native": "మంచి రోజు కావాలని కోరుకుంటున్నాను.",
+    "iso": "maṁci rōju kāvālani kōrukuṁṭunnānu.",
+    "phonetic": "manchi roju kaavaalani korukuntunnaanu.",
+    "english": "I wish you a good day.",
+    "level": 2
+  },
+  {
+    "id": "s-37",
+    "native": "నాకు తెలియదు.",
+    "iso": "nāku teliyadu.",
+    "phonetic": "naaku teliyadu.",
+    "english": "I don't know.",
+    "level": 1
+  },
+  {
+    "id": "s-38",
+    "native": "నాకు తెలుసు.",
+    "iso": "nāku telusu.",
+    "phonetic": "naaku telusu.",
+    "english": "I know.",
+    "level": 1
+  },
+  {
+    "id": "s-39",
+    "native": "మీరు ఎక్కడ నుండి వచ్చారు?",
+    "iso": "mīru ekkaḍa nuṁḍi vaccāru?",
+    "phonetic": "meeru ekkada nundi vacchaaru?",
+    "english": "Where are you from?",
+    "level": 2
+  },
+  {
+    "id": "s-40",
+    "native": "నేను భారతదేశం నుండి వచ్చాను.",
+    "iso": "nēnu bhāratadēśaṁ nuṁḍi vaccānu.",
+    "phonetic": "nenu bhaaratadesham nundi vacchaanu.",
+    "english": "I am from India.",
+    "level": 2
+  },
+  {
+    "id": "s-41",
+    "native": "ఇది ఎక్కడ ఉంది?",
+    "iso": "idi ekkaḍa uṁdi?",
+    "phonetic": "idi ekkada undi?",
+    "english": "Where is this?",
+    "level": 1
+  },
+  {
+    "id": "s-42",
+    "native": "సమయం ఎంత అయింది?",
+    "iso": "samayaṁ eṁta ayiṁdi?",
+    "phonetic": "samayam enta ayindi?",
+    "english": "What time is it?",
+    "level": 1
+  },
+  {
+    "id": "s-43",
+    "native": "నాకు ఆకలిగా లేదు.",
+    "iso": "nāku ākaligā lēdu.",
+    "phonetic": "naaku aakaligaa ledu.",
+    "english": "I am not hungry.",
+    "level": 1
+  },
+  {
+    "id": "s-44",
+    "native": "నాకు దాహం వేస్తోంది.",
+    "iso": "nāku dāhaṁ vēstōṁdi.",
+    "phonetic": "naaku daaham vestondi.",
+    "english": "I am thirsty.",
+    "level": 1
+  },
+  {
+    "id": "s-45",
+    "native": "దయచేసి మళ్ళీ చెప్పండి.",
+    "iso": "dayacēsi maḷḷī ceppaṁḍi.",
+    "phonetic": "dayachesi mallee cheppandi.",
+    "english": "Please say it again.",
+    "level": 1
+  },
+  {
+    "id": "s-46",
+    "native": "నేను ఇంటికి వెళుతున్నాను.",
+    "iso": "nēnu iṁṭiki veḷutunnānu.",
+    "phonetic": "nenu intiki velutunnaanu.",
+    "english": "I am going home.",
+    "level": 1
+  },
+  {
+    "id": "s-47",
+    "native": "మేము సినిమాకు వెళ్తున్నాము.",
+    "iso": "mēmu sinimāku veḷtunnāmu.",
+    "phonetic": "memu sinimaaku veltunnaamu.",
+    "english": "We are going to the movie.",
+    "level": 1
+  },
+  {
+    "id": "s-48",
+    "native": "అతను డాక్టర్.",
+    "iso": "atanu ḍākṭar.",
+    "phonetic": "atanu daaktar.",
+    "english": "He is a doctor.",
+    "level": 1
+  },
+  {
+    "id": "s-49",
+    "native": "ఆమె ఉపాధ్యాయురాలు.",
+    "iso": "āme upādhyāyurālu.",
+    "phonetic": "aame upaadhyaayuraalu.",
+    "english": "She is a teacher.",
+    "level": 1
+  },
+  {
+    "id": "s-50",
+    "native": "ఈ పండు తియ్యగా ఉంది.",
+    "iso": "ī paṁḍu tiyyagā uṁdi.",
+    "phonetic": "ee pandu tiyyagaa undi.",
+    "english": "This fruit is sweet.",
+    "level": 2
+  },
+  {
+    "id": "s-51",
+    "native": "కాఫీ వేడిగా ఉంది.",
+    "iso": "kāphī vēḍigā uṁdi.",
+    "phonetic": "kaaphee vedigaa undi.",
+    "english": "The coffee is hot.",
+    "level": 1
+  },
+  {
+    "id": "s-52",
+    "native": "నాకు తెలుగు భాష చాలా ఇష్టం.",
+    "iso": "nāku telugu bhāṣa cālā iṣṭaṁ.",
+    "phonetic": "naaku telugu bhaasha chaalaa ishtam.",
+    "english": "I like the Telugu language very much.",
+    "level": 2
+  },
+  {
+    "id": "s-53",
+    "native": "మీ కుటుంబం ఎలా ఉంది?",
+    "iso": "mī kuṭuṁbaṁ elā uṁdi?",
+    "phonetic": "mee kutumbam elaa undi?",
+    "english": "How is your family?",
+    "level": 2
+  },
+  {
+    "id": "s-54",
+    "native": "అందరూ బాగున్నారు.",
+    "iso": "aṁdarū bāgunnāru.",
+    "phonetic": "andaroo baagunnaaru.",
+    "english": "Everyone is well.",
+    "level": 1
+  },
+  {
+    "id": "s-55",
+    "native": "నేను రోజూ చదువుతాను.",
+    "iso": "nēnu rōjū caduvutānu.",
+    "phonetic": "nenu rojoo chaduvutaanu.",
+    "english": "I study every day.",
+    "level": 1
+  },
+  {
+    "id": "s-56",
+    "native": "పిల్లవాడు నిద్రపోతున్నాడు.",
+    "iso": "pillavāḍu nidrapōtunnāḍu.",
+    "phonetic": "pillavaadu nidrapotunnaadu.",
+    "english": "The boy is sleeping.",
+    "level": 1
+  },
+  {
+    "id": "s-57",
+    "native": "కుక్క బయట ఉంది.",
+    "iso": "kukka bayaṭa uṁdi.",
+    "phonetic": "kukka bayata undi.",
+    "english": "The dog is outside.",
+    "level": 1
+  },
+  {
+    "id": "s-58",
+    "native": "పక్షులు ఆకాశంలో ఎగురుతున్నాయి.",
+    "iso": "pakṣulu ākāśaṁlō egurutunnāyi.",
+    "phonetic": "pakshulu aakaashamlo egurutunnaayi.",
+    "english": "The birds are flying in the sky.",
+    "level": 1
+  },
+  {
+    "id": "s-59",
+    "native": "మేము కలిసి భోజనం చేస్తాము.",
+    "iso": "mēmu kalisi bhōjanaṁ cēstāmu.",
+    "phonetic": "memu kalisi bhojanam chestaamu.",
+    "english": "We eat together.",
+    "level": 2
+  },
+  {
+    "id": "s-60",
+    "native": "ఈ పుస్తకం చాలా ఆసక్తికరంగా ఉంది.",
+    "iso": "ī pustakaṁ cālā āsaktikaraṁgā uṁdi.",
+    "phonetic": "ee pustakam chaalaa aasaktikarangaa undi.",
+    "english": "This book is very interesting.",
+    "level": 2
+  },
+  {
+    "id": "s-61",
+    "native": "నేను నీకు సహాయం చేస్తాను.",
+    "iso": "nēnu nīku sahāyaṁ cēstānu.",
+    "phonetic": "nenu neeku sahaayam chestaanu.",
+    "english": "I will help you.",
+    "level": 2
+  },
+  {
+    "id": "s-62",
+    "native": "దయచేసి కొంచెం ఆగండి.",
+    "iso": "dayacēsi koṁceṁ āgaṁḍi.",
+    "phonetic": "dayachesi konchem aagandi.",
+    "english": "Please wait a moment.",
+    "level": 1
+  },
+  {
+    "id": "s-63",
+    "native": "మీరు బాగా మాట్లాడుతారు.",
+    "iso": "mīru bāgā māṭlāḍutāru.",
+    "phonetic": "meeru baagaa maatlaadutaaru.",
+    "english": "You speak well.",
+    "level": 1
+  },
+  {
+    "id": "s-64",
+    "native": "నాకు ఈ ప్రదేశం నచ్చింది.",
+    "iso": "nāku ī pradēśaṁ nacciṁdi.",
+    "phonetic": "naaku ee pradesham nacchindi.",
+    "english": "I like this place.",
+    "level": 2
+  },
+  {
+    "id": "s-65",
+    "native": "వాతావరణం చాలా బాగుంది.",
+    "iso": "vātāvaraṇaṁ cālā bāguṁdi.",
+    "phonetic": "vaataavaranam chaalaa baagundi.",
+    "english": "The weather is very nice.",
+    "level": 1
+  },
+  {
+    "id": "s-66",
+    "native": "నేను రేపు పనికి వెళ్తాను.",
+    "iso": "nēnu rēpu paniki veḷtānu.",
+    "phonetic": "nenu repu paniki veltaanu.",
+    "english": "I will go to work tomorrow.",
+    "level": 2
+  },
+  {
+    "id": "s-67",
+    "native": "మాకు రెండు పిల్లలు ఉన్నారు.",
+    "iso": "māku reṁḍu pillalu unnāru.",
+    "phonetic": "maaku rendu pillalu unnaaru.",
+    "english": "We have two children.",
+    "level": 2
+  },
+  {
+    "id": "s-68",
+    "native": "దయచేసి తలుపు తెరవండి.",
+    "iso": "dayacēsi talupu teravaṁḍi.",
+    "phonetic": "dayachesi talupu teravandi.",
+    "english": "Please open the door.",
+    "level": 1
+  },
+  {
+    "id": "s-69",
+    "native": "ఇక్కడ కూర్చోవచ్చా?",
+    "iso": "ikkaḍa kūrcōvaccā?",
+    "phonetic": "ikkada koorchovacchaa?",
+    "english": "May I sit here?",
+    "level": 1
+  },
+  {
+    "id": "s-70",
+    "native": "నేను తెలుగు చదవగలను.",
+    "iso": "nēnu telugu cadavagalanu.",
+    "phonetic": "nenu telugu chadavagalanu.",
+    "english": "I can read Telugu.",
+    "level": 1
+  },
+  {
+    "id": "s-71",
+    "native": "నమస్కారము!",
+    "iso": "namaskāramu!",
+    "phonetic": "namaskaaramu!",
+    "english": "Hello!",
+    "level": 1
+  },
+  {
+    "id": "s-72",
+    "native": "అద్భుతం!",
+    "iso": "adbhutaṁ!",
+    "phonetic": "adbhutam!",
+    "english": "Wonderful!",
+    "level": 1
+  },
+  {
+    "id": "s-73",
+    "native": "అభినందనలు",
+    "iso": "abhinaṁdanalu",
+    "phonetic": "abhinandanalu",
+    "english": "Congratulations!",
+    "level": 1
+  },
+  {
+    "id": "s-74",
+    "native": "తప్పకుండా",
+    "iso": "tappakuṁḍā",
+    "phonetic": "tappakundaa",
+    "english": "Definitely!",
+    "level": 1
+  },
+  {
+    "id": "s-75",
+    "native": "తప్పు",
+    "iso": "tappu",
+    "phonetic": "tappu",
+    "english": "Wrong.",
+    "level": 1
+  },
+  {
+    "id": "s-76",
+    "native": "కాఫీ ఉంది.",
+    "iso": "kāphī uṁdi.",
+    "phonetic": "kaaphee undi.",
+    "english": "There's coffee.",
+    "level": 1
+  },
+  {
+    "id": "s-77",
+    "native": "మీరు రొమేనియన్లా?",
+    "iso": "mīru romēniyanlā?",
+    "phonetic": "meeru romeniyanlaa?",
+    "english": "Are you guys Romanian?",
+    "level": 1
+  },
+  {
+    "id": "s-78",
+    "native": "జాగ్రత్తగా చూస్తున్నావా?",
+    "iso": "jāgrattagā cūstunnāvā?",
+    "phonetic": "jaagrattagaa choostunnaavaa?",
+    "english": "Are you watching carefully?",
+    "level": 1
+  },
+  {
+    "id": "s-79",
+    "native": "వాళ్ళను మరచిపోయాము.",
+    "iso": "vāḷḷanu maracipōyāmu.",
+    "phonetic": "vaallanu marachipoyaamu.",
+    "english": "We forgot them.",
+    "level": 1
+  },
+  {
+    "id": "s-80",
+    "native": "మధ్యతరగతి అవస్థపడుతుంది.",
+    "iso": "madhyataragati avasthapaḍutuṁdi.",
+    "phonetic": "madhyataragati avasthapadutundi.",
+    "english": "The middle class is struggling.",
+    "level": 1
+  },
+  {
+    "id": "s-81",
+    "native": "వాళ్ళు పోలీసులు.",
+    "iso": "vāḷḷu pōlīsulu.",
+    "phonetic": "vaallu poleesulu.",
+    "english": "They're policemen.",
+    "level": 1
+  },
+  {
+    "id": "s-82",
+    "native": "మీరిద్దరూ సంగీతకారులా?",
+    "iso": "mīriddarū saṁgītakārulā?",
+    "phonetic": "meeriddaroo sangeetakaarulaa?",
+    "english": "Are you two musicians?",
+    "level": 1
+  },
+  {
+    "id": "s-83",
+    "native": "వాళ్లెవరు రాలేదు",
+    "iso": "vāḷlevaru rālēdu",
+    "phonetic": "vaallevaru raaledu",
+    "english": "None of them are present.",
+    "level": 1
+  },
+  {
+    "id": "s-84",
+    "native": "ఇంకేమి మిగల్లేదు",
+    "iso": "iṁkēmi migallēdu",
+    "phonetic": "inkemi migalledu",
+    "english": "There was nothing left.",
+    "level": 1
+  },
+  {
+    "id": "s-85",
+    "native": "నేను అంగీకరించను",
+    "iso": "nēnu aṁgīkariṁcanu",
+    "phonetic": "nenu angeekarinchanu",
+    "english": "I don't accept it.",
+    "level": 1
+  },
+  {
+    "id": "s-86",
+    "native": "కోపమొచ్చిందా ?",
+    "iso": "kōpamocciṁdā ?",
+    "phonetic": "kopamocchindaa ?",
+    "english": "Are you mad?",
+    "level": 1
+  },
+  {
+    "id": "s-87",
+    "native": "అవునా ?",
+    "iso": "avunā ?",
+    "phonetic": "avunaa ?",
+    "english": "Yes?",
+    "level": 1
+  },
+  {
+    "id": "s-88",
+    "native": "అతను పెట్టేసాడు",
+    "iso": "atanu peṭṭēsāḍu",
+    "phonetic": "atanu pettesaadu",
+    "english": "He hung up.",
+    "level": 1
+  },
+  {
+    "id": "s-89",
+    "native": "వాళ్ళు మృగాలు",
+    "iso": "vāḷḷu mr̥gālu",
+    "phonetic": "vaallu mrugaalu",
+    "english": "They're animals.",
+    "level": 1
+  },
+  {
+    "id": "s-90",
+    "native": "నువ్వు చేయగలవు",
+    "iso": "nuvvu cēyagalavu",
+    "phonetic": "nuvvu cheyagalavu",
+    "english": "Yes, you can.",
+    "level": 1
+  },
+  {
+    "id": "s-91",
+    "native": "అయ్యో! పడిపోయాడా!",
+    "iso": "ayyō! paḍipōyāḍā!",
+    "phonetic": "ayyo! padipoyaadaa!",
+    "english": "Aw, has he fallen!",
+    "level": 1
+  },
+  {
+    "id": "s-92",
+    "native": "అ! ఆశ్సర్యం!",
+    "iso": "a! āśsaryaṁ!",
+    "phonetic": "a! aashsaryam!",
+    "english": "Oh! Marvelous!",
+    "level": 1
+  },
+  {
+    "id": "s-93",
+    "native": "రాముకి ఇవ్వు.",
+    "iso": "rāmuki ivvu.",
+    "phonetic": "raamuki ivvu.",
+    "english": "Give this to Ramu.",
+    "level": 1
+  },
+  {
+    "id": "s-94",
+    "native": "అక్కడికి వెళ్ళు.",
+    "iso": "akkaḍiki veḷḷu.",
+    "phonetic": "akkadiki vellu.",
+    "english": "Go there.",
+    "level": 1
+  },
+  {
+    "id": "s-95",
+    "native": "టీ తీసుకురా.",
+    "iso": "ṭī tīsukurā.",
+    "phonetic": "tee teesukuraa.",
+    "english": "Bring tea.",
+    "level": 1
+  },
+  {
+    "id": "s-96",
+    "native": "పని పూర్తయిందా?",
+    "iso": "pani pūrtayiṁdā?",
+    "phonetic": "pani poortayindaa?",
+    "english": "Is the work done?",
+    "level": 1
+  },
+  {
+    "id": "s-97",
+    "native": "గులాబీ పూసిందా?",
+    "iso": "gulābī pūsiṁdā?",
+    "phonetic": "gulaabee poosindaa?",
+    "english": "Has the rose blossomed?",
+    "level": 1
+  },
+  {
+    "id": "s-98",
+    "native": "లత వచ్చిందా?",
+    "iso": "lata vacciṁdā?",
+    "phonetic": "lata vacchindaa?",
+    "english": "Has Lata come?",
+    "level": 1
+  },
+  {
+    "id": "s-99",
+    "native": "లలిత పిలిచింది.",
+    "iso": "lalita piliciṁdi.",
+    "phonetic": "lalita pilichindi.",
+    "english": "Lalita called.",
+    "level": 1
+  },
+  {
+    "id": "s-100",
+    "native": "పాప ఏడ్చింది.",
+    "iso": "pāpa ēḍciṁdi.",
+    "phonetic": "paapa edchindi.",
+    "english": "The baby cried.",
+    "level": 1
+  },
+  {
+    "id": "s-101",
+    "native": "సీత నవ్వింది.",
+    "iso": "sīta navviṁdi.",
+    "phonetic": "seeta navvindi.",
+    "english": "Sita smiled.",
+    "level": 1
+  },
+  {
+    "id": "s-102",
+    "native": "రాముడు వచ్చాడు.",
+    "iso": "rāmuḍu vaccāḍu.",
+    "phonetic": "raamudu vacchaadu.",
+    "english": "Ramudu came.",
+    "level": 1
+  },
+  {
+    "id": "s-103",
+    "native": "ఇది చదువు.",
+    "iso": "idi caduvu.",
+    "phonetic": "idi chaduvu.",
+    "english": "Read this.",
+    "level": 1
+  },
+  {
+    "id": "s-104",
+    "native": "అతడు రాముడు.",
+    "iso": "ataḍu rāmuḍu.",
+    "phonetic": "atadu raamudu.",
+    "english": "He is Ramudu.",
+    "level": 1
+  },
+  {
+    "id": "s-105",
+    "native": "తమ పేరు ఏమండి?",
+    "iso": "tama pēru ēmaṁḍi?",
+    "phonetic": "tama peru emandi?",
+    "english": "What's your name?",
+    "level": 1
+  },
+  {
+    "id": "s-106",
+    "native": "నీ పేరు ఏమి?",
+    "iso": "nī pēru ēmi?",
+    "phonetic": "nee peru emi?",
+    "english": "What is your name?",
+    "level": 1
+  },
+  {
+    "id": "s-107",
+    "native": "తను సాధించబోతుండగా వదిలిపెట్టేసింది.",
+    "iso": "tanu sādhiṁcabōtuṁḍagā vadilipeṭṭēsiṁdi.",
+    "phonetic": "tanu saadhinchabotundagaa vadilipettesindi.",
+    "english": "She let up just when she was almost there.",
+    "level": 1
+  },
+  {
+    "id": "s-108",
+    "native": "మేము చాలా భయపడుతున్నాము.",
+    "iso": "mēmu cālā bhayapaḍutunnāmu.",
+    "phonetic": "memu chaalaa bhayapadutunnaamu.",
+    "english": "We're really scared.",
+    "level": 1
+  },
+  {
+    "id": "s-109",
+    "native": "అది నువ్వే అనుకుంటా",
+    "iso": "adi nuvvē anukuṁṭā",
+    "phonetic": "adi nuvve anukuntaa",
+    "english": "I think it was you.",
+    "level": 1
+  },
+  {
+    "id": "s-110",
+    "native": "పేర్లన్నీ అక్షరక్రమంలో ఉన్నాయి.",
+    "iso": "pērlannī akṣarakramaṁlō unnāyi.",
+    "phonetic": "perlannee aksharakramamlo unnaayi.",
+    "english": "All the names are in alphabetical order.",
+    "level": 1
+  }
+]

@@ -1,9 +1,11 @@
 "use client";
 
-import { breakdownByWords, type Segment } from "@/lib/breakdown";
+import { breakdownByWords, type Akshara, type Segment, type SegmentKind } from "@/lib/breakdown";
+import { useLanguage } from "@/lib/language-context";
 import { useSettings } from "@/lib/romanization";
+import { NativeText } from "@/components/NativeText";
 
-const KIND_COLOR: Record<string, string> = {
+const KIND_COLOR: Record<SegmentKind, string> = {
     consonant: "text-violet-500 dark:text-violet-400",
     vowel: "text-sky-500 dark:text-sky-400",
     matra: "text-sky-500 dark:text-sky-400",
@@ -11,13 +13,20 @@ const KIND_COLOR: Record<string, string> = {
     anusvara: "text-amber-600 dark:text-amber-400",
     visarga: "text-amber-600 dark:text-amber-400",
     candrabindu: "text-amber-600 dark:text-amber-400",
+    nukta: "text-rose-500 dark:text-rose-400",
+    chillu: "text-violet-500 dark:text-violet-400",
+    special: "text-amber-600 dark:text-amber-400",
+    punctuation: "text-muted",
+    digit: "text-muted",
+    joiner: "text-muted",
     other: "text-muted",
 };
 
 /**
- * Per-character "Character Breakdown" of a Telugu word or sentence. When the
- * text has multiple words, each word's characters are grouped together with
- * its own romanization formula. Romanization respects the current scheme.
+ * Per-character "Character Breakdown" of a word or sentence in the current
+ * language. Each word is split into aksharas (syllable blocks) and then into
+ * the individual characters that make them up. Romanization respects the
+ * current scheme.
  */
 export function WordBreakdown({
     text,
@@ -29,11 +38,17 @@ export function WordBreakdown({
     className?: string;
 }) {
     const { scheme } = useSettings();
-    const groups = breakdownByWords(text);
+    const { language, alphabet } = useLanguage();
+    const groups = breakdownByWords(text, language, alphabet);
     const totalSegments = groups.reduce((n, g) => n + g.segments.length, 0);
     if (totalSegments < 2) return null;
 
     const pick = (s: { iso: string; phonetic: string }) => (scheme === "iso" ? s.iso : s.phonetic);
+    const formula = (aksharas: Akshara[]) =>
+        aksharas
+            .map((a) => pick(a))
+            .filter(Boolean)
+            .join(" + ");
     const multiWord = groups.length > 1;
 
     const renderSegments = (segments: Segment[]) => (
@@ -43,7 +58,7 @@ export function WordBreakdown({
                     key={i}
                     className="flex flex-col items-center rounded-xl border border-border bg-background p-3 text-center"
                 >
-                    <span className="telugu text-3xl leading-tight">{s.char}</span>
+                    <NativeText className="text-3xl leading-tight">{s.char}</NativeText>
                     <span className={`mt-1 text-sm font-semibold ${KIND_COLOR[s.kind]}`}>
                         {s.silent ? "(silent)" : pick(s)}
                     </span>
@@ -54,6 +69,18 @@ export function WordBreakdown({
             ))}
         </div>
     );
+
+    const renderAksharas = (aksharas: Akshara[]) =>
+        aksharas.length > 1 && (
+            <div className="mb-2 flex flex-wrap items-end justify-center gap-1.5" aria-label="Syllable blocks">
+                {aksharas.map((a, i) => (
+                    <span key={i} className="flex flex-col items-center rounded-lg bg-accent/10 px-2.5 py-1">
+                        <NativeText className="text-xl leading-tight">{a.text}</NativeText>
+                        <span className="text-xs font-semibold text-accent">{pick(a)}</span>
+                    </span>
+                ))}
+            </div>
+        );
 
     return (
         <div className={`rounded-2xl border border-border bg-card p-4 ${className}`}>
@@ -67,21 +94,18 @@ export function WordBreakdown({
                     >
                         {multiWord && (
                             <div className="mb-2 flex items-baseline justify-center gap-2">
-                                <span className="telugu text-xl">{group.word}</span>
-                                <span className="text-sm font-semibold text-accent">
-                                    {group.segments.map((s) => pick(s)).join(" + ")}
-                                </span>
+                                <NativeText className="text-xl">{group.word}</NativeText>
+                                <span className="text-sm font-semibold text-accent">{formula(group.aksharas)}</span>
                             </div>
                         )}
+                        {renderAksharas(group.aksharas)}
                         {renderSegments(group.segments)}
                     </div>
                 ))}
             </div>
 
             <div className="mt-3 rounded-lg bg-green-600/90 px-4 py-2 text-center font-semibold text-white">
-                {groups
-                    .map((g) => g.segments.map((s) => pick(s)).join(" + "))
-                    .join("   •   ")}
+                {groups.map((g) => formula(g.aksharas)).join("   •   ")}
             </div>
         </div>
     );

@@ -1,22 +1,34 @@
 "use client";
 
-import { useState } from "react";
-import {
-    VOWEL_CARDS,
-    CONSONANT_CARDS,
-    CONSONANTS,
-    MATRAS,
-    MODIFIERS,
-    CONJUNCTS,
-    gunintamFor,
-} from "@/data/alphabet";
+import { useMemo, useState } from "react";
 import { CardBrowser } from "@/components/CardBrowser";
+import { NativeText } from "@/components/NativeText";
+import { useLanguage } from "@/lib/language-context";
+import {
+    conjunctCards,
+    consonantCards,
+    gunintamFor,
+    matraExampleConsonant,
+    matraRows,
+    modifierCards,
+    vowelCards,
+} from "@/lib/alphabet";
 
 const TABS = ["Vowels", "Consonants", "Combinations", "Vowel signs", "Special"] as const;
 type Tab = (typeof TABS)[number];
 
 export function AlphabetExplorer() {
+    const { alphabet, language } = useLanguage();
     const [tab, setTab] = useState<Tab>("Vowels");
+    const vowels = useMemo(() => vowelCards(alphabet), [alphabet]);
+    const consonants = useMemo(() => consonantCards(alphabet), [alphabet]);
+    const special = useMemo(() => [...modifierCards(alphabet), ...conjunctCards(alphabet)], [alphabet]);
+
+    if (alphabet.vowels.length === 0 && alphabet.consonants.length === 0) {
+        return <p className="text-muted">The {language.name} alphabet is coming soon.</p>;
+    }
+
+    const firstConsonant = consonants[0];
 
     return (
         <div>
@@ -36,19 +48,27 @@ export function AlphabetExplorer() {
             {tab === "Vowels" && (
                 <>
                     <SectionNote>
-                        <strong>అచ్చులు (achchulu)</strong> — vowels stand alone at the start of a word.
+                        <strong>{alphabet.labels.vowels}</strong> — vowels stand alone at the start of a word or
+                        syllable.
                     </SectionNote>
-                    <CardBrowser cards={VOWEL_CARDS} categories={[]} />
+                    <CardBrowser cards={vowels} categories={[]} />
                 </>
             )}
 
             {tab === "Consonants" && (
                 <>
                     <SectionNote>
-                        <strong>హల్లులు (hallulu)</strong> — each consonant already carries an inherent
-                        “a” sound (క = “ka”).
+                        <strong>{alphabet.labels.consonants}</strong> — each consonant already carries an inherent
+                        “a” sound
+                        {firstConsonant && (
+                            <>
+                                {" "}
+                                (<NativeText>{firstConsonant.native}</NativeText> = “{firstConsonant.roman.phonetic}”)
+                            </>
+                        )}
+                        .
                     </SectionNote>
-                    <CardBrowser cards={CONSONANT_CARDS} categories={[]} />
+                    <CardBrowser cards={consonants} categories={[]} />
                 </>
             )}
 
@@ -59,9 +79,14 @@ export function AlphabetExplorer() {
             {tab === "Special" && (
                 <>
                     <SectionNote>
-                        Modifiers change a sound; conjuncts (ottulu) join two consonants.
+                        Modifiers change a sound; conjuncts (<strong>{alphabet.labels.conjuncts}</strong>) join two
+                        or more consonants.
                     </SectionNote>
-                    <CardBrowser cards={[...MODIFIERS, ...CONJUNCTS]} categories={["modifier", "conjunct"]} />
+                    {special.length ? (
+                        <CardBrowser cards={special} categories={["modifier", "conjunct"]} />
+                    ) : (
+                        <p className="text-muted">Coming soon.</p>
+                    )}
                 </>
             )}
         </div>
@@ -69,24 +94,31 @@ export function AlphabetExplorer() {
 }
 
 function Combinations() {
-    const [consonantId, setConsonantId] = useState(CONSONANTS[0].id);
-    const combos = gunintamFor(consonantId);
+    const { alphabet } = useLanguage();
+    const initial = alphabet.comboConsonants.find((id) => alphabet.consonants.some((c) => c.id === id)) ?? alphabet.consonants[0]?.id ?? "";
+    const [consonantId, setConsonantId] = useState(initial);
+    const combos = useMemo(() => gunintamFor(alphabet, consonantId), [alphabet, consonantId]);
+    const common = new Set(alphabet.comboConsonants);
 
     return (
         <div>
             <SectionNote>
-                <strong>గుణింతం (gunintam)</strong> — a consonant combined with each vowel sign. Pick a
-                consonant to see its full set.
+                <strong>{alphabet.labels.combinations}</strong> — a consonant combined with each vowel sign.
+                Pick a consonant to see its full set (common ones are highlighted).
             </SectionNote>
             <div className="mb-4 flex flex-wrap gap-1.5">
-                {CONSONANTS.map((c) => (
+                {alphabet.consonants.map((c) => (
                     <button
                         key={c.id}
                         onClick={() => setConsonantId(c.id)}
-                        className={`telugu rounded-lg px-3 py-1 text-lg transition ${consonantId === c.id ? "bg-accent text-white" : "border border-border hover:bg-accent/10"
+                        className={`rounded-lg px-3 py-1 text-lg transition ${consonantId === c.id
+                            ? "bg-accent text-white"
+                            : common.has(c.id)
+                                ? "border border-accent/50 hover:bg-accent/10"
+                                : "border border-border hover:bg-accent/10"
                             }`}
                     >
-                        {c.telugu}
+                        <NativeText>{c.native}</NativeText>
                     </button>
                 ))}
             </div>
@@ -96,31 +128,52 @@ function Combinations() {
 }
 
 function MatraTable() {
+    const { alphabet } = useLanguage();
+    const example = matraExampleConsonant(alphabet);
+    const rows = matraRows(alphabet);
+
     return (
         <div>
             <SectionNote>
                 Vowel signs (matras) attach to a consonant to change its vowel. The first row is the
                 inherent “a”.
             </SectionNote>
-            <div className="overflow-hidden rounded-xl border border-border">
+            <div className="overflow-x-auto rounded-xl border border-border">
                 <table className="w-full text-left text-sm">
                     <thead className="bg-card">
                         <tr>
                             <th className="px-4 py-2">Vowel</th>
                             <th className="px-4 py-2">Sign</th>
-                            <th className="px-4 py-2">Example (with క)</th>
+                            <th className="px-4 py-2">
+                                Example{example && (
+                                    <>
+                                        {" "}(with <NativeText>{example.native}</NativeText>)
+                                    </>
+                                )}
+                            </th>
                             <th className="px-4 py-2">Reads as</th>
                         </tr>
                     </thead>
                     <tbody>
-                        {MATRAS.map((m) => (
+                        {rows.map((m) => (
                             <tr key={m.id} className="border-t border-border">
-                                <td className="telugu px-4 py-2 text-xl">{m.baseVowel}</td>
-                                <td className="telugu px-4 py-2 text-xl">{m.sign}</td>
-                                <td className="telugu px-4 py-2 text-xl">
-                                    {"క" + (m.sign.startsWith("(") ? "" : m.sign)}
+                                <td className="px-4 py-2 text-xl">
+                                    <NativeText>{m.baseVowel}</NativeText>
                                 </td>
-                                <td className="px-4 py-2 text-amber-700 dark:text-amber-300">k{m.phonetic}</td>
+                                <td className="px-4 py-2 text-xl">
+                                    {m.sign ? (
+                                        <NativeText>{m.sign}</NativeText>
+                                    ) : (
+                                        <span className="text-sm text-muted">(none / inherent a)</span>
+                                    )}
+                                </td>
+                                <td className="px-4 py-2 text-xl">
+                                    {example && <NativeText>{example.native + m.sign}</NativeText>}
+                                </td>
+                                <td className="px-4 py-2 text-amber-700 dark:text-amber-300">
+                                    {example ? example.onsetPhonetic : ""}
+                                    {m.phonetic}
+                                </td>
                             </tr>
                         ))}
                     </tbody>

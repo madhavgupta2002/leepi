@@ -51,7 +51,9 @@ export function SettingsPanel() {
                         <label className="flex items-center justify-between gap-2 text-sm">
                             <span>
                                 Pronunciation audio
-                                <span className="block text-xs text-muted">Uses your device&apos;s Telugu voice</span>
+                                <span className="block text-xs text-muted">
+                                    Uses your device&apos;s voice for the language when available
+                                </span>
                             </span>
                             <Toggle on={audio} onClick={toggleAudio} />
                         </label>

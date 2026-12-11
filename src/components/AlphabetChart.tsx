@@ -1,37 +1,29 @@
 "use client";
 
-import { VOWELS, CONSONANTS } from "@/data/alphabet";
+import { useLanguage } from "@/lib/language-context";
+import { consonantGroups } from "@/lib/alphabet";
 import { useSettings } from "@/lib/romanization";
+import { NativeText } from "@/components/NativeText";
 
 /** Compact reference sheet of vowels + consonants for quick lookup during quizzes. */
 export function AlphabetChart() {
     const { scheme } = useSettings();
+    const { alphabet } = useLanguage();
     const roman = (iso: string, phonetic: string) => (scheme === "iso" ? iso : phonetic);
-
-    // Group consonants by articulation group, preserving table order.
-    const groups: { group: string; items: typeof CONSONANTS }[] = [];
-    for (const c of CONSONANTS) {
-        let g = groups.find((x) => x.group === c.group);
-        if (!g) {
-            g = { group: c.group, items: [] };
-            groups.push(g);
-        }
-        g.items.push(c);
-    }
+    const groups = consonantGroups(alphabet);
 
     return (
         <div className="space-y-5 text-center">
             <section>
                 <h4 className="mb-2 text-left text-xs font-semibold uppercase tracking-wide text-muted">
-                    Vowels (అచ్చులు)
+                    {alphabet.labels.vowels}
                 </h4>
                 <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-5">
-                    {VOWELS.map((v) => (
-                        <div
-                            key={v.id}
-                            className="rounded-lg border border-border bg-card px-1 py-1.5"
-                        >
-                            <div className="telugu text-2xl leading-none">{v.telugu}</div>
+                    {alphabet.vowels.map((v) => (
+                        <div key={v.id} className="rounded-lg border border-border bg-card px-1 py-1.5">
+                            <NativeText as="div" className="text-2xl leading-none">
+                                {v.native}
+                            </NativeText>
                             <div className="mt-1 text-[10px] text-muted">{roman(v.iso, v.phonetic)}</div>
                         </div>
                     ))}
@@ -45,14 +37,11 @@ export function AlphabetChart() {
                     </h4>
                     <div className="grid grid-cols-4 gap-1.5 sm:grid-cols-5">
                         {g.items.map((c) => (
-                            <div
-                                key={c.id}
-                                className="rounded-lg border border-border bg-card px-1 py-1.5"
-                            >
-                                <div className="telugu text-2xl leading-none">{c.telugu}</div>
-                                <div className="mt-1 text-[10px] text-muted">
-                                    {roman(c.onsetIso, c.onsetPhonetic)}
-                                </div>
+                            <div key={c.id} className="rounded-lg border border-border bg-card px-1 py-1.5">
+                                <NativeText as="div" className="text-2xl leading-none">
+                                    {c.native}
+                                </NativeText>
+                                <div className="mt-1 text-[10px] text-muted">{roman(c.onsetIso, c.onsetPhonetic)}</div>
                             </div>
                         ))}
                     </div>

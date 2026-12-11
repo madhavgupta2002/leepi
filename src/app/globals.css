@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Word lists contain ids like "w-972"; don't let Tailwind turn them into utilities. */
+@source not "../data";
+
 :root {
   --background: #f7f6f3;
   --foreground: #1c1917;
@@ -18,7 +21,7 @@
   --color-muted: var(--muted);
   --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
-  --font-telugu: var(--font-telugu);
+  --font-native: var(--font-native);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -39,8 +42,27 @@ body {
   font-family: var(--font-geist-sans), system-ui, sans-serif;
 }
 
-.telugu {
-  font-family: var(--font-telugu), "Noto Sans Telugu", system-ui, sans-serif;
+/* Per-language script font. Any element with data-lang (the [lang] layout
+   wrapper, nav, language picker cards) sets --font-native for its subtree.
+   Latin UI text keeps Geist; native-script glyphs fall through to the Noto
+   font of the current script even outside .native elements. */
+[data-lang="te"] { --font-native: var(--font-telugu), "Noto Sans Telugu"; }
+[data-lang="hi"],
+[data-lang="mr"] { --font-native: var(--font-devanagari), "Noto Sans Devanagari"; }
+[data-lang="gu"] { --font-native: var(--font-gujarati), "Noto Sans Gujarati"; }
+[data-lang="bn"] { --font-native: var(--font-bengali), "Noto Sans Bengali"; }
+[data-lang="pa"] { --font-native: var(--font-gurmukhi), "Noto Sans Gurmukhi"; }
+[data-lang="ta"] { --font-native: var(--font-tamil), "Noto Sans Tamil"; }
+[data-lang="kn"] { --font-native: var(--font-kannada), "Noto Sans Kannada"; }
+[data-lang="ml"] { --font-native: var(--font-malayalam), "Noto Sans Malayalam"; }
+
+[data-lang] {
+  font-family: var(--font-geist-sans), var(--font-native), system-ui, sans-serif;
+}
+
+.native {
+  font-family: var(--font-native), system-ui, sans-serif;
+  /* Indic scripts stack marks above and below the line. */
   line-height: 1.5;
 }
 

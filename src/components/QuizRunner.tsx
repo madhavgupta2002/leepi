@@ -8,15 +8,18 @@ import { SpeakButton } from "@/components/SpeakButton";
 import { ProgressBar } from "@/components/ProgressBar";
 import { WordBreakdown } from "@/components/WordBreakdown";
 import { AlphabetChart } from "@/components/AlphabetChart";
+import { NativeText } from "@/components/NativeText";
+import { useLanguage } from "@/lib/language-context";
+import { promptSizeClass } from "@/lib/glyph";
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
 
-/** The Telugu text relevant to a question, for the character breakdown. */
-function teluguOf(q: QuizQuestion): string | null {
-    if (q.promptIsTelugu) return q.prompt;
+/** The native-script text relevant to a question, for the character breakdown. */
+function nativeOf(q: QuizQuestion): string | null {
+    if (q.promptIsNative) return q.prompt;
     if (q.speak) return q.speak;
-    const teluguOpt = q.options.find((o) => o.isTelugu && o.correct) ?? q.options.find((o) => o.isTelugu);
-    return teluguOpt?.label ?? null;
+    const nativeOpt = q.options.find((o) => o.isNative && o.correct) ?? q.options.find((o) => o.isNative);
+    return nativeOpt?.label ?? null;
 }
 
 export function QuizRunner({
@@ -32,12 +35,13 @@ export function QuizRunner({
 }) {
     const { recordAnswer, recordQuiz } = useProgress();
     const { audio, autoSpeak, pickRoman } = useSettings();
+    const { language, alphabet } = useLanguage();
     // One chosen option id per question (null = unanswered).
     const [answers, setAnswers] = useState<(string | null)[]>(() => questions.map(() => null));
     const [index, setIndex] = useState(0);
     const [done, setDone] = useState(false);
     const [showChart, setShowChart] = useState(false);
-    const chartAvailable = section === "alphabet";
+    const chartAvailable = section === "alphabet" && alphabet.vowels.length + alphabet.consonants.length > 0;
 
     const total = questions.length;
     const current = questions[index];
@@ -55,17 +59,17 @@ export function QuizRunner({
 
     const allAnswered = answers.every((a) => a !== null);
 
-    // Auto-play audio prompts always; auto-play any question's Telugu when the
+    // Auto-play audio prompts always; auto-play any question's native text when the
     // global auto-speak setting is on.
     useEffect(() => {
         if (done || !current) return;
-        const text = current.speak ?? (autoSpeak && audio ? teluguOf(current) : null);
+        const text = current.speak ?? (autoSpeak && audio ? nativeOf(current) : null);
         if (!text) return;
         const t = setTimeout(() => {
-            import("@/lib/speech").then((m) => m.speakTelugu(text));
+            import("@/lib/speech").then((m) => m.speak(text, language));
         }, 250);
         return () => clearTimeout(t);
-    }, [current, done, autoSpeak, audio]);
+    }, [current, done, autoSpeak, audio, language]);
 
     const choose = useCallback(
         (opt: QuizOption) => {
@@ -164,9 +168,11 @@ export function QuizRunner({
 
             {/* Prompt */}
             <div className="mb-5 rounded-2xl border border-border bg-card p-6 text-center">
-                {current.promptIsTelugu ? (
+                {current.promptIsNative ? (
                     <div className="flex flex-col items-center gap-3">
-                        <div className="telugu text-5xl sm:text-6xl">{current.prompt}</div>
+                        <NativeText as="div" className={`max-w-full wrap-break-word ${promptSizeClass(current.prompt, language)}`}>
+                            {current.prompt}
+                        </NativeText>
                         <div className="flex items-center gap-2">
                             <SpeakButton text={current.speak ?? current.prompt} size="sm" />
                             {current.promptRoman && <Romanized roman={current.promptRoman} />}
@@ -179,7 +185,10 @@ export function QuizRunner({
                     </div>
                 ) : (
                     <p className="text-lg font-medium">
-                        {current.promptRoman ? pickRoman(current.promptRoman) : current.prompt}
+                        {/* Romanized prompts follow the live scheme; English prompts show as-is. */}
+                        {current.mode === "roman-to-native" && current.promptRoman
+                            ? pickRoman(current.promptRoman)
+                            : current.prompt}
                     </p>
                 )}
             </div>
@@ -221,9 +230,11 @@ export function QuizRunner({
                             >
                                 {LETTERS[i]}
                             </span>
-                            <span className={`flex-1 ${opt.isTelugu ? "telugu text-3xl" : "text-lg font-medium"}`}>
-                                {opt.label}
-                            </span>
+                            {opt.isNative ? (
+                                <NativeText className="min-w-0 flex-1 wrap-break-word text-3xl">{opt.label}</NativeText>
+                            ) : (
+                                <span className="flex-1 text-lg font-medium">{opt.label}</span>
+                            )}
                             {reveal && opt.correct && <span className="text-base">✓</span>}
                             {reveal && !opt.correct && isChosen && <span className="text-base">✕</span>}
                         </button>
@@ -240,7 +251,7 @@ export function QuizRunner({
                         </p>
                         {current.explanation && <p className="mt-1 text-sm text-muted">{current.explanation}</p>}
                     </div>
-                    {teluguOf(current) && <WordBreakdown text={teluguOf(current)!} />}
+                    {nativeOf(current) && <WordBreakdown text={nativeOf(current)!} />}
                 </div>
             )}
 
@@ -358,27 +369,31 @@ function QuizReview({
                                 <span className="text-xs text-muted">Question {i + 1}</span>
                             </div>
 
-                            <p className={`mt-2 ${q.promptIsTelugu ? "telugu text-2xl" : "font-medium"}`}>{q.prompt}</p>
+                            {q.promptIsNative ? (
+                                <NativeText as="p" className="mt-2 text-2xl">
+                                    {q.prompt}
+                                </NativeText>
+                            ) : (
+                                <p className="mt-2 font-medium">{q.prompt}</p>
+                            )}
 
                             <div className="mt-3 space-y-1.5 text-sm">
                                 <div className="flex flex-wrap items-center gap-2">
                                     <span className="text-muted">Correct:</span>
-                                    <span
-                                        className={`rounded-md bg-green-500/15 px-2 py-0.5 font-medium text-green-700 dark:text-green-300 ${correctOpt?.isTelugu ? "telugu text-lg" : ""
-                                            }`}
-                                    >
-                                        {correctOpt?.label}
-                                    </span>
+                                    <OptionLabel
+                                        option={correctOpt}
+                                        className="rounded-md bg-green-500/15 px-2 py-0.5 font-medium text-green-700 dark:text-green-300"
+                                    />
                                 </div>
                                 {!isCorrect && (
                                     <div className="flex flex-wrap items-center gap-2">
                                         <span className="text-muted">Your answer:</span>
-                                        <span
+                                        <OptionLabel
+                                            option={chosenOpt}
+                                            fallback="— skipped"
                                             className={`rounded-md px-2 py-0.5 font-medium ${chosenOpt ? "bg-red-500/15 text-red-700 dark:text-red-300" : "bg-border text-muted"
-                                                } ${chosenOpt?.isTelugu ? "telugu text-lg" : ""}`}
-                                        >
-                                            {chosenOpt?.label ?? "— skipped"}
-                                        </span>
+                                                }`}
+                                        />
                                     </div>
                                 )}
                             </div>
@@ -390,4 +405,9 @@ function QuizReview({
             </ol>
         </div>
     );
+}
+
+function OptionLabel({ option, className, fallback = "" }: { option?: QuizOption; className: string; fallback?: string }) {
+    if (option?.isNative) return <NativeText className={`${className} text-lg`}>{option.label}</NativeText>;
+    return <span className={className}>{option?.label ?? fallback}</span>;
 }

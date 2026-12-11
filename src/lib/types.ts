@@ -1,4 +1,5 @@
-// Shared domain types for the Telugu reading app.
+// Shared domain types for the Leepi reading app.
+import type { LangCode } from "@/lib/languages";
 
 export type RomanScheme = "phonetic" | "iso";
 
@@ -14,8 +15,8 @@ export interface Roman {
 export interface Card {
     id: string;
     section: Section;
-    /** Telugu script text (the thing being learned to read). */
-    telugu: string;
+    /** Native-script text (the thing being learned to read). */
+    native: string;
     /** Romanization in both schemes. */
     roman: Roman;
     /** English meaning / gloss (empty for pure letters that have no meaning). */
@@ -24,18 +25,18 @@ export interface Card {
     category?: string;
     /** Optional illustrative example (used by alphabet letters). */
     example?: {
-        telugu: string;
+        native: string;
         roman: Roman;
         english: string;
     };
 }
 
 export type QuizMode =
-    | "te-to-roman" // show Telugu, choose romanization
-    | "roman-to-te" // show romanization, choose Telugu
-    | "te-to-en" // show Telugu, choose English meaning
-    | "en-to-te" // show English, choose Telugu
-    | "audio-to-te"; // hear pronunciation, choose Telugu
+    | "native-to-roman" // show native script, choose romanization
+    | "roman-to-native" // show romanization, choose native script
+    | "native-to-en" // show native script, choose English meaning
+    | "en-to-native" // show English, choose native script
+    | "audio-to-native"; // hear pronunciation, choose native script
 
 export interface QuizOption {
     id: string;
@@ -43,8 +44,8 @@ export interface QuizOption {
     label: string;
     /** True for the single correct option. */
     correct: boolean;
-    /** When true, the label is Telugu script (affects font + romanize toggle). */
-    isTelugu: boolean;
+    /** When true, the label is native script (affects font + romanize toggle). */
+    isNative: boolean;
 }
 
 export interface QuizQuestion {
@@ -52,11 +53,11 @@ export interface QuizQuestion {
     mode: QuizMode;
     /** The prompt text shown to the user. */
     prompt: string;
-    /** True when the prompt is Telugu script. */
-    promptIsTelugu: boolean;
-    /** For audio questions, the Telugu text to speak. */
+    /** True when the prompt is native script. */
+    promptIsNative: boolean;
+    /** For audio questions, the native text to speak. */
     speak?: string;
-    /** Romanization of the prompt, revealed via the toggle when prompt is Telugu. */
+    /** Romanization of the prompt, revealed via the toggle when prompt is native script. */
     promptRoman?: Roman;
     options: QuizOption[];
     /** Id of the source card, for progress tracking. */
@@ -84,6 +85,8 @@ export interface ItemMastery {
 }
 
 export interface QuizResult {
+    /** Language the quiz was taken in (missing on results migrated from the Telugu-only app). */
+    lang?: LangCode;
     section: Section;
     mode: string;
     total: number;
@@ -97,6 +100,6 @@ export interface ProgressState {
     streak: {
         current: number;
         longest: number;
-        lastStudyDay: string; // YYYY-MM-DD
+        lastStudyDay: string; // YYYY-MM-DD in the learner's local time zone
     };
 }

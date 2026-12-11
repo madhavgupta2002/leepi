@@ -1,19 +1,20 @@
 "use client";
 
 import { useProgress, masteryFraction, masteredCount, resultsForSection } from "@/lib/progress";
-import { ALPHABET_CARDS } from "@/data/alphabet";
-import { WORD_CARDS, SENTENCE_CARDS } from "@/lib/corpus";
+import { useLanguage } from "@/lib/language-context";
 import { ProgressBar } from "@/components/ProgressBar";
-import type { Section } from "@/lib/types";
+import type { ProgressState, Section } from "@/lib/types";
 
-const SECTIONS: { key: Section; label: string; ids: string[] }[] = [
-    { key: "alphabet", label: "Alphabet", ids: ALPHABET_CARDS.map((c) => c.id) },
-    { key: "words", label: "Words", ids: WORD_CARDS.map((c) => c.id) },
-    { key: "sentences", label: "Sentences", ids: SENTENCE_CARDS.map((c) => c.id) },
-];
+export interface ProgressSection {
+    key: Section;
+    label: string;
+    /** Item ids counted towards this section's mastery (computed on the server). */
+    ids: string[];
+}
 
-export function ProgressDashboard() {
+export function ProgressDashboard({ sections }: { sections: ProgressSection[] }) {
     const { state, hydrated, reset } = useProgress();
+    const { language } = useLanguage();
 
     if (!hydrated) {
         return <p className="text-muted">Loading your progress…</p>;
@@ -38,7 +39,7 @@ export function ProgressDashboard() {
             <section>
                 <h2 className="mb-3 font-bold">Mastery by section</h2>
                 <div className="space-y-4">
-                    {SECTIONS.map((s) => (
+                    {sections.map((s) => (
                         <div key={s.key} className="rounded-xl border border-border bg-card p-4">
                             <div className="mb-2 flex items-center justify-between">
                                 <span className="font-medium">{s.label}</span>
@@ -47,7 +48,7 @@ export function ProgressDashboard() {
                                 </span>
                             </div>
                             <ProgressBar value={masteryFraction(state, s.ids)} />
-                            <RecentResults section={s.key} />
+                            <RecentResults state={state} section={s.key} />
                         </div>
                     ))}
                 </div>
@@ -60,7 +61,7 @@ export function ProgressDashboard() {
                 ) : (
                     <ul className="mt-2 divide-y divide-border text-sm">
                         {state.results.slice(0, 10).map((r, i) => (
-                            <li key={i} className="flex items-center justify-between py-2">
+                            <li key={i} className="flex items-center justify-between gap-3 py-2">
                                 <span className="capitalize">{r.section}</span>
                                 <span className="text-muted">{r.mode}</span>
                                 <span className="font-medium text-accent">
@@ -74,18 +75,17 @@ export function ProgressDashboard() {
 
             <button
                 onClick={() => {
-                    if (confirm("Reset all progress? This cannot be undone.")) reset();
+                    if (confirm(`Reset all ${language.name} progress? This cannot be undone.`)) reset();
                 }}
                 className="rounded-lg border border-red-400/50 px-4 py-2 text-sm font-medium text-red-600 transition hover:bg-red-500/10"
             >
-                Reset all progress
+                Reset {language.name} progress
             </button>
         </div>
     );
 }
 
-function RecentResults({ section }: { section: Section }) {
-    const { state } = useProgress();
+function RecentResults({ state, section }: { state: ProgressState; section: Section }) {
     const results = resultsForSection(state, section).slice(0, 5);
     if (results.length === 0) return null;
     return (

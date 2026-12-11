@@ -18,7 +18,7 @@ export function RomajiToggle({ className = "" }: { className?: string }) {
                 } ${className}`}
         >
             <span aria-hidden>{globalReveal ? "👁" : "🚫"}</span>
-            <span className="hidden sm:inline">Romaji</span>
+            <span className="hidden sm:inline">Romanization</span>
         </button>
     );
 }

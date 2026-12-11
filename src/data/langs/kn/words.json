@@ -1,0 +1,6680 @@
+[
+  {
+    "id": "w-3",
+    "native": "ಮನೆ",
+    "iso": "mane",
+    "phonetic": "mane",
+    "english": "house",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-4",
+    "native": "ನೊಣ",
+    "iso": "noṇa",
+    "phonetic": "nona",
+    "english": "fly (insect)",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-5",
+    "native": "ಅಳಿಲು",
+    "iso": "aḷilu",
+    "phonetic": "alilu",
+    "english": "squirrel",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-6",
+    "native": "ತೂಗುಯ್ಯಾಲೆ",
+    "iso": "tūguyyāle",
+    "phonetic": "tooguyyaale",
+    "english": "cradle",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-7",
+    "native": "ಋಷಿ",
+    "iso": "r̥ṣi",
+    "phonetic": "rushi",
+    "english": "sage",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-8",
+    "native": "ಇಲಿ",
+    "iso": "ili",
+    "phonetic": "ili",
+    "english": "rat",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-10",
+    "native": "ಐದು",
+    "iso": "aidu",
+    "phonetic": "aidu",
+    "english": "five",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-11",
+    "native": "ಒಂಟೆ",
+    "iso": "oṁṭe",
+    "phonetic": "onte",
+    "english": "camel",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-12",
+    "native": "ಹಡಗು",
+    "iso": "haḍagu",
+    "phonetic": "hadagu",
+    "english": "ship",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-13",
+    "native": "ಔಷಧ",
+    "iso": "auṣadha",
+    "phonetic": "aushadha",
+    "english": "medicine",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-14",
+    "native": "ಅಂಬರ",
+    "iso": "aṁbara",
+    "phonetic": "ambara",
+    "english": "sky",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-16",
+    "native": "ಕದಿರು",
+    "iso": "kadiru",
+    "phonetic": "kadiru",
+    "english": "spike",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-17",
+    "native": "ಖಡ್ಗ",
+    "iso": "khaḍga",
+    "phonetic": "khadga",
+    "english": "sword",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-18",
+    "native": "ಬುಟ್ಟಿ",
+    "iso": "buṭṭi",
+    "phonetic": "butti",
+    "english": "basket",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-19",
+    "native": "ಘಟ",
+    "iso": "ghaṭa",
+    "phonetic": "ghata",
+    "english": "vessel",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-20",
+    "native": "ವಾಙ್ಮಯ",
+    "iso": "vāṅmaya",
+    "phonetic": "vaangmaya",
+    "english": "literature",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-21",
+    "native": "ಚಳಿ",
+    "iso": "caḷi",
+    "phonetic": "chali",
+    "english": "chill",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-22",
+    "native": "ಛತ್ರಿ",
+    "iso": "chatri",
+    "phonetic": "chhatri",
+    "english": "umbrella",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-23",
+    "native": "ಜಡೆ",
+    "iso": "jaḍe",
+    "phonetic": "jade",
+    "english": "plait",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-24",
+    "native": "ಮೀನು",
+    "iso": "mīnu",
+    "phonetic": "meenu",
+    "english": "fish",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-25",
+    "native": "ಯಜ್ಞ",
+    "iso": "yajña",
+    "phonetic": "yagna",
+    "english": "ritual",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-26",
+    "native": "ಟಪಾ",
+    "iso": "ṭapā",
+    "phonetic": "tapaa",
+    "english": "post",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-27",
+    "native": "ಕಂಠ",
+    "iso": "kaṁṭha",
+    "phonetic": "kantha",
+    "english": "throat",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-28",
+    "native": "ಡಬ್ಬ",
+    "iso": "ḍabba",
+    "phonetic": "dabba",
+    "english": "box",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-29",
+    "native": "ಡ್ರಮ್",
+    "iso": "ḍram",
+    "phonetic": "dram",
+    "english": "drum",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-30",
+    "native": "ವೀಣೆ",
+    "iso": "vīṇe",
+    "phonetic": "veene",
+    "english": "musical instrument",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-32",
+    "native": "ರಥ",
+    "iso": "ratha",
+    "phonetic": "ratha",
+    "english": "chariot",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-33",
+    "native": "ದಂಡೆ",
+    "iso": "daṁḍe",
+    "phonetic": "dande",
+    "english": "garland",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-34",
+    "native": "ಧನಸ್ಸು",
+    "iso": "dhanassu",
+    "phonetic": "dhanassu",
+    "english": "bow",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-35",
+    "native": "ಬಸವನಹುಳು",
+    "iso": "basavanahuḷu",
+    "phonetic": "basavanahulu",
+    "english": "snail",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-36",
+    "native": "ಹಲಗೆ",
+    "iso": "halage",
+    "phonetic": "halage",
+    "english": "slate",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-37",
+    "native": "ಹಣ್ಣು",
+    "iso": "haṇṇu",
+    "phonetic": "hannu",
+    "english": "fruit",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-38",
+    "native": "ಬಂಡಿ",
+    "iso": "baṁḍi",
+    "phonetic": "bandi",
+    "english": "cart",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-39",
+    "native": "ಭಟ",
+    "iso": "bhaṭa",
+    "phonetic": "bhata",
+    "english": "soldier",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-40",
+    "native": "ಜ್ವಾಲೆ",
+    "iso": "jvāle",
+    "phonetic": "jvaale",
+    "english": "flame",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-41",
+    "native": "ಯಂತ್ರ",
+    "iso": "yaṁtra",
+    "phonetic": "yantra",
+    "english": "machine",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-42",
+    "native": "ರತ್ನ",
+    "iso": "ratna",
+    "phonetic": "ratna",
+    "english": "gem",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-43",
+    "native": "ಲತೆ",
+    "iso": "late",
+    "phonetic": "late",
+    "english": "creeper",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-44",
+    "native": "ತಾಳ",
+    "iso": "tāḷa",
+    "phonetic": "taala",
+    "english": "lock",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-45",
+    "native": "ಬಲೆ",
+    "iso": "bale",
+    "phonetic": "bale",
+    "english": "net",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-46",
+    "native": "ಶಂಖ",
+    "iso": "śaṁkha",
+    "phonetic": "shankha",
+    "english": "conch",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-48",
+    "native": "ಚೀಲ",
+    "iso": "cīla",
+    "phonetic": "cheela",
+    "english": "bag",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-50",
+    "native": "ವೃಕ್ಷ",
+    "iso": "vr̥kṣa",
+    "phonetic": "vruksha",
+    "english": "tree",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-51",
+    "native": "ಗರಗಸ",
+    "iso": "garagasa",
+    "phonetic": "garagasa",
+    "english": "saw",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-52",
+    "native": "ಅಲೆ",
+    "iso": "ale",
+    "phonetic": "ale",
+    "english": "wave",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-54",
+    "native": "ಅಡವಿ",
+    "iso": "aḍavi",
+    "phonetic": "adavi",
+    "english": "forest",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-57",
+    "native": "ಸುಸ್ತು",
+    "iso": "sustu",
+    "phonetic": "sustu",
+    "english": "tiresome",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-58",
+    "native": "ಅನುಮತಿ",
+    "iso": "anumati",
+    "phonetic": "anumati",
+    "english": "permission",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-59",
+    "native": "ಆಟ",
+    "iso": "āṭa",
+    "phonetic": "aata",
+    "english": "game",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-60",
+    "native": "ಆರು",
+    "iso": "āru",
+    "phonetic": "aaru",
+    "english": "six",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-61",
+    "native": "ಎಲೆಗಳು",
+    "iso": "elegaḷu",
+    "phonetic": "elegalu",
+    "english": "leaves",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-62",
+    "native": "ಹಸಿವು",
+    "iso": "hasivu",
+    "phonetic": "hasivu",
+    "english": "hunger",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-64",
+    "native": "ಆಕಾಶ",
+    "iso": "ākāśa",
+    "phonetic": "aakaasha",
+    "english": "sky",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-65",
+    "native": "ಆಲಯ",
+    "iso": "ālaya",
+    "phonetic": "aalaya",
+    "english": "temple",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-66",
+    "native": "ಭೂಮಿ",
+    "iso": "bhūmi",
+    "phonetic": "bhoomi",
+    "english": "earth",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-67",
+    "native": "ಸ್ತ್ರೀ",
+    "iso": "strī",
+    "phonetic": "stree",
+    "english": "lady",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-68",
+    "native": "ಇಟ್ಟಿಗೆ",
+    "iso": "iṭṭige",
+    "phonetic": "ittige",
+    "english": "brick",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-69",
+    "native": "ಮರಳು",
+    "iso": "maraḷu",
+    "phonetic": "maralu",
+    "english": "sand",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-71",
+    "native": "ಇತ್ತೀಚೆಗೆ",
+    "iso": "ittīcege",
+    "phonetic": "itteechege",
+    "english": "recently",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-72",
+    "native": "ಈ ಕಡೆ",
+    "iso": "ī kaḍe",
+    "phonetic": "ee kade",
+    "english": "this side",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-73",
+    "native": "ಈಜು",
+    "iso": "īju",
+    "phonetic": "eeju",
+    "english": "swim",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-74",
+    "native": "ಗರಿಗಳು",
+    "iso": "garigaḷu",
+    "phonetic": "garigalu",
+    "english": "feathers",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-75",
+    "native": "ಈಟಿ",
+    "iso": "īṭi",
+    "phonetic": "eeti",
+    "english": "spear",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-76",
+    "native": "ಇಂದು",
+    "iso": "iṁdu",
+    "phonetic": "indu",
+    "english": "today",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-77",
+    "native": "ಈಶ್ವರ",
+    "iso": "īśvara",
+    "phonetic": "eeshvara",
+    "english": "Lord Shiva",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-78",
+    "native": "ತಾಳೆಮರ",
+    "iso": "tāḷemara",
+    "phonetic": "taalemara",
+    "english": "toddy tree",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-79",
+    "native": "ಸಿಳ್ಳೆ ಹಾಡು",
+    "iso": "siḷḷe hāḍu",
+    "phonetic": "sille haadu",
+    "english": "whistling",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-80",
+    "native": "ಉಳಿ",
+    "iso": "uḷi",
+    "phonetic": "uli",
+    "english": "chisel",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-82",
+    "native": "ತೊಳೆಯು",
+    "iso": "toḷeyu",
+    "phonetic": "toleyu",
+    "english": "wash",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-83",
+    "native": "ಗುಡುಗು",
+    "iso": "guḍugu",
+    "phonetic": "gudugu",
+    "english": "thunder",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-86",
+    "native": "ಊರು",
+    "iso": "ūru",
+    "phonetic": "ooru",
+    "english": "village",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-87",
+    "native": "ಊಟ",
+    "iso": "ūṭa",
+    "phonetic": "oota",
+    "english": "spring (water source)",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-88",
+    "native": "ಊಡಲು",
+    "iso": "ūḍalu",
+    "phonetic": "oodalu",
+    "english": "aerial roots",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-89",
+    "native": "ಉಸಿರು",
+    "iso": "usiru",
+    "phonetic": "usiru",
+    "english": "breath",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-90",
+    "native": "ಊಹೆ",
+    "iso": "ūhe",
+    "phonetic": "oohe",
+    "english": "guess",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-91",
+    "native": "ಉಪ್ಪಿನಕಾಯಿ",
+    "iso": "uppinakāyi",
+    "phonetic": "uppinakaayi",
+    "english": "pickle",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-92",
+    "native": "ಸಮಾಧಾನ",
+    "iso": "samādhāna",
+    "phonetic": "samaadhaana",
+    "english": "consolation",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-94",
+    "native": "ಮಂತ್ರ",
+    "iso": "maṁtra",
+    "phonetic": "mantra",
+    "english": "mantra",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-95",
+    "native": "ವೃಷಭ",
+    "iso": "vr̥ṣabha",
+    "phonetic": "vrushabha",
+    "english": "bull",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-96",
+    "native": "ರುಜುವಾತು",
+    "iso": "rujuvātu",
+    "phonetic": "rujuvaatu",
+    "english": "proof",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-97",
+    "native": "ಋತು",
+    "iso": "r̥tu",
+    "phonetic": "rutu",
+    "english": "season",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-98",
+    "native": "ಋಣ",
+    "iso": "r̥ṇa",
+    "phonetic": "runa",
+    "english": "debt",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-100",
+    "native": "ಹಾರಲು",
+    "iso": "hāralu",
+    "phonetic": "haaralu",
+    "english": "to fly",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-101",
+    "native": "ಮೂಳೆ",
+    "iso": "mūḷe",
+    "phonetic": "moole",
+    "english": "bone",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-102",
+    "native": "ಮರುಭೂಮಿ",
+    "iso": "marubhūmi",
+    "phonetic": "marubhoomi",
+    "english": "desert",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-104",
+    "native": "ರಫ್ತು",
+    "iso": "raphtu",
+    "phonetic": "raphtu",
+    "english": "export",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-105",
+    "native": "ಎಕರೆ",
+    "iso": "ekare",
+    "phonetic": "ekare",
+    "english": "acre of land",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-106",
+    "native": "ಏಳು",
+    "iso": "ēḷu",
+    "phonetic": "elu",
+    "english": "seven",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-107",
+    "native": "ಹಳ್ಳ",
+    "iso": "haḷḷa",
+    "phonetic": "halla",
+    "english": "river",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-109",
+    "native": "ಆಡಳಿತಗಾರ",
+    "iso": "āḍaḷitagāra",
+    "phonetic": "aadalitagaara",
+    "english": "ruler",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-110",
+    "native": "ಎತ್ತಿಕೊಳ್ಳುವುದು",
+    "iso": "ettikoḷḷuvudu",
+    "phonetic": "ettikolluvudu",
+    "english": "picking up",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-111",
+    "native": "ಇಳಿಜಾರು",
+    "iso": "iḷijāru",
+    "phonetic": "ilijaaru",
+    "english": "slant",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-113",
+    "native": "ಆದರೆ",
+    "iso": "ādare",
+    "phonetic": "aadare",
+    "english": "but",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-114",
+    "native": "ಐಕ್ಯತೆ",
+    "iso": "aikyate",
+    "phonetic": "aikyate",
+    "english": "unity",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-115",
+    "native": "ಐದು ರೂಪಾಯಿ",
+    "iso": "aidu rūpāyi",
+    "phonetic": "aidu roopaayi",
+    "english": "five rupees",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-116",
+    "native": "ಐಶ್ವರ್ಯ",
+    "iso": "aiśvarya",
+    "phonetic": "aishvarya",
+    "english": "wealth",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-117",
+    "native": "ಐಹಿಕ",
+    "iso": "aihika",
+    "phonetic": "aihika",
+    "english": "worldliness",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-118",
+    "native": "ಐರಾವತ",
+    "iso": "airāvata",
+    "phonetic": "airaavata",
+    "english": "white elephant",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-119",
+    "native": "ಒಂದು",
+    "iso": "oṁdu",
+    "phonetic": "ondu",
+    "english": "one",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-121",
+    "native": "ಮಡಿಲು",
+    "iso": "maḍilu",
+    "phonetic": "madilu",
+    "english": "lap",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-122",
+    "native": "ಹೊಂದಾಣಿಕೆ",
+    "iso": "hoṁdāṇike",
+    "phonetic": "hondaanike",
+    "english": "adjust",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-123",
+    "native": "ಒಬ್ಬ ಮನುಷ್ಯ",
+    "iso": "obba manuṣya",
+    "phonetic": "obba manushya",
+    "english": "one man",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-124",
+    "native": "ಏಕಾಂಗಿ",
+    "iso": "ēkāṁgi",
+    "phonetic": "ekaangi",
+    "english": "lonely person",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-125",
+    "native": "ಘರ್ಷಣೆ",
+    "iso": "gharṣaṇe",
+    "phonetic": "gharshane",
+    "english": "friction",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-126",
+    "native": "ಸೋಲು",
+    "iso": "sōlu",
+    "phonetic": "solu",
+    "english": "defeat",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-127",
+    "native": "ಸಹಿಸು",
+    "iso": "sahisu",
+    "phonetic": "sahisu",
+    "english": "to bear (endure)",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-128",
+    "native": "ಮತ",
+    "iso": "mata",
+    "phonetic": "mata",
+    "english": "vote",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-129",
+    "native": "ತಾಳ್ಮೆ",
+    "iso": "tāḷme",
+    "phonetic": "taalme",
+    "english": "patience",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-131",
+    "native": "ಬಂದರು",
+    "iso": "baṁdaru",
+    "phonetic": "bandaru",
+    "english": "harbour",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-132",
+    "native": "ಅಕ್ಷರಮಾಲೆ",
+    "iso": "akṣaramāle",
+    "phonetic": "aksharamaale",
+    "english": "alphabet",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-133",
+    "native": "ಬಾಂಬ್",
+    "iso": "bāṁb",
+    "phonetic": "baamb",
+    "english": "bomb",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-134",
+    "native": "ಹೌದು",
+    "iso": "haudu",
+    "phonetic": "haudu",
+    "english": "yes",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-135",
+    "native": "ಅಲ್ಲವೇ",
+    "iso": "allavē",
+    "phonetic": "allave",
+    "english": "is it",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-136",
+    "native": "ಔಚಿತ್ಯ",
+    "iso": "aucitya",
+    "phonetic": "auchitya",
+    "english": "aptness",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-137",
+    "native": "ಔದಾರ್ಯ",
+    "iso": "audārya",
+    "phonetic": "audaarya",
+    "english": "magnanimity",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-138",
+    "native": "ಪೂರ್ಣ",
+    "iso": "pūrṇa",
+    "phonetic": "poorna",
+    "english": "whole",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-139",
+    "native": "ಅಂದ",
+    "iso": "aṁda",
+    "phonetic": "anda",
+    "english": "beauty",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-140",
+    "native": "ಅಂಚು",
+    "iso": "aṁcu",
+    "phonetic": "anchu",
+    "english": "border",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-141",
+    "native": "ಅಂತ್ಯ",
+    "iso": "aṁtya",
+    "phonetic": "antya",
+    "english": "end",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-142",
+    "native": "ಅಂಕಿಥ",
+    "iso": "aṁkitha",
+    "phonetic": "ankitha",
+    "english": "dedication",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-143",
+    "native": "ಅಂಬುಜ",
+    "iso": "aṁbuja",
+    "phonetic": "ambuja",
+    "english": "lotus",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-144",
+    "native": "ಅಂತಃಪುರ",
+    "iso": "aṁtaḥpura",
+    "phonetic": "antahpura",
+    "english": "inner chamber",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-145",
+    "native": "ಆಂತರಿಕ ಶತ್ರು",
+    "iso": "āṁtarika śatru",
+    "phonetic": "aantarika shatru",
+    "english": "internal enemy",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-146",
+    "native": "ಆಂತರಿಕ ಚಟುವಟಿಕೆ",
+    "iso": "āṁtarika caṭuvaṭike",
+    "phonetic": "aantarika chatuvatike",
+    "english": "inner activity",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-147",
+    "native": "ಆಂತರಿಕ ಕೋನ",
+    "iso": "āṁtarika kōna",
+    "phonetic": "aantarika kona",
+    "english": "inner angle",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-148",
+    "native": "ಗೆಣಸು",
+    "iso": "geṇasu",
+    "phonetic": "genasu",
+    "english": "yam",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-149",
+    "native": "ಲೇಖನಿ",
+    "iso": "lēkhani",
+    "phonetic": "lekhani",
+    "english": "pen",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-150",
+    "native": "ಕಡವ",
+    "iso": "kaḍava",
+    "phonetic": "kadava",
+    "english": "pot",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-151",
+    "native": "ಸಮುದ್ರ",
+    "iso": "samudra",
+    "phonetic": "samudra",
+    "english": "sea",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-154",
+    "native": "ಅವಳಿಗಳು",
+    "iso": "avaḷigaḷu",
+    "phonetic": "avaligalu",
+    "english": "twins",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-155",
+    "native": "ಖನಿ",
+    "iso": "khani",
+    "phonetic": "khani",
+    "english": "mine",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-157",
+    "native": "ಬೆಲೆ",
+    "iso": "bele",
+    "phonetic": "bele",
+    "english": "price",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-158",
+    "native": "ಪಕ್ಷಿ",
+    "iso": "pakṣi",
+    "phonetic": "pakshi",
+    "english": "bird",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-160",
+    "native": "ಖನಿಜ",
+    "iso": "khanija",
+    "phonetic": "khanija",
+    "english": "mineral",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-163",
+    "native": "ಗದೆ",
+    "iso": "gade",
+    "phonetic": "gade",
+    "english": "club",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-164",
+    "native": "ಗರಿಕೆ",
+    "iso": "garike",
+    "phonetic": "garike",
+    "english": "grass",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-166",
+    "native": "ವಿಷ",
+    "iso": "viṣa",
+    "phonetic": "visha",
+    "english": "poison",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-168",
+    "native": "ಘಟನೆ",
+    "iso": "ghaṭane",
+    "phonetic": "ghatane",
+    "english": "incident",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-169",
+    "native": "ಘನ",
+    "iso": "ghana",
+    "phonetic": "ghana",
+    "english": "solid",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-170",
+    "native": "ಘಂಟಾನಾದ",
+    "iso": "ghaṁṭānāda",
+    "phonetic": "ghantaanaada",
+    "english": "sound of the bell",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-171",
+    "native": "ಝೇಂಕರಿಸು",
+    "iso": "jhēṁkarisu",
+    "phonetic": "jhenkarisu",
+    "english": "ringing",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-172",
+    "native": "ಸಾಮರ್ಥ್ಯವುಳ್ಳ ವ್ಯಕ್ತಿ",
+    "iso": "sāmarthyavuḷḷa vyakti",
+    "phonetic": "saamarthyavulla vyakti",
+    "english": "capable person",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-174",
+    "native": "ಸರಸ್ವತಿ",
+    "iso": "sarasvati",
+    "phonetic": "sarasvati",
+    "english": "Goddess Saraswati",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-175",
+    "native": "ಸಾಹಿತ್ಯ",
+    "iso": "sāhitya",
+    "phonetic": "saahitya",
+    "english": "literature",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-176",
+    "native": "ಸಾಹಿತಿ",
+    "iso": "sāhiti",
+    "phonetic": "saahiti",
+    "english": "litterateur",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-178",
+    "native": "ಚಾಕು",
+    "iso": "cāku",
+    "phonetic": "chaaku",
+    "english": "pen knife",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-179",
+    "native": "ಚಕ್ರ",
+    "iso": "cakra",
+    "phonetic": "chakra",
+    "english": "wheel",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-180",
+    "native": "ಚಂದನ",
+    "iso": "caṁdana",
+    "phonetic": "chandana",
+    "english": "sandalwood",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-181",
+    "native": "ಓದು",
+    "iso": "ōdu",
+    "phonetic": "odu",
+    "english": "read",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-182",
+    "native": "ಚಂಪಕ",
+    "iso": "caṁpaka",
+    "phonetic": "champaka",
+    "english": "champak flower",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-183",
+    "native": "ಚಕೋರ",
+    "iso": "cakōra",
+    "phonetic": "chakora",
+    "english": "square",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-184",
+    "native": "ಛಂದಸ್ಸು",
+    "iso": "chaṁdassu",
+    "phonetic": "chhandassu",
+    "english": "prosody",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-185",
+    "native": "ಶಿವಾಜಿ",
+    "iso": "śivāji",
+    "phonetic": "shivaaji",
+    "english": "Shivaji",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-186",
+    "native": "ಛಾಯೆ",
+    "iso": "chāye",
+    "phonetic": "chhaaye",
+    "english": "shadow",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-187",
+    "native": "ಹಾಸ್ಯ",
+    "iso": "hāsya",
+    "phonetic": "haasya",
+    "english": "repartee",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-188",
+    "native": "ಅಣಬೆ",
+    "iso": "aṇabe",
+    "phonetic": "anabe",
+    "english": "mushroom",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-189",
+    "native": "ಜತೆ",
+    "iso": "jate",
+    "phonetic": "jate",
+    "english": "pair",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-191",
+    "native": "ಜಲ",
+    "iso": "jala",
+    "phonetic": "jala",
+    "english": "water",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-192",
+    "native": "ಜಯ",
+    "iso": "jaya",
+    "phonetic": "jaya",
+    "english": "triumph",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-193",
+    "native": "ಜಗಳ",
+    "iso": "jagaḷa",
+    "phonetic": "jagala",
+    "english": "quarrel",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-194",
+    "native": "ಜನನ",
+    "iso": "janana",
+    "phonetic": "janana",
+    "english": "birth",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-195",
+    "native": "ಸಮಯ",
+    "iso": "samaya",
+    "phonetic": "samaya",
+    "english": "time",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-197",
+    "native": "ಝೇಂಕಾರ",
+    "iso": "jhēṁkāra",
+    "phonetic": "jhenkaara",
+    "english": "humming",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-198",
+    "native": "ಪರ್ವತದ ತೊರೆ",
+    "iso": "parvatada tore",
+    "phonetic": "parvatada tore",
+    "english": "mountain stream",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-199",
+    "native": "ಚಂಡಮಾರುತ",
+    "iso": "caṁḍamāruta",
+    "phonetic": "chandamaaruta",
+    "english": "storm",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-200",
+    "native": "ಆಜ್ಞೆ",
+    "iso": "ājñe",
+    "phonetic": "aagne",
+    "english": "command",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-201",
+    "native": "ಸಂಜ್ಞೆ",
+    "iso": "saṁjñe",
+    "phonetic": "sangne",
+    "english": "symbol",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-202",
+    "native": "ಜ್ಞಾನ",
+    "iso": "jñāna",
+    "phonetic": "gnaana",
+    "english": "knowledge",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-203",
+    "native": "ವಿಜ್ಞಾಪನ",
+    "iso": "vijñāpana",
+    "phonetic": "vignaapana",
+    "english": "request",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-205",
+    "native": "ಟ್ರಿಕ್",
+    "iso": "ṭrik",
+    "phonetic": "trik",
+    "english": "trick",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-206",
+    "native": "ಪಟಾಕಿ",
+    "iso": "paṭāki",
+    "phonetic": "pataaki",
+    "english": "crackers",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-207",
+    "native": "ಕುತಂತ್ರಿ",
+    "iso": "kutaṁtri",
+    "phonetic": "kutantri",
+    "english": "cunning fellow",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-208",
+    "native": "ಟಂಕಸಾಲೆ",
+    "iso": "ṭaṁkasāle",
+    "phonetic": "tankasaale",
+    "english": "mint",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-209",
+    "native": "ಠಾಣೆ",
+    "iso": "ṭhāṇe",
+    "phonetic": "thaane",
+    "english": "police station",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-210",
+    "native": "ಶೈಲಿ",
+    "iso": "śaili",
+    "phonetic": "shaili",
+    "english": "style",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-211",
+    "native": "ಪಾಠ",
+    "iso": "pāṭha",
+    "phonetic": "paatha",
+    "english": "lesson",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-212",
+    "native": "ಸಿಹಿ",
+    "iso": "sihi",
+    "phonetic": "sihi",
+    "english": "sweet",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-213",
+    "native": "ಪಾಠಶಾಲೆ",
+    "iso": "pāṭhaśāle",
+    "phonetic": "paathashaale",
+    "english": "school",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-215",
+    "native": "ನಗದು",
+    "iso": "nagadu",
+    "phonetic": "nagadu",
+    "english": "cash",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-216",
+    "native": "ಗುರಾಣಿ",
+    "iso": "gurāṇi",
+    "phonetic": "guraani",
+    "english": "shield",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-217",
+    "native": "ಡಮರುಕ",
+    "iso": "ḍamaruka",
+    "phonetic": "damaruka",
+    "english": "small drum",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-218",
+    "native": "ದರ್ಪ",
+    "iso": "darpa",
+    "phonetic": "darpa",
+    "english": "boasting",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-219",
+    "native": "ಡಜನ್",
+    "iso": "ḍajan",
+    "phonetic": "dajan",
+    "english": "dozen",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-222",
+    "native": "ದೊಡ್ಡ ಡ್ರಮ್",
+    "iso": "doḍḍa ḍram",
+    "phonetic": "dodda dram",
+    "english": "big drum",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-223",
+    "native": "ಬ್ಲಾಸ್ಟ್",
+    "iso": "blāsṭ",
+    "phonetic": "blaast",
+    "english": "blast",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-224",
+    "native": "ಧರಣಿ",
+    "iso": "dharaṇi",
+    "phonetic": "dharani",
+    "english": "earth",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-225",
+    "native": "ಕರುಣೆ",
+    "iso": "karuṇe",
+    "phonetic": "karune",
+    "english": "compassion",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-226",
+    "native": "ವೇಣು",
+    "iso": "vēṇu",
+    "phonetic": "venu",
+    "english": "flute",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-227",
+    "native": "ಕಲ್ಯಾಣ",
+    "iso": "kalyāṇa",
+    "phonetic": "kalyaana",
+    "english": "marriage",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-228",
+    "native": "ಆಭರಣ",
+    "iso": "ābharaṇa",
+    "phonetic": "aabharana",
+    "english": "ornament",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-229",
+    "native": "ಬಾಗಿಲು",
+    "iso": "bāgilu",
+    "phonetic": "baagilu",
+    "english": "door",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-230",
+    "native": "ಹಗ್ಗ",
+    "iso": "hagga",
+    "phonetic": "hagga",
+    "english": "rope",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-232",
+    "native": "ಮರ",
+    "iso": "mara",
+    "phonetic": "mara",
+    "english": "tree",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-233",
+    "native": "ಮಗಳು",
+    "iso": "magaḷu",
+    "phonetic": "magalu",
+    "english": "daughter",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-234",
+    "native": "ತರಗತಿ",
+    "iso": "taragati",
+    "phonetic": "taragati",
+    "english": "class",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-236",
+    "native": "ಅತಿಥಿ",
+    "iso": "atithi",
+    "phonetic": "atithi",
+    "english": "guest",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-237",
+    "native": "ಪಥ",
+    "iso": "patha",
+    "phonetic": "patha",
+    "english": "way",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-238",
+    "native": "ಕಥೆ",
+    "iso": "kathe",
+    "phonetic": "kathe",
+    "english": "story",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-240",
+    "native": "ಶಪಥ",
+    "iso": "śapatha",
+    "phonetic": "shapatha",
+    "english": "vow",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-241",
+    "native": "ಮಂಥನ",
+    "iso": "maṁthana",
+    "phonetic": "manthana",
+    "english": "churning",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-242",
+    "native": "ದಂತ",
+    "iso": "daṁta",
+    "phonetic": "danta",
+    "english": "tooth",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-243",
+    "native": "ಬೇಲಿ",
+    "iso": "bēli",
+    "phonetic": "beli",
+    "english": "fence",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-244",
+    "native": "ದಾರಿಯ",
+    "iso": "dāriya",
+    "phonetic": "daariya",
+    "english": "way",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-246",
+    "native": "ದಾನ",
+    "iso": "dāna",
+    "phonetic": "daana",
+    "english": "donation",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-247",
+    "native": "ಶಿಕ್ಷೆ",
+    "iso": "śikṣe",
+    "phonetic": "shikshe",
+    "english": "punishment",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-249",
+    "native": "ಬಿಲ್ಲು",
+    "iso": "billu",
+    "phonetic": "billu",
+    "english": "bow",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-250",
+    "native": "ಧಾರಾ",
+    "iso": "dhārā",
+    "phonetic": "dhaaraa",
+    "english": "stream",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-251",
+    "native": "ಧಮನಿ",
+    "iso": "dhamani",
+    "phonetic": "dhamani",
+    "english": "vein",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-252",
+    "native": "ಧನ",
+    "iso": "dhana",
+    "phonetic": "dhana",
+    "english": "money",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-254",
+    "native": "ಮಿನುಗುವ",
+    "iso": "minuguva",
+    "phonetic": "minuguva",
+    "english": "glittering",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-255",
+    "native": "ನಾರಿ",
+    "iso": "nāri",
+    "phonetic": "naari",
+    "english": "woman",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-256",
+    "native": "ನಟಿ",
+    "iso": "naṭi",
+    "phonetic": "nati",
+    "english": "actress",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-258",
+    "native": "ನಡಿಗೆ",
+    "iso": "naḍige",
+    "phonetic": "nadige",
+    "english": "walk",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-259",
+    "native": "ನಡುವೆ",
+    "iso": "naḍuve",
+    "phonetic": "naduve",
+    "english": "middle",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-260",
+    "native": "ನಡವಳಿಕೆ",
+    "iso": "naḍavaḷike",
+    "phonetic": "nadavalike",
+    "english": "conduct",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-262",
+    "native": "ಕೆಲಸ",
+    "iso": "kelasa",
+    "phonetic": "kelasa",
+    "english": "work",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-263",
+    "native": "ಹಾಸಿಗೆ",
+    "iso": "hāsige",
+    "phonetic": "haasige",
+    "english": "bed",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-264",
+    "native": "ದೋಣಿ",
+    "iso": "dōṇi",
+    "phonetic": "doni",
+    "english": "boat",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-268",
+    "native": "ಹಾವು",
+    "iso": "hāvu",
+    "phonetic": "haavu",
+    "english": "snake",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-269",
+    "native": "ಫಲಿತಾಂಶ",
+    "iso": "phalitāṁśa",
+    "phonetic": "phalitaamsha",
+    "english": "result",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-270",
+    "native": "ಫಲಕ",
+    "iso": "phalaka",
+    "phonetic": "phalaka",
+    "english": "plate",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-271",
+    "native": "ಅರ್ಜುನ",
+    "iso": "arjuna",
+    "phonetic": "arjuna",
+    "english": "Arjuna",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-273",
+    "native": "ಉಪಹಾರ",
+    "iso": "upahāra",
+    "phonetic": "upahaara",
+    "english": "tiffin",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-274",
+    "native": "ಶಾಲೆ",
+    "iso": "śāle",
+    "phonetic": "shaale",
+    "english": "school",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-275",
+    "native": "ವಸತಿ",
+    "iso": "vasati",
+    "phonetic": "vasati",
+    "english": "accommodation",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-276",
+    "native": "ಚೆಂಡು",
+    "iso": "ceṁḍu",
+    "phonetic": "chendu",
+    "english": "ball",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-277",
+    "native": "ಬಲ",
+    "iso": "bala",
+    "phonetic": "bala",
+    "english": "strength",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-278",
+    "native": "ಕೊಕ್ಕು",
+    "iso": "kokku",
+    "phonetic": "kokku",
+    "english": "crane",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-280",
+    "native": "ಬಲಪ",
+    "iso": "balapa",
+    "phonetic": "balapa",
+    "english": "slate pencil",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-281",
+    "native": "ಭವನ",
+    "iso": "bhavana",
+    "phonetic": "bhavana",
+    "english": "building",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-282",
+    "native": "ಭಕ್ತಿ",
+    "iso": "bhakti",
+    "phonetic": "bhakti",
+    "english": "devotion",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-283",
+    "native": "ಚೆನ್ನಾಗಿ ಮಾಡಿದೆ",
+    "iso": "cennāgi māḍide",
+    "phonetic": "chennaagi maadide",
+    "english": "well done",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-284",
+    "native": "ಭಯ",
+    "iso": "bhaya",
+    "phonetic": "bhaya",
+    "english": "fear",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-286",
+    "native": "ಅವಮಾನ",
+    "iso": "avamāna",
+    "phonetic": "avamaana",
+    "english": "insult",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-287",
+    "native": "ತಿರುಪು",
+    "iso": "tirupu",
+    "phonetic": "tirupu",
+    "english": "screw",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-289",
+    "native": "ಮಂಚ",
+    "iso": "maṁca",
+    "phonetic": "mancha",
+    "english": "cot",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-290",
+    "native": "ಮನುಷ್ಯ",
+    "iso": "manuṣya",
+    "phonetic": "manushya",
+    "english": "man",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-291",
+    "native": "ಮನವಿ",
+    "iso": "manavi",
+    "phonetic": "manavi",
+    "english": "appeal",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-294",
+    "native": "ಯಾಗ",
+    "iso": "yāga",
+    "phonetic": "yaaga",
+    "english": "ritual",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-295",
+    "native": "ಯತಿ",
+    "iso": "yati",
+    "phonetic": "yati",
+    "english": "sage",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-297",
+    "native": "ಯಮುನಾ",
+    "iso": "yamunā",
+    "phonetic": "yamunaa",
+    "english": "river Yamuna",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-298",
+    "native": "ಪ್ರಯತ್ನ",
+    "iso": "prayatna",
+    "phonetic": "prayatna",
+    "english": "effort",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-300",
+    "native": "ಮಾಲೀಕ",
+    "iso": "mālīka",
+    "phonetic": "maaleeka",
+    "english": "master",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-302",
+    "native": "ರಾಣಿ",
+    "iso": "rāṇi",
+    "phonetic": "raani",
+    "english": "queen",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-303",
+    "native": "ರಾಜ",
+    "iso": "rāja",
+    "phonetic": "raaja",
+    "english": "king",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-304",
+    "native": "ರಣ",
+    "iso": "raṇa",
+    "phonetic": "rana",
+    "english": "battle",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-305",
+    "native": "ರಸ",
+    "iso": "rasa",
+    "phonetic": "rasa",
+    "english": "juice",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-306",
+    "native": "ಹೆದ್ದಾರಿ",
+    "iso": "heddāri",
+    "phonetic": "heddaari",
+    "english": "highway",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-308",
+    "native": "ಲಾಖಾ",
+    "iso": "lākhā",
+    "phonetic": "laakhaa",
+    "english": "lac",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-309",
+    "native": "ದಪ್ಪ",
+    "iso": "dappa",
+    "phonetic": "dappa",
+    "english": "fatty",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-310",
+    "native": "ಲಲನೆ",
+    "iso": "lalane",
+    "phonetic": "lalane",
+    "english": "woman",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-311",
+    "native": "ಲಂಚ",
+    "iso": "laṁca",
+    "phonetic": "lancha",
+    "english": "bribe",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-312",
+    "native": "ಲವಣ",
+    "iso": "lavaṇa",
+    "phonetic": "lavana",
+    "english": "salt",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-313",
+    "native": "ಲಂಗರು",
+    "iso": "laṁgaru",
+    "phonetic": "langaru",
+    "english": "anchor",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-314",
+    "native": "ವೇಳೆ",
+    "iso": "vēḷe",
+    "phonetic": "vele",
+    "english": "time",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-316",
+    "native": "ತಟ್ಟೆಗಳು",
+    "iso": "taṭṭegaḷu",
+    "phonetic": "tattegalu",
+    "english": "plates",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-317",
+    "native": "ಕಲೆಗಳು",
+    "iso": "kalegaḷu",
+    "phonetic": "kalegalu",
+    "english": "fine arts",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-318",
+    "native": "ನಾಳ",
+    "iso": "nāḷa",
+    "phonetic": "naala",
+    "english": "tube",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-319",
+    "native": "ಕೀಲಿ",
+    "iso": "kīli",
+    "phonetic": "keeli",
+    "english": "key",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-320",
+    "native": "ಸರಳ",
+    "iso": "saraḷa",
+    "phonetic": "sarala",
+    "english": "simple",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-322",
+    "native": "ಮಳೆ",
+    "iso": "maḷe",
+    "phonetic": "male",
+    "english": "rain",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-323",
+    "native": "ವನ",
+    "iso": "vana",
+    "phonetic": "vana",
+    "english": "forest",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-326",
+    "native": "ವಸಂತ",
+    "iso": "vasaṁta",
+    "phonetic": "vasanta",
+    "english": "spring",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-327",
+    "native": "ಅಡುಗೆ",
+    "iso": "aḍuge",
+    "phonetic": "aduge",
+    "english": "dish",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-328",
+    "native": "ಶನಿ",
+    "iso": "śani",
+    "phonetic": "shani",
+    "english": "Saturn",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-329",
+    "native": "ಬಾಣ",
+    "iso": "bāṇa",
+    "phonetic": "baana",
+    "english": "arrow",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-331",
+    "native": "ಶಕ",
+    "iso": "śaka",
+    "phonetic": "shaka",
+    "english": "era",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-333",
+    "native": "ಶತಕ",
+    "iso": "śataka",
+    "phonetic": "shataka",
+    "english": "hundred verses",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-334",
+    "native": "ಷಡ್ಭುಜ",
+    "iso": "ṣaḍbhuja",
+    "phonetic": "shadbhuja",
+    "english": "hexagon",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-335",
+    "native": "ಷಷ್ಟಿ",
+    "iso": "ṣaṣṭi",
+    "phonetic": "shashti",
+    "english": "sixty",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-336",
+    "native": "ಷಟ್ಕ",
+    "iso": "ṣaṭka",
+    "phonetic": "shatka",
+    "english": "six folded",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-337",
+    "native": "ಷಣ್ಮುಖ",
+    "iso": "ṣaṇmukha",
+    "phonetic": "shanmukha",
+    "english": "six-faced lord (Kartikeya)",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-339",
+    "native": "ಷಟ್ಪದ",
+    "iso": "ṣaṭpada",
+    "phonetic": "shatpada",
+    "english": "insect",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-340",
+    "native": "ಸಭೆ",
+    "iso": "sabhe",
+    "phonetic": "sabhe",
+    "english": "court",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-341",
+    "native": "ಸರಿ",
+    "iso": "sari",
+    "phonetic": "sari",
+    "english": "equal",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-342",
+    "native": "ಅರ್ಧ",
+    "iso": "ardha",
+    "phonetic": "ardha",
+    "english": "half",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-343",
+    "native": "ಸಂತೆ",
+    "iso": "saṁte",
+    "phonetic": "sante",
+    "english": "market",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-344",
+    "native": "ಸಮರ",
+    "iso": "samara",
+    "phonetic": "samara",
+    "english": "war",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-345",
+    "native": "ಸಹಜ",
+    "iso": "sahaja",
+    "phonetic": "sahaja",
+    "english": "natural",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-346",
+    "native": "ಸಮಾಜ",
+    "iso": "samāja",
+    "phonetic": "samaaja",
+    "english": "society",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-347",
+    "native": "ನೇಗಿಲು",
+    "iso": "nēgilu",
+    "phonetic": "negilu",
+    "english": "plough",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-348",
+    "native": "ಹಾನಿ",
+    "iso": "hāni",
+    "phonetic": "haani",
+    "english": "harm",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-350",
+    "native": "ಹರಿಣಿ",
+    "iso": "hariṇi",
+    "phonetic": "harini",
+    "english": "deer",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-353",
+    "native": "ಕ್ಷಮ",
+    "iso": "kṣama",
+    "phonetic": "kshama",
+    "english": "patience",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-354",
+    "native": "ಕ್ಷಣ",
+    "iso": "kṣaṇa",
+    "phonetic": "kshana",
+    "english": "moment",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-355",
+    "native": "ಕ್ಷಯ",
+    "iso": "kṣaya",
+    "phonetic": "kshaya",
+    "english": "decrease",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-356",
+    "native": "ಗಾಯ",
+    "iso": "gāya",
+    "phonetic": "gaaya",
+    "english": "wound",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-357",
+    "native": "ಭಿಕ್ಷುಕ",
+    "iso": "bhikṣuka",
+    "phonetic": "bhikshuka",
+    "english": "beggar",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-359",
+    "native": "ಅರಿವು",
+    "iso": "arivu",
+    "phonetic": "arivu",
+    "english": "knowledge",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-360",
+    "native": "ಕಬ್ಬು",
+    "iso": "kabbu",
+    "phonetic": "kabbu",
+    "english": "sugarcane",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-361",
+    "native": "ಕೆರೆ",
+    "iso": "kere",
+    "phonetic": "kere",
+    "english": "pond",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-362",
+    "native": "ಕೆಂಪು ಕಲ್ಲು",
+    "iso": "keṁpu kallu",
+    "phonetic": "kempu kallu",
+    "english": "red stone",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-363",
+    "native": "ಕುರಿ ಹಾಲು",
+    "iso": "kuri hālu",
+    "phonetic": "kuri haalu",
+    "english": "ewe milk",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-364",
+    "native": "ಸಿಂಸೆ",
+    "iso": "siṁse",
+    "phonetic": "simse",
+    "english": "torture",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-365",
+    "native": "ಕುದುರೆ",
+    "iso": "kudure",
+    "phonetic": "kudure",
+    "english": "horse",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-366",
+    "native": "ವಾಸನೆ",
+    "iso": "vāsane",
+    "phonetic": "vaasane",
+    "english": "smell",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-367",
+    "native": "ಭಯಾನಕ",
+    "iso": "bhayānaka",
+    "phonetic": "bhayaanaka",
+    "english": "awful",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-368",
+    "native": "ತುಪ್ಪ",
+    "iso": "tuppa",
+    "phonetic": "tuppa",
+    "english": "ghee",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-369",
+    "native": "ಘೀಂಕರಿಸು",
+    "iso": "ghīṁkarisu",
+    "phonetic": "gheenkarisu",
+    "english": "trumpet",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-371",
+    "native": "ಬ್ರಹ್ಮದೇವರು",
+    "iso": "brahmadēvaru",
+    "phonetic": "brahmadevaru",
+    "english": "Lord Brahma",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-372",
+    "native": "ಚರ್ಮಕಾರ",
+    "iso": "carmakāra",
+    "phonetic": "charmakaara",
+    "english": "cobbler",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-373",
+    "native": "ಪುಡಿ",
+    "iso": "puḍi",
+    "phonetic": "pudi",
+    "english": "powder",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-375",
+    "native": "ಕತ್ತರಿಸುವುದು",
+    "iso": "kattarisuvudu",
+    "phonetic": "kattarisuvudu",
+    "english": "cutting",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-376",
+    "native": "ಛಿದ್ರವಿಚ್ಛಿದ್ರ",
+    "iso": "chidravicchidra",
+    "phonetic": "chhidravicchhidra",
+    "english": "helter-skelter",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-377",
+    "native": "ಜೀರ್ಣ",
+    "iso": "jīrṇa",
+    "phonetic": "jeerna",
+    "english": "digestion",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-378",
+    "native": "ಜನ್ಮಭೂಮಿ",
+    "iso": "janmabhūmi",
+    "phonetic": "janmabhoomi",
+    "english": "native place",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-379",
+    "native": "ಜೀವನೋಪಾಯ",
+    "iso": "jīvanōpāya",
+    "phonetic": "jeevanopaaya",
+    "english": "livelihood",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-380",
+    "native": "ಜೀವಶಾಸ್ತ್ರ",
+    "iso": "jīvaśāstra",
+    "phonetic": "jeevashaastra",
+    "english": "biology",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-381",
+    "native": "ಕಾಮದೇವರು",
+    "iso": "kāmadēvaru",
+    "phonetic": "kaamadevaru",
+    "english": "Cupid",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-382",
+    "native": "ಚಂಡಮಾರುತದ ಗಾಳಿ",
+    "iso": "caṁḍamārutada gāḷi",
+    "phonetic": "chandamaarutada gaali",
+    "english": "stormy wind",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-383",
+    "native": "ಪ್ರತಿಜ್ಞೆ",
+    "iso": "pratijñe",
+    "phonetic": "pratigne",
+    "english": "vow",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-384",
+    "native": "ಪ್ರಾಜ್ಞ",
+    "iso": "prājña",
+    "phonetic": "praagna",
+    "english": "learned man",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-385",
+    "native": "ಮಹಾರಾಣಿ",
+    "iso": "mahārāṇi",
+    "phonetic": "mahaaraani",
+    "english": "queen",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-386",
+    "native": "ಮನೋಜ್ಞ",
+    "iso": "manōjña",
+    "phonetic": "manogna",
+    "english": "delight",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-388",
+    "native": "ತೆಂಗಿನಕಾಯಿ",
+    "iso": "teṁginakāyi",
+    "phonetic": "tenginakaayi",
+    "english": "coconut",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-390",
+    "native": "ಟಿಪ್ಪು ಸುಲ್ತಾನ್",
+    "iso": "ṭippu sultān",
+    "phonetic": "tippu sultaan",
+    "english": "Tipu Sultan",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-391",
+    "native": "ಟಿಪ್ಪಣಿ",
+    "iso": "ṭippaṇi",
+    "phonetic": "tippani",
+    "english": "commentary",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-392",
+    "native": "ಕಠಿಣ",
+    "iso": "kaṭhiṇa",
+    "phonetic": "kathina",
+    "english": "hard",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-393",
+    "native": "ಪ್ರತಿಷ್ಠೆ",
+    "iso": "pratiṣṭhe",
+    "phonetic": "pratishthe",
+    "english": "reputation",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-394",
+    "native": "ಕಾಗದದ ಹಾಳೆ",
+    "iso": "kāgadada hāḷe",
+    "phonetic": "kaagadada haale",
+    "english": "sheet of paper",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-395",
+    "native": "ನಿಷ್ಪ್ರಯೋಜಕ",
+    "iso": "niṣprayōjaka",
+    "phonetic": "nishprayojaka",
+    "english": "useless",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-396",
+    "native": "ಹೊಟ್ಟೊಳ್ಳ",
+    "iso": "hoṭṭoḷḷa",
+    "phonetic": "hottolla",
+    "english": "hollow",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-398",
+    "native": "ಅಲುಗಾಡುವಿಕೆ",
+    "iso": "alugāḍuvike",
+    "phonetic": "alugaaduvike",
+    "english": "wavering",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-399",
+    "native": "ಗಾಢನಿದ್ರೆ",
+    "iso": "gāḍhanidre",
+    "phonetic": "gaadhanidre",
+    "english": "sound sleep",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-400",
+    "native": "ಆಷಾಢ",
+    "iso": "āṣāḍha",
+    "phonetic": "aashaadha",
+    "english": "name of a month",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-401",
+    "native": "ಗುಪ್ತ",
+    "iso": "gupta",
+    "phonetic": "gupta",
+    "english": "hidden",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-402",
+    "native": "ದೃಢತೆ",
+    "iso": "dr̥ḍhate",
+    "phonetic": "drudhate",
+    "english": "sturdiness",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-403",
+    "native": "ರಕ್ಷಣೆ",
+    "iso": "rakṣaṇe",
+    "phonetic": "rakshane",
+    "english": "defence",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-404",
+    "native": "ಗ್ರಹಣ",
+    "iso": "grahaṇa",
+    "phonetic": "grahana",
+    "english": "eclipse",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-405",
+    "native": "ವಾಣಿಜ್ಯ",
+    "iso": "vāṇijya",
+    "phonetic": "vaanijya",
+    "english": "commerce",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-407",
+    "native": "ತಿರಸ್ಕಾರ",
+    "iso": "tiraskāra",
+    "phonetic": "tiraskaara",
+    "english": "rejection",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-408",
+    "native": "ತೀರ್ಥಯಾತ್ರೆ",
+    "iso": "tīrthayātre",
+    "phonetic": "teerthayaatre",
+    "english": "pilgrimage",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-409",
+    "native": "ತಪ್ಪು",
+    "iso": "tappu",
+    "phonetic": "tappu",
+    "english": "mistake",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-410",
+    "native": "ತತ್ವ",
+    "iso": "tatva",
+    "phonetic": "tatva",
+    "english": "philosophy",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-411",
+    "native": "ಶಿಥಿಲವಾದ",
+    "iso": "śithilavāda",
+    "phonetic": "shithilavaada",
+    "english": "dilapidated",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-412",
+    "native": "ಬುದ್ಧ",
+    "iso": "buddha",
+    "phonetic": "buddha",
+    "english": "Lord Buddha",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-413",
+    "native": "ನಕ್ಷತ್ರಪಥ",
+    "iso": "nakṣatrapatha",
+    "phonetic": "nakshatrapatha",
+    "english": "zodiac",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-414",
+    "native": "ಯಥಾಸ್ಥಿತಿ",
+    "iso": "yathāsthiti",
+    "phonetic": "yathaasthiti",
+    "english": "as it is",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-415",
+    "native": "ದಾತೃತ್ವ",
+    "iso": "dātr̥tva",
+    "phonetic": "daatrutva",
+    "english": "generosity",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-416",
+    "native": "ದಿಗ್ಬಂಧನ",
+    "iso": "digbaṁdhana",
+    "phonetic": "digbandhana",
+    "english": "beleaguering",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-417",
+    "native": "ದೀರ್ಘಾಯುಷ್ಯ",
+    "iso": "dīrghāyuṣya",
+    "phonetic": "deerghaayushya",
+    "english": "long life",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-418",
+    "native": "ದುರದೃಷ್ಟ",
+    "iso": "duradr̥ṣṭa",
+    "phonetic": "duradrushta",
+    "english": "misfortune",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-419",
+    "native": "ಧಾನ್ಯ",
+    "iso": "dhānya",
+    "phonetic": "dhaanya",
+    "english": "grain",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-420",
+    "native": "ಧರ್ಮಛತ್ರ",
+    "iso": "dharmachatra",
+    "phonetic": "dharmachhatra",
+    "english": "choultry",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-421",
+    "native": "ಧ್ಯಾನ",
+    "iso": "dhyāna",
+    "phonetic": "dhyaana",
+    "english": "meditation",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-422",
+    "native": "ಧ್ವನ್ಯನುಕರಣೆ",
+    "iso": "dhvanyanukaraṇe",
+    "phonetic": "dhvanyanukarane",
+    "english": "mimicry",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-423",
+    "native": "ತಡೆಯಿರಿ",
+    "iso": "taḍeyiri",
+    "phonetic": "tadeyiri",
+    "english": "obstruct",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-424",
+    "native": "ನೃತ್ಯ",
+    "iso": "nr̥tya",
+    "phonetic": "nrutya",
+    "english": "dance",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-425",
+    "native": "ನಮಸ್ಕಾರ",
+    "iso": "namaskāra",
+    "phonetic": "namaskaara",
+    "english": "salutation",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-426",
+    "native": "ನಿರ್ಣಯ",
+    "iso": "nirṇaya",
+    "phonetic": "nirnaya",
+    "english": "decision",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-427",
+    "native": "ಪರಮಾತ್ಮ",
+    "iso": "paramātma",
+    "phonetic": "paramaatma",
+    "english": "supreme spirit",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-428",
+    "native": "ಪರಿಹಾರ",
+    "iso": "parihāra",
+    "phonetic": "parihaara",
+    "english": "settlement",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-429",
+    "native": "ಕೃಷ್ಣ",
+    "iso": "kr̥ṣṇa",
+    "phonetic": "krushna",
+    "english": "Lord Krishna",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-430",
+    "native": "ಪಶ್ಚಾತ್ತಾಪ",
+    "iso": "paścāttāpa",
+    "phonetic": "pashchaattaapa",
+    "english": "repentance",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-431",
+    "native": "ವಿಷ್ಣು",
+    "iso": "viṣṇu",
+    "phonetic": "vishnu",
+    "english": "Lord Vishnu",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-432",
+    "native": "ಹಣೆಗಣ್ಣು",
+    "iso": "haṇegaṇṇu",
+    "phonetic": "hanegannu",
+    "english": "third eye",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-433",
+    "native": "ಅರಳಿದ",
+    "iso": "araḷida",
+    "phonetic": "aralida",
+    "english": "blossom",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-435",
+    "native": "ಬುದ್ಧಿವಂತ ವ್ಯಕ್ತಿ",
+    "iso": "buddhivaṁta vyakti",
+    "phonetic": "buddhivanta vyakti",
+    "english": "wise person",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-436",
+    "native": "ಬೌದ್ಧಧರ್ಮ",
+    "iso": "bauddhadharma",
+    "phonetic": "bauddhadharma",
+    "english": "Buddhism",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-437",
+    "native": "ಬ್ರಹ್ಮಾನಂದ",
+    "iso": "brahmānaṁda",
+    "phonetic": "brahmaananda",
+    "english": "ecstasy",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-438",
+    "native": "ಬಹಿಷ್ಕಾರ",
+    "iso": "bahiṣkāra",
+    "phonetic": "bahishkaara",
+    "english": "expulsion",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-439",
+    "native": "ಕರಡಿ",
+    "iso": "karaḍi",
+    "phonetic": "karadi",
+    "english": "bear (animal)",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-441",
+    "native": "ಖಜಾನೆ",
+    "iso": "khajāne",
+    "phonetic": "khajaane",
+    "english": "treasury",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-442",
+    "native": "ಶ್ರೀಮಂತ ವ್ಯಕ್ತಿ",
+    "iso": "śrīmaṁta vyakti",
+    "phonetic": "shreemanta vyakti",
+    "english": "rich man",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-444",
+    "native": "ಮಿದುಳು",
+    "iso": "miduḷu",
+    "phonetic": "midulu",
+    "english": "brain",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-445",
+    "native": "ಇಂದ್ರ",
+    "iso": "iṁdra",
+    "phonetic": "indra",
+    "english": "Lord Indra",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-447",
+    "native": "ಯೌವನ",
+    "iso": "yauvana",
+    "phonetic": "yauvana",
+    "english": "youth",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-448",
+    "native": "ಯೋಗ್ಯತೆ",
+    "iso": "yōgyate",
+    "phonetic": "yogyate",
+    "english": "eligibility",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-449",
+    "native": "ಯಥಾ ಪ್ರಕಾರ",
+    "iso": "yathā prakāra",
+    "phonetic": "yathaa prakaara",
+    "english": "as usual",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-450",
+    "native": "ಯಜುರ್ವೇದ",
+    "iso": "yajurvēda",
+    "phonetic": "yajurveda",
+    "english": "one of the Vedas",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-451",
+    "native": "ಅನಾರೋಗ್ಯ",
+    "iso": "anārōgya",
+    "phonetic": "anaarogya",
+    "english": "illness",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-452",
+    "native": "ರದ್ದುಗೊಳಿಸಿ",
+    "iso": "raddugoḷisi",
+    "phonetic": "raddugolisi",
+    "english": "cancel",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-453",
+    "native": "ಕರ್ಣ",
+    "iso": "karṇa",
+    "phonetic": "karna",
+    "english": "Karna",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-454",
+    "native": "ಅರಮನೆ",
+    "iso": "aramane",
+    "phonetic": "aramane",
+    "english": "palace",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-455",
+    "native": "ಗಾದೆ",
+    "iso": "gāde",
+    "phonetic": "gaade",
+    "english": "proverb",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-456",
+    "native": "ಕಾಳಜಿ ವಹಿಸಿ",
+    "iso": "kāḷaji vahisi",
+    "phonetic": "kaalaji vahisi",
+    "english": "care",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-458",
+    "native": "ವಿಶಿಷ್ಟ ವೈಶಿಷ್ಟ್ಯ",
+    "iso": "viśiṣṭa vaiśiṣṭya",
+    "phonetic": "vishishta vaishishtya",
+    "english": "elegant feature",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-459",
+    "native": "ಬೋಲ್ಟ್",
+    "iso": "bōlṭ",
+    "phonetic": "bolt",
+    "english": "bolt",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-460",
+    "native": "ಲಗಾಮು",
+    "iso": "lagāmu",
+    "phonetic": "lagaamu",
+    "english": "rein",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-461",
+    "native": "ಸುಗಂಧ",
+    "iso": "sugaṁdha",
+    "phonetic": "sugandha",
+    "english": "fragrance",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-462",
+    "native": "ಕಾಳರಾತ್ರಿ",
+    "iso": "kāḷarātri",
+    "phonetic": "kaalaraatri",
+    "english": "nightmare",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-463",
+    "native": "ಸತ್ಯ",
+    "iso": "satya",
+    "phonetic": "satya",
+    "english": "truth",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-464",
+    "native": "ಸಿಟ್ಟುಬರಿಸು",
+    "iso": "siṭṭubarisu",
+    "phonetic": "sittubarisu",
+    "english": "enrage",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-465",
+    "native": "ವಾರ್ಧಕ್ಯ",
+    "iso": "vārdhakya",
+    "phonetic": "vaardhakya",
+    "english": "old age",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-466",
+    "native": "ಇಂದ್ರನ ಆಯುಧ",
+    "iso": "iṁdrana āyudha",
+    "phonetic": "indrana aayudha",
+    "english": "Indra's weapon",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-467",
+    "native": "ಶತ್ರು",
+    "iso": "śatru",
+    "phonetic": "shatru",
+    "english": "enemy",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-469",
+    "native": "ಶುದ್ಧತೆ",
+    "iso": "śuddhate",
+    "phonetic": "shuddhate",
+    "english": "purity",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-471",
+    "native": "ಹೂವು",
+    "iso": "hūvu",
+    "phonetic": "hoovu",
+    "english": "flower",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-473",
+    "native": "ಪುಷ್ಕಳ",
+    "iso": "puṣkaḷa",
+    "phonetic": "pushkala",
+    "english": "plenty",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-474",
+    "native": "ಕೊಳ",
+    "iso": "koḷa",
+    "phonetic": "kola",
+    "english": "pond",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-475",
+    "native": "ಸಂಘ",
+    "iso": "saṁgha",
+    "phonetic": "sangha",
+    "english": "society",
+    "category": "general",
+    "level": 1
+  },
+  {
+    "id": "w-476",
+    "native": "ಸಂಗ್ರಾಮ",
+    "iso": "saṁgrāma",
+    "phonetic": "sangraama",
+    "english": "war",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-477",
+    "native": "ಸತ್ಕರಿಸು",
+    "iso": "satkarisu",
+    "phonetic": "satkarisu",
+    "english": "honour",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-478",
+    "native": "ಸಂಕಲ್ಪ",
+    "iso": "saṁkalpa",
+    "phonetic": "sankalpa",
+    "english": "determination",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-479",
+    "native": "ಹರ್ಷ",
+    "iso": "harṣa",
+    "phonetic": "harsha",
+    "english": "joy",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-481",
+    "native": "ಹಿಮಾಲಯ ಪರ್ವತ",
+    "iso": "himālaya parvata",
+    "phonetic": "himaalaya parvata",
+    "english": "Himalayan mountain",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-483",
+    "native": "ಕ್ಷೇತ್ರ",
+    "iso": "kṣētra",
+    "phonetic": "kshetra",
+    "english": "field",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-484",
+    "native": "ಹಾಲು",
+    "iso": "hālu",
+    "phonetic": "haalu",
+    "english": "milk",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-485",
+    "native": "ಕ್ಷೇಮ",
+    "iso": "kṣēma",
+    "phonetic": "kshema",
+    "english": "safe",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-486",
+    "native": "ದಪ್ಪ ಮೀಸೆ",
+    "iso": "dappa mīse",
+    "phonetic": "dappa meese",
+    "english": "broad moustaches",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-487",
+    "native": "ಹುಚ್ಚ",
+    "iso": "hucca",
+    "phonetic": "huccha",
+    "english": "mad man",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-488",
+    "native": "ಸಿಹಿ ಕಬ್ಬು",
+    "iso": "sihi kabbu",
+    "phonetic": "sihi kabbu",
+    "english": "sweet sugarcane",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-489",
+    "native": "ಕತ್ತಿವರಸೆ",
+    "iso": "kattivarase",
+    "phonetic": "kattivarase",
+    "english": "martial art with stick",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-490",
+    "native": "ಕೆಂಪು ಸಮುದ್ರ",
+    "iso": "keṁpu samudra",
+    "phonetic": "kempu samudra",
+    "english": "Red Sea",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-492",
+    "native": "ಚೇಳು",
+    "iso": "cēḷu",
+    "phonetic": "chelu",
+    "english": "centipede",
+    "category": "general",
+    "level": 2
+  },
+  {
+    "id": "w-493",
+    "native": "ಜಡೆಗಳಿರುವ ಎಮ್ಮೆ",
+    "iso": "jaḍegaḷiruva emme",
+    "phonetic": "jadegaliruva emme",
+    "english": "yak",
+    "category": "general",
+    "level": 3
+  },
+  {
+    "id": "w-495",
+    "native": "ನಿಮಿಷ",
+    "iso": "nimiṣa",
+    "phonetic": "nimisha",
+    "english": "minute",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-496",
+    "native": "ಗಂಟೆ",
+    "iso": "gaṁṭe",
+    "phonetic": "gante",
+    "english": "hour",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-497",
+    "native": "ಅಪರಾವತ",
+    "iso": "aparāvata",
+    "phonetic": "aparaavata",
+    "english": "early morning",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-498",
+    "native": "ಬೆಳಿಗ್ಗೆ",
+    "iso": "beḷigge",
+    "phonetic": "beligge",
+    "english": "morning",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-499",
+    "native": "ಮಧ್ಯಾಹ್ನ",
+    "iso": "madhyāhna",
+    "phonetic": "madhyaahna",
+    "english": "midday",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-500",
+    "native": "ಸಾಯಂಕಾಲ",
+    "iso": "sāyaṁkāla",
+    "phonetic": "saayankaala",
+    "english": "evening",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-501",
+    "native": "ರಾತ್ರಿ",
+    "iso": "rātri",
+    "phonetic": "raatri",
+    "english": "night",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-502",
+    "native": "ಮಧ್ಯರಾತ್ರಿ",
+    "iso": "madhyarātri",
+    "phonetic": "madhyaraatri",
+    "english": "midnight",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-503",
+    "native": "ಹಗಲು",
+    "iso": "hagalu",
+    "phonetic": "hagalu",
+    "english": "day time",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-504",
+    "native": "ದಿನ",
+    "iso": "dina",
+    "phonetic": "dina",
+    "english": "day",
+    "category": "time",
+    "level": 1
+  },
+  {
+    "id": "w-505",
+    "native": "ವಾರ",
+    "iso": "vāra",
+    "phonetic": "vaara",
+    "english": "week",
+    "category": "time",
+    "level": 1
+  },
+  {
+    "id": "w-506",
+    "native": "ಪಕ್ಷ",
+    "iso": "pakṣa",
+    "phonetic": "paksha",
+    "english": "fortnight",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-507",
+    "native": "ತಿಂಗಳು",
+    "iso": "tiṁgaḷu",
+    "phonetic": "tingalu",
+    "english": "month",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-508",
+    "native": "ಅಯನ",
+    "iso": "ayana",
+    "phonetic": "ayana",
+    "english": "six-month period",
+    "category": "time",
+    "level": 1
+  },
+  {
+    "id": "w-509",
+    "native": "ವರ್ಷ",
+    "iso": "varṣa",
+    "phonetic": "varsha",
+    "english": "year",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-510",
+    "native": "ಪುಷ್ಕರ",
+    "iso": "puṣkara",
+    "phonetic": "pushkara",
+    "english": "twelve-year period",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-511",
+    "native": "ಕೃತಯುಗ",
+    "iso": "kr̥tayuga",
+    "phonetic": "krutayuga",
+    "english": "Krita Yuga",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-512",
+    "native": "ತ್ರೇತಾಯುಗ",
+    "iso": "trētāyuga",
+    "phonetic": "tretaayuga",
+    "english": "Treta Yuga",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-513",
+    "native": "ದ್ವಾಪರಯುಗ",
+    "iso": "dvāparayuga",
+    "phonetic": "dvaaparayuga",
+    "english": "Dwapara Yuga",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-514",
+    "native": "ಕಲಿಯುಗ",
+    "iso": "kaliyuga",
+    "phonetic": "kaliyuga",
+    "english": "Kali Yuga",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-515",
+    "native": "ವಸಂತ ಋತು",
+    "iso": "vasaṁta r̥tu",
+    "phonetic": "vasanta rutu",
+    "english": "spring (season)",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-516",
+    "native": "ಗ್ರೀಷ್ಮ ಋತು",
+    "iso": "grīṣma r̥tu",
+    "phonetic": "greeshma rutu",
+    "english": "summer",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-517",
+    "native": "ವರ್ಷ ಋತು",
+    "iso": "varṣa r̥tu",
+    "phonetic": "varsha rutu",
+    "english": "rainy season",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-518",
+    "native": "ಶರತ್ಕಾಲ",
+    "iso": "śaratkāla",
+    "phonetic": "sharatkaala",
+    "english": "autumn",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-519",
+    "native": "ಹೇಮಂತ ಋತು",
+    "iso": "hēmaṁta r̥tu",
+    "phonetic": "hemanta rutu",
+    "english": "early winter",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-520",
+    "native": "ಶಿಶಿರ ಋತು",
+    "iso": "śiśira r̥tu",
+    "phonetic": "shishira rutu",
+    "english": "late winter",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-611",
+    "native": "ಜನವರಿ",
+    "iso": "janavari",
+    "phonetic": "janavari",
+    "english": "January",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-612",
+    "native": "ಫೆಬ್ರವರಿ",
+    "iso": "phebravari",
+    "phonetic": "phebravari",
+    "english": "February",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-613",
+    "native": "ಮಾರ್ಚ್",
+    "iso": "mārc",
+    "phonetic": "maarch",
+    "english": "March",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-614",
+    "native": "ಏಪ್ರಿಲ್",
+    "iso": "ēpril",
+    "phonetic": "epril",
+    "english": "April",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-615",
+    "native": "ಮೇ",
+    "iso": "mē",
+    "phonetic": "me",
+    "english": "May",
+    "category": "time",
+    "level": 1
+  },
+  {
+    "id": "w-616",
+    "native": "ಜೂನ್",
+    "iso": "jūn",
+    "phonetic": "joon",
+    "english": "June",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-617",
+    "native": "ಜುಲೈ",
+    "iso": "julai",
+    "phonetic": "julai",
+    "english": "July",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-618",
+    "native": "ಆಗಸ್ಟ್",
+    "iso": "āgasṭ",
+    "phonetic": "aagast",
+    "english": "August",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-619",
+    "native": "ಸೆಪ್ಟೆಂಬರ್",
+    "iso": "sepṭeṁbar",
+    "phonetic": "septembar",
+    "english": "September",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-620",
+    "native": "ಅಕ್ಟೋಬರ್",
+    "iso": "akṭōbar",
+    "phonetic": "aktobar",
+    "english": "October",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-621",
+    "native": "ನವೆಂಬರ್",
+    "iso": "naveṁbar",
+    "phonetic": "navembar",
+    "english": "November",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-622",
+    "native": "ಡಿಸೆಂಬರ್",
+    "iso": "ḍiseṁbar",
+    "phonetic": "disembar",
+    "english": "December",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-623",
+    "native": "ಭಾನುವಾರ",
+    "iso": "bhānuvāra",
+    "phonetic": "bhaanuvaara",
+    "english": "Sunday",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-624",
+    "native": "ಸೋಮವಾರ",
+    "iso": "sōmavāra",
+    "phonetic": "somavaara",
+    "english": "Monday",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-625",
+    "native": "ಮಂಗಳವಾರ",
+    "iso": "maṁgaḷavāra",
+    "phonetic": "mangalavaara",
+    "english": "Tuesday",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-626",
+    "native": "ಬುಧವಾರ",
+    "iso": "budhavāra",
+    "phonetic": "budhavaara",
+    "english": "Wednesday",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-627",
+    "native": "ಗುರುವಾರ",
+    "iso": "guruvāra",
+    "phonetic": "guruvaara",
+    "english": "Thursday",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-628",
+    "native": "ಶುಕ್ರವಾರ",
+    "iso": "śukravāra",
+    "phonetic": "shukravaara",
+    "english": "Friday",
+    "category": "time",
+    "level": 3
+  },
+  {
+    "id": "w-629",
+    "native": "ಶನಿವಾರ",
+    "iso": "śanivāra",
+    "phonetic": "shanivaara",
+    "english": "Saturday",
+    "category": "time",
+    "level": 2
+  },
+  {
+    "id": "w-642",
+    "native": "ಪೂರ್ವ",
+    "iso": "pūrva",
+    "phonetic": "poorva",
+    "english": "east",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-643",
+    "native": "ಪಶ್ಚಿಮ",
+    "iso": "paścima",
+    "phonetic": "pashchima",
+    "english": "west",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-644",
+    "native": "ಉತ್ತರ",
+    "iso": "uttara",
+    "phonetic": "uttara",
+    "english": "north",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-645",
+    "native": "ದಕ್ಷಿಣ",
+    "iso": "dakṣiṇa",
+    "phonetic": "dakshina",
+    "english": "south",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-646",
+    "native": "ಆಗ್ನೇಯ",
+    "iso": "āgnēya",
+    "phonetic": "aagneya",
+    "english": "southeast",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-647",
+    "native": "ನೈರುತ್ಯ",
+    "iso": "nairutya",
+    "phonetic": "nairutya",
+    "english": "southwest",
+    "category": "directions",
+    "level": 3
+  },
+  {
+    "id": "w-648",
+    "native": "ವಾಯವ್ಯ",
+    "iso": "vāyavya",
+    "phonetic": "vaayavya",
+    "english": "northwest",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-649",
+    "native": "ಈಶಾನ್ಯ",
+    "iso": "īśānya",
+    "phonetic": "eeshaanya",
+    "english": "northeast",
+    "category": "directions",
+    "level": 2
+  },
+  {
+    "id": "w-650",
+    "native": "ಕಪ್ಪು",
+    "iso": "kappu",
+    "phonetic": "kappu",
+    "english": "black",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-651",
+    "native": "ಬಿಳಿ",
+    "iso": "biḷi",
+    "phonetic": "bili",
+    "english": "white",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-652",
+    "native": "ಕೆಂಪು",
+    "iso": "keṁpu",
+    "phonetic": "kempu",
+    "english": "red",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-653",
+    "native": "ಹಳದಿ",
+    "iso": "haḷadi",
+    "phonetic": "haladi",
+    "english": "yellow",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-654",
+    "native": "ನೀಲಿ",
+    "iso": "nīli",
+    "phonetic": "neeli",
+    "english": "blue",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-655",
+    "native": "ಹಸಿರು",
+    "iso": "hasiru",
+    "phonetic": "hasiru",
+    "english": "green",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-656",
+    "native": "ಗಿಳಿಹಸಿರು",
+    "iso": "giḷihasiru",
+    "phonetic": "gilihasiru",
+    "english": "parrot green",
+    "category": "colors",
+    "level": 3
+  },
+  {
+    "id": "w-657",
+    "native": "ಬೂದಿ",
+    "iso": "būdi",
+    "phonetic": "boodi",
+    "english": "ash",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-659",
+    "native": "ಕೇಸರಿ",
+    "iso": "kēsari",
+    "phonetic": "kesari",
+    "english": "saffron",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-660",
+    "native": "ನೇರಳೆ",
+    "iso": "nēraḷe",
+    "phonetic": "nerale",
+    "english": "violet",
+    "category": "colors",
+    "level": 2
+  },
+  {
+    "id": "w-661",
+    "native": "ಕಿತ್ತಳೆ",
+    "iso": "kittaḷe",
+    "phonetic": "kittale",
+    "english": "orange",
+    "category": "colors",
+    "level": 3
+  },
+  {
+    "id": "w-696",
+    "native": "ಸೂರ್ಯ",
+    "iso": "sūrya",
+    "phonetic": "soorya",
+    "english": "Sun",
+    "category": "culture",
+    "level": 2
+  },
+  {
+    "id": "w-697",
+    "native": "ಚಂದ್ರ",
+    "iso": "caṁdra",
+    "phonetic": "chandra",
+    "english": "Moon",
+    "category": "culture",
+    "level": 2
+  },
+  {
+    "id": "w-698",
+    "native": "ಅಂಗಾರಕ",
+    "iso": "aṁgāraka",
+    "phonetic": "angaaraka",
+    "english": "Mars",
+    "category": "culture",
+    "level": 2
+  },
+  {
+    "id": "w-699",
+    "native": "ಬುಧ",
+    "iso": "budha",
+    "phonetic": "budha",
+    "english": "Mercury",
+    "category": "culture",
+    "level": 1
+  },
+  {
+    "id": "w-700",
+    "native": "ಬೃಹಸ್ಪತಿ",
+    "iso": "br̥haspati",
+    "phonetic": "bruhaspati",
+    "english": "Jupiter",
+    "category": "culture",
+    "level": 3
+  },
+  {
+    "id": "w-701",
+    "native": "ಶುಕ್ರ",
+    "iso": "śukra",
+    "phonetic": "shukra",
+    "english": "Venus",
+    "category": "culture",
+    "level": 2
+  },
+  {
+    "id": "w-702",
+    "native": "ಶನೈಶ್ಚರ",
+    "iso": "śanaiścara",
+    "phonetic": "shanaishchara",
+    "english": "Saturn",
+    "category": "culture",
+    "level": 3
+  },
+  {
+    "id": "w-703",
+    "native": "ರಾಹು",
+    "iso": "rāhu",
+    "phonetic": "raahu",
+    "english": "Rahu (dragon's head)",
+    "category": "culture",
+    "level": 2
+  },
+  {
+    "id": "w-704",
+    "native": "ಕೇತು",
+    "iso": "kētu",
+    "phonetic": "ketu",
+    "english": "Ketu (dragon's tail)",
+    "category": "culture",
+    "level": 2
+  },
+  {
+    "id": "w-705",
+    "native": "ವಜ್ರ",
+    "iso": "vajra",
+    "phonetic": "vajra",
+    "english": "diamond",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-706",
+    "native": "ವೈಡೂರ್ಯ",
+    "iso": "vaiḍūrya",
+    "phonetic": "vaidoorya",
+    "english": "cat's eye",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-707",
+    "native": "ಗೋಮೇಧಿಕ",
+    "iso": "gōmēdhika",
+    "phonetic": "gomedhika",
+    "english": "zirconium",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-708",
+    "native": "ಪುಷ್ಯರಾಗ",
+    "iso": "puṣyarāga",
+    "phonetic": "pushyaraaga",
+    "english": "topaz",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-709",
+    "native": "ಮರಕತ",
+    "iso": "marakata",
+    "phonetic": "marakata",
+    "english": "emerald",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-710",
+    "native": "ಮಾಣಿಕ್ಯ",
+    "iso": "māṇikya",
+    "phonetic": "maanikya",
+    "english": "ruby",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-711",
+    "native": "ನೀಲ",
+    "iso": "nīla",
+    "phonetic": "neela",
+    "english": "sapphire",
+    "category": "objects",
+    "level": 1
+  },
+  {
+    "id": "w-712",
+    "native": "ಹವಳ",
+    "iso": "havaḷa",
+    "phonetic": "havala",
+    "english": "coral",
+    "category": "objects",
+    "level": 1
+  },
+  {
+    "id": "w-713",
+    "native": "ಮುತ್ತು",
+    "iso": "muttu",
+    "phonetic": "muttu",
+    "english": "pearl",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-714",
+    "native": "ಭತ್ತ",
+    "iso": "bhatta",
+    "phonetic": "bhatta",
+    "english": "paddy",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-715",
+    "native": "ಹುರುಳಿ",
+    "iso": "huruḷi",
+    "phonetic": "huruli",
+    "english": "horse gram",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-716",
+    "native": "ಹೆಸರುಕಾಳು",
+    "iso": "hesarukāḷu",
+    "phonetic": "hesarukaalu",
+    "english": "green gram",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-717",
+    "native": "ಉದ್ದಿನಕಾಳು",
+    "iso": "uddinakāḷu",
+    "phonetic": "uddinakaalu",
+    "english": "black gram",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-718",
+    "native": "ಗೋಧಿ",
+    "iso": "gōdhi",
+    "phonetic": "godhi",
+    "english": "wheat",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-719",
+    "native": "ಅನುಮೂಲ",
+    "iso": "anumūla",
+    "phonetic": "anumoola",
+    "english": "kidney beans (rajma)",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-720",
+    "native": "ತೊಗರಿ",
+    "iso": "togari",
+    "phonetic": "togari",
+    "english": "red gram",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-721",
+    "native": "ಕಡಲೆ",
+    "iso": "kaḍale",
+    "phonetic": "kadale",
+    "english": "Bengal gram (chickpea)",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-722",
+    "native": "ಎಳ್ಳು",
+    "iso": "eḷḷu",
+    "phonetic": "ellu",
+    "english": "sesame",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-723",
+    "native": "ಆನಂದ",
+    "iso": "ānaṁda",
+    "phonetic": "aananda",
+    "english": "pleasure",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-724",
+    "native": "ದುಃಖ",
+    "iso": "duḥkha",
+    "phonetic": "duhkha",
+    "english": "sorrow",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-725",
+    "native": "ಅಸೂಯೆ",
+    "iso": "asūye",
+    "phonetic": "asooye",
+    "english": "jealousy",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-726",
+    "native": "ದ್ವೇಷ",
+    "iso": "dvēṣa",
+    "phonetic": "dvesha",
+    "english": "hatred",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-727",
+    "native": "ಅನುಮಾನ",
+    "iso": "anumāna",
+    "phonetic": "anumaana",
+    "english": "suspicion",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-728",
+    "native": "ಕೋಪ",
+    "iso": "kōpa",
+    "phonetic": "kopa",
+    "english": "anger",
+    "category": "emotions",
+    "level": 1
+  },
+  {
+    "id": "w-729",
+    "native": "ಆಸೆ",
+    "iso": "āse",
+    "phonetic": "aase",
+    "english": "ambition",
+    "category": "emotions",
+    "level": 1
+  },
+  {
+    "id": "w-730",
+    "native": "ದಯೆ",
+    "iso": "daye",
+    "phonetic": "daye",
+    "english": "kindness",
+    "category": "emotions",
+    "level": 1
+  },
+  {
+    "id": "w-731",
+    "native": "ಮೌನ",
+    "iso": "mauna",
+    "phonetic": "mauna",
+    "english": "silence",
+    "category": "emotions",
+    "level": 1
+  },
+  {
+    "id": "w-732",
+    "native": "ಕೊಳಕು",
+    "iso": "koḷaku",
+    "phonetic": "kolaku",
+    "english": "vexation",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-733",
+    "native": "ಅಸಹ್ಯ",
+    "iso": "asahya",
+    "phonetic": "asahya",
+    "english": "unbearable",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-734",
+    "native": "ಅಹಂಕಾರ",
+    "iso": "ahaṁkāra",
+    "phonetic": "ahankaara",
+    "english": "ego",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-735",
+    "native": "ಹೋಲಿಕೆ",
+    "iso": "hōlike",
+    "phonetic": "holike",
+    "english": "comparison",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-736",
+    "native": "ಸ್ಫೂರ್ತಿ",
+    "iso": "sphūrti",
+    "phonetic": "sphoorti",
+    "english": "inspiration",
+    "category": "emotions",
+    "level": 3
+  },
+  {
+    "id": "w-737",
+    "native": "ಉತ್ಸಾಹ",
+    "iso": "utsāha",
+    "phonetic": "utsaaha",
+    "english": "spirit",
+    "category": "emotions",
+    "level": 2
+  },
+  {
+    "id": "w-738",
+    "native": "ಶರೀರ",
+    "iso": "śarīra",
+    "phonetic": "shareera",
+    "english": "body",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-739",
+    "native": "ತಲೆ",
+    "iso": "tale",
+    "phonetic": "tale",
+    "english": "head",
+    "category": "body",
+    "level": 1
+  },
+  {
+    "id": "w-740",
+    "native": "ಮುಖ",
+    "iso": "mukha",
+    "phonetic": "mukha",
+    "english": "face",
+    "category": "body",
+    "level": 1
+  },
+  {
+    "id": "w-741",
+    "native": "ಕಣ್ಣು",
+    "iso": "kaṇṇu",
+    "phonetic": "kannu",
+    "english": "eye",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-742",
+    "native": "ಮೂಗು",
+    "iso": "mūgu",
+    "phonetic": "moogu",
+    "english": "nose",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-743",
+    "native": "ಬಾಯಿ",
+    "iso": "bāyi",
+    "phonetic": "baayi",
+    "english": "mouth",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-744",
+    "native": "ಕಿವಿ",
+    "iso": "kivi",
+    "phonetic": "kivi",
+    "english": "ear",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-745",
+    "native": "ಕುತ್ತಿಗೆ",
+    "iso": "kuttige",
+    "phonetic": "kuttige",
+    "english": "neck",
+    "category": "body",
+    "level": 3
+  },
+  {
+    "id": "w-746",
+    "native": "ಗಂಟಲು",
+    "iso": "gaṁṭalu",
+    "phonetic": "gantalu",
+    "english": "throat",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-747",
+    "native": "ಎದೆ",
+    "iso": "ede",
+    "phonetic": "ede",
+    "english": "chest",
+    "category": "body",
+    "level": 1
+  },
+  {
+    "id": "w-748",
+    "native": "ನಾಲಿಗೆ",
+    "iso": "nālige",
+    "phonetic": "naalige",
+    "english": "tongue",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-749",
+    "native": "ನಡು",
+    "iso": "naḍu",
+    "phonetic": "nadu",
+    "english": "waist",
+    "category": "body",
+    "level": 1
+  },
+  {
+    "id": "w-750",
+    "native": "ಹೊಕ್ಕುಳ",
+    "iso": "hokkuḷa",
+    "phonetic": "hokkula",
+    "english": "navel point",
+    "category": "body",
+    "level": 3
+  },
+  {
+    "id": "w-751",
+    "native": "ಹೃದಯ",
+    "iso": "hr̥daya",
+    "phonetic": "hrudaya",
+    "english": "heart",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-752",
+    "native": "ಕೈ",
+    "iso": "kai",
+    "phonetic": "kai",
+    "english": "hand",
+    "category": "body",
+    "level": 1
+  },
+  {
+    "id": "w-753",
+    "native": "ಹೊಟ್ಟೆ",
+    "iso": "hoṭṭe",
+    "phonetic": "hotte",
+    "english": "stomach",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-754",
+    "native": "ತೊಡೆ",
+    "iso": "toḍe",
+    "phonetic": "tode",
+    "english": "thigh",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-755",
+    "native": "ಬೆನ್ನು",
+    "iso": "bennu",
+    "phonetic": "bennu",
+    "english": "back",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-756",
+    "native": "ಕಾಲು",
+    "iso": "kālu",
+    "phonetic": "kaalu",
+    "english": "leg",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-757",
+    "native": "ಪಾದ",
+    "iso": "pāda",
+    "phonetic": "paada",
+    "english": "foot",
+    "category": "body",
+    "level": 1
+  },
+  {
+    "id": "w-758",
+    "native": "ಬೆರಳು",
+    "iso": "beraḷu",
+    "phonetic": "beralu",
+    "english": "finger",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-759",
+    "native": "ಉಗುರು",
+    "iso": "uguru",
+    "phonetic": "uguru",
+    "english": "nail",
+    "category": "body",
+    "level": 2
+  },
+  {
+    "id": "w-760",
+    "native": "ಅಮ್ಮ",
+    "iso": "amma",
+    "phonetic": "amma",
+    "english": "mother",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-761",
+    "native": "ಅಪ್ಪ",
+    "iso": "appa",
+    "phonetic": "appa",
+    "english": "father",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-762",
+    "native": "ಅಜ್ಜಿ",
+    "iso": "ajji",
+    "phonetic": "ajji",
+    "english": "grandmother (maternal)",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-763",
+    "native": "ಅಜ್ಜ",
+    "iso": "ajja",
+    "phonetic": "ajja",
+    "english": "grandfather",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-764",
+    "native": "ಮಾವ",
+    "iso": "māva",
+    "phonetic": "maava",
+    "english": "maternal uncle",
+    "category": "people",
+    "level": 1
+  },
+  {
+    "id": "w-765",
+    "native": "ಅತ್ತೆ",
+    "iso": "atte",
+    "phonetic": "atte",
+    "english": "aunt (father's sister)",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-766",
+    "native": "ಚಿಕ್ಕಪ್ಪ",
+    "iso": "cikkappa",
+    "phonetic": "chikkappa",
+    "english": "uncle (father's younger brother)",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-767",
+    "native": "ಚಿಕ್ಕಮ್ಮ",
+    "iso": "cikkamma",
+    "phonetic": "chikkamma",
+    "english": "aunt (mother's younger sister)",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-768",
+    "native": "ದೊಡ್ಡಪ್ಪ",
+    "iso": "doḍḍappa",
+    "phonetic": "doddappa",
+    "english": "uncle (father's elder brother)",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-769",
+    "native": "ದೊಡ್ಡಮ್ಮ",
+    "iso": "doḍḍamma",
+    "phonetic": "doddamma",
+    "english": "aunt (mother's elder sister)",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-770",
+    "native": "ಅಕ್ಕ",
+    "iso": "akka",
+    "phonetic": "akka",
+    "english": "elder sister",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-771",
+    "native": "ಭಾವ",
+    "iso": "bhāva",
+    "phonetic": "bhaava",
+    "english": "brother-in-law",
+    "category": "people",
+    "level": 1
+  },
+  {
+    "id": "w-772",
+    "native": "ಅಣ್ಣ",
+    "iso": "aṇṇa",
+    "phonetic": "anna",
+    "english": "elder brother",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-773",
+    "native": "ಅತ್ತಿಗೆ",
+    "iso": "attige",
+    "phonetic": "attige",
+    "english": "sister-in-law (elder brother's wife)",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-774",
+    "native": "ಸೊಸೆಯ",
+    "iso": "soseya",
+    "phonetic": "soseya",
+    "english": "co-sister",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-775",
+    "native": "ಮಗ",
+    "iso": "maga",
+    "phonetic": "maga",
+    "english": "son",
+    "category": "people",
+    "level": 1
+  },
+  {
+    "id": "w-776",
+    "native": "ಸೊಸೆ",
+    "iso": "sose",
+    "phonetic": "sose",
+    "english": "daughter-in-law",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-777",
+    "native": "ಮೈದುನ",
+    "iso": "maiduna",
+    "phonetic": "maiduna",
+    "english": "brother-in-law (husband's younger brother)",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-778",
+    "native": "ಮೈದುನಿ",
+    "iso": "maiduni",
+    "phonetic": "maiduni",
+    "english": "sister-in-law (husband's younger sister)",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-779",
+    "native": "ಮೊಮ್ಮಗ",
+    "iso": "mommaga",
+    "phonetic": "mommaga",
+    "english": "grandson",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-780",
+    "native": "ಮೊಮ್ಮಗಳು",
+    "iso": "mommagaḷu",
+    "phonetic": "mommagalu",
+    "english": "granddaughter",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-781",
+    "native": "ಸೋದರ ಸೊಸೆ",
+    "iso": "sōdara sose",
+    "phonetic": "sodara sose",
+    "english": "niece",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-782",
+    "native": "ಷಡ್ಡಕ",
+    "iso": "ṣaḍḍaka",
+    "phonetic": "shaddaka",
+    "english": "co-brother",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-783",
+    "native": "ಸೋದರಳಿಯ",
+    "iso": "sōdaraḷiya",
+    "phonetic": "sodaraliya",
+    "english": "nephew",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-784",
+    "native": "ವಿವಿಯಪುರಳು",
+    "iso": "viviyapuraḷu",
+    "phonetic": "viviyapuralu",
+    "english": "son's/daughter's mother-in-law",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-785",
+    "native": "ವಿವಿಯಂಕುಡ",
+    "iso": "viviyaṁkuḍa",
+    "phonetic": "viviyankuda",
+    "english": "son's/daughter's father-in-law",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-786",
+    "native": "ರೈತ",
+    "iso": "raita",
+    "phonetic": "raita",
+    "english": "farmer",
+    "category": "people",
+    "level": 1
+  },
+  {
+    "id": "w-787",
+    "native": "ಕುಂಬಾರ",
+    "iso": "kuṁbāra",
+    "phonetic": "kumbaara",
+    "english": "potter",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-788",
+    "native": "ಕಮ್ಮಾರ",
+    "iso": "kammāra",
+    "phonetic": "kammaara",
+    "english": "blacksmith",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-789",
+    "native": "ಕೂಲಿ ಕಾರ್ಮಿಕ",
+    "iso": "kūli kārmika",
+    "phonetic": "kooli kaarmika",
+    "english": "hired worker",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-790",
+    "native": "ಹಾಲಿನವ",
+    "iso": "hālinava",
+    "phonetic": "haalinava",
+    "english": "milkman",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-791",
+    "native": "ನೇಕಾರ",
+    "iso": "nēkāra",
+    "phonetic": "nekaara",
+    "english": "weaver",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-792",
+    "native": "ಎಣ್ಣೆ ಒತ್ತುವವ",
+    "iso": "eṇṇe ottuvava",
+    "phonetic": "enne ottuvava",
+    "english": "oil presser",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-793",
+    "native": "ಕ್ಷೌರಿಕ",
+    "iso": "kṣaurika",
+    "phonetic": "kshaurika",
+    "english": "barber",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-794",
+    "native": "ಲೆಕ್ಕಿಗ",
+    "iso": "lekkiga",
+    "phonetic": "lekkiga",
+    "english": "accountant",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-795",
+    "native": "ಬೇಟೆಗಾರ",
+    "iso": "bēṭegāra",
+    "phonetic": "betegaara",
+    "english": "hunter",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-796",
+    "native": "ಬಡಗಿ",
+    "iso": "baḍagi",
+    "phonetic": "badagi",
+    "english": "carpenter",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-797",
+    "native": "ಅಕ್ಕಸಾಲಿಗ",
+    "iso": "akkasāliga",
+    "phonetic": "akkasaaliga",
+    "english": "goldsmith",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-798",
+    "native": "ವೈದ್ಯ",
+    "iso": "vaidya",
+    "phonetic": "vaidya",
+    "english": "doctor",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-799",
+    "native": "ಪೂಜಾರಿ",
+    "iso": "pūjāri",
+    "phonetic": "poojaari",
+    "english": "priest",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-800",
+    "native": "ಸೇವಕ",
+    "iso": "sēvaka",
+    "phonetic": "sevaka",
+    "english": "servant",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-801",
+    "native": "ಕಾರ್ಮಿಕ",
+    "iso": "kārmika",
+    "phonetic": "kaarmika",
+    "english": "labourer",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-802",
+    "native": "ಧೋಬಿ",
+    "iso": "dhōbi",
+    "phonetic": "dhobi",
+    "english": "washerman",
+    "category": "people",
+    "level": 2
+  },
+  {
+    "id": "w-803",
+    "native": "ಚಿತ್ರಕಲಾವಿದ",
+    "iso": "citrakalāvida",
+    "phonetic": "chitrakalaavida",
+    "english": "painter",
+    "category": "people",
+    "level": 3
+  },
+  {
+    "id": "w-804",
+    "native": "ಬಾಳೆಕಾಯಿ",
+    "iso": "bāḷekāyi",
+    "phonetic": "baalekaayi",
+    "english": "plantain (raw banana)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-805",
+    "native": "ಆಲೂಗಡ್ಡೆ",
+    "iso": "ālūgaḍḍe",
+    "phonetic": "aaloogadde",
+    "english": "potato",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-806",
+    "native": "ಸೊಪ್ಪು",
+    "iso": "soppu",
+    "phonetic": "soppu",
+    "english": "greens",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-807",
+    "native": "ಈರುಳ್ಳಿ",
+    "iso": "īruḷḷi",
+    "phonetic": "eerulli",
+    "english": "onion",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-808",
+    "native": "ಹಾಗಲಕಾಯಿ",
+    "iso": "hāgalakāyi",
+    "phonetic": "haagalakaayi",
+    "english": "bitter gourd",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-809",
+    "native": "ಕುಂಬಳಕಾಯಿ",
+    "iso": "kuṁbaḷakāyi",
+    "phonetic": "kumbalakaayi",
+    "english": "pumpkin",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-811",
+    "native": "ಗೋರಿಕಾಯಿ",
+    "iso": "gōrikāyi",
+    "phonetic": "gorikaayi",
+    "english": "local beans",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-812",
+    "native": "ಅವರೇಕಾಯಿ",
+    "iso": "avarēkāyi",
+    "phonetic": "avarekaayi",
+    "english": "beans",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-813",
+    "native": "ಸೌತೆಕಾಯಿ",
+    "iso": "sautekāyi",
+    "phonetic": "sautekaayi",
+    "english": "cucumber",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-814",
+    "native": "ಬೆಂಡೆಕಾಯಿ",
+    "iso": "beṁḍekāyi",
+    "phonetic": "bendekaayi",
+    "english": "lady's finger (okra)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-815",
+    "native": "ತೊಂಡೆಕಾಯಿ",
+    "iso": "toṁḍekāyi",
+    "phonetic": "tondekaayi",
+    "english": "gherkins (tindora)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-816",
+    "native": "ಬದನೆಕಾಯಿ",
+    "iso": "badanekāyi",
+    "phonetic": "badanekaayi",
+    "english": "brinjal (eggplant)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-817",
+    "native": "ಟೊಮ್ಯಾಟೊ",
+    "iso": "ṭomyāṭo",
+    "phonetic": "tomyaato",
+    "english": "tomato",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-818",
+    "native": "ಚಾಮಗಡ್ಡೆ",
+    "iso": "cāmagaḍḍe",
+    "phonetic": "chaamagadde",
+    "english": "colocasia (taro root)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-819",
+    "native": "ಮುಳ್ಳು ಸೌತೆ",
+    "iso": "muḷḷu saute",
+    "phonetic": "mullu saute",
+    "english": "drumstick",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-820",
+    "native": "ಮೂಲಂಗಿ",
+    "iso": "mūlaṁgi",
+    "phonetic": "moolangi",
+    "english": "radish",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-821",
+    "native": "ಕಂದಗಡ್ಡೆ",
+    "iso": "kaṁdagaḍḍe",
+    "phonetic": "kandagadde",
+    "english": "elephant foot (yam)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-822",
+    "native": "ಹೀರೆಕಾಯಿ",
+    "iso": "hīrekāyi",
+    "phonetic": "heerekaayi",
+    "english": "ridge gourd",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-823",
+    "native": "ಸೋರೆಕಾಯಿ",
+    "iso": "sōrekāyi",
+    "phonetic": "sorekaayi",
+    "english": "bottle gourd",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-824",
+    "native": "ಬಾಳೆಹಣ್ಣು",
+    "iso": "bāḷehaṇṇu",
+    "phonetic": "baalehannu",
+    "english": "banana",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-825",
+    "native": "ದ್ರಾಕ್ಷಿ",
+    "iso": "drākṣi",
+    "phonetic": "draakshi",
+    "english": "grapes",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-826",
+    "native": "ಮಾವು",
+    "iso": "māvu",
+    "phonetic": "maavu",
+    "english": "mango",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-827",
+    "native": "ಪೇರಲ",
+    "iso": "pērala",
+    "phonetic": "perala",
+    "english": "guava",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-828",
+    "native": "ನೇರಳೆಹಣ್ಣು",
+    "iso": "nēraḷehaṇṇu",
+    "phonetic": "neralehannu",
+    "english": "jamun (black plum)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-829",
+    "native": "ಸಪೋಟ",
+    "iso": "sapōṭa",
+    "phonetic": "sapota",
+    "english": "sapota",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-831",
+    "native": "ಪಪ್ಪಾಯಿ",
+    "iso": "pappāyi",
+    "phonetic": "pappaayi",
+    "english": "papaya",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-832",
+    "native": "ಕಲ್ಲಂಗಡಿ",
+    "iso": "kallaṁgaḍi",
+    "phonetic": "kallangadi",
+    "english": "water melon",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-833",
+    "native": "ದಾಳಿಂಬೆ",
+    "iso": "dāḷiṁbe",
+    "phonetic": "daalimbe",
+    "english": "pomegranate",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-834",
+    "native": "ಬೆಲ",
+    "iso": "bela",
+    "phonetic": "bela",
+    "english": "wood apple",
+    "category": "food",
+    "level": 1
+  },
+  {
+    "id": "w-835",
+    "native": "ಖರ್ಜೂರ",
+    "iso": "kharjūra",
+    "phonetic": "kharjoora",
+    "english": "date (fruit)",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-836",
+    "native": "ಹಲಸಿನಹಣ್ಣು",
+    "iso": "halasinahaṇṇu",
+    "phonetic": "halasinahannu",
+    "english": "jackfruit",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-837",
+    "native": "ರೇಗಿಹಣ್ಣು",
+    "iso": "rēgihaṇṇu",
+    "phonetic": "regihannu",
+    "english": "jujube (ber)",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-838",
+    "native": "ಅನಾನಸ್",
+    "iso": "anānas",
+    "phonetic": "anaanas",
+    "english": "pineapple",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-839",
+    "native": "ಸೀತಾಫಲ",
+    "iso": "sītāphala",
+    "phonetic": "seetaaphala",
+    "english": "custard apple",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-840",
+    "native": "ಸೇಬು",
+    "iso": "sēbu",
+    "phonetic": "sebu",
+    "english": "apple",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-841",
+    "native": "ಅರಳಿ ಮರ",
+    "iso": "araḷi mara",
+    "phonetic": "arali mara",
+    "english": "peepal tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-842",
+    "native": "ಬಾದಾಮಿ ಮರ",
+    "iso": "bādāmi mara",
+    "phonetic": "baadaami mara",
+    "english": "almond tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-843",
+    "native": "ಹೊಂಗೆ ಮರ",
+    "iso": "hoṁge mara",
+    "phonetic": "honge mara",
+    "english": "Indian beech tree (pongamia)",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-844",
+    "native": "ಆಲದ ಮರ",
+    "iso": "ālada mara",
+    "phonetic": "aalada mara",
+    "english": "banyan tree",
+    "category": "nature",
+    "level": 2
+  },
+  {
+    "id": "w-845",
+    "native": "ಬೇವು",
+    "iso": "bēvu",
+    "phonetic": "bevu",
+    "english": "neem tree",
+    "category": "nature",
+    "level": 2
+  },
+  {
+    "id": "w-846",
+    "native": "ಹುಣಸೆ ಮರ",
+    "iso": "huṇase mara",
+    "phonetic": "hunase mara",
+    "english": "tamarind tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-847",
+    "native": "ಅಕೇಶಿಯಾ ಮರ",
+    "iso": "akēśiyā mara",
+    "phonetic": "akeshiyaa mara",
+    "english": "babool tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-848",
+    "native": "ಬಾಳೆ ಮರ",
+    "iso": "bāḷe mara",
+    "phonetic": "baale mara",
+    "english": "banana tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-849",
+    "native": "ಪೇರಲ ಮರ",
+    "iso": "pērala mara",
+    "phonetic": "perala mara",
+    "english": "guava tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-850",
+    "native": "ಮಾವಿನ ಮರ",
+    "iso": "māvina mara",
+    "phonetic": "maavina mara",
+    "english": "mango tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-851",
+    "native": "ಅಶೋಕ ಮರ",
+    "iso": "aśōka mara",
+    "phonetic": "ashoka mara",
+    "english": "ashoka tree",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-852",
+    "native": "ಮಲ್ಲಿಗೆ",
+    "iso": "mallige",
+    "phonetic": "mallige",
+    "english": "jasmine",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-853",
+    "native": "ಕಮಲ",
+    "iso": "kamala",
+    "phonetic": "kamala",
+    "english": "lotus",
+    "category": "nature",
+    "level": 1
+  },
+  {
+    "id": "w-854",
+    "native": "ವಾಟರ್ ಲಿಲ್ಲಿ",
+    "iso": "vāṭar lilli",
+    "phonetic": "vaatar lilli",
+    "english": "water lily",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-855",
+    "native": "ಸೇವಂತಿ",
+    "iso": "sēvaṁti",
+    "phonetic": "sevanti",
+    "english": "chrysanthemum",
+    "category": "nature",
+    "level": 2
+  },
+  {
+    "id": "w-856",
+    "native": "ಗುಲಾಬಿ",
+    "iso": "gulābi",
+    "phonetic": "gulaabi",
+    "english": "rose",
+    "category": "nature",
+    "level": 2
+  },
+  {
+    "id": "w-857",
+    "native": "ಚೆಂಡು ಹೂವು",
+    "iso": "ceṁḍu hūvu",
+    "phonetic": "chendu hoovu",
+    "english": "marigold",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-858",
+    "native": "ಮೊಗಲಿ ಹೂ",
+    "iso": "mogali hū",
+    "phonetic": "mogali hoo",
+    "english": "pandanus (screw pine)",
+    "category": "nature",
+    "level": 3
+  },
+  {
+    "id": "w-859",
+    "native": "ದವನ",
+    "iso": "davana",
+    "phonetic": "davana",
+    "english": "motherwort (artemisia)",
+    "category": "nature",
+    "level": 1
+  },
+  {
+    "id": "w-860",
+    "native": "ಮರುವು",
+    "iso": "maruvu",
+    "phonetic": "maruvu",
+    "english": "marjoram",
+    "category": "nature",
+    "level": 2
+  },
+  {
+    "id": "w-861",
+    "native": "ಪಾರಿವಾಳ",
+    "iso": "pārivāḷa",
+    "phonetic": "paarivaala",
+    "english": "pigeon",
+    "category": "animals",
+    "level": 3
+  },
+  {
+    "id": "w-862",
+    "native": "ಗೂಬೆ",
+    "iso": "gūbe",
+    "phonetic": "goobe",
+    "english": "owl",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-863",
+    "native": "ಬಕ",
+    "iso": "baka",
+    "phonetic": "baka",
+    "english": "crane",
+    "category": "animals",
+    "level": 1
+  },
+  {
+    "id": "w-864",
+    "native": "ಕಾಗೆ",
+    "iso": "kāge",
+    "phonetic": "kaage",
+    "english": "crow",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-865",
+    "native": "ಕೋಗಿಲೆ",
+    "iso": "kōgile",
+    "phonetic": "kogile",
+    "english": "cuckoo bird",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-866",
+    "native": "ಗುಬ್ಬಚ್ಚಿ",
+    "iso": "gubbacci",
+    "phonetic": "gubbacchi",
+    "english": "sparrow",
+    "category": "animals",
+    "level": 3
+  },
+  {
+    "id": "w-867",
+    "native": "ಹದ್ದು",
+    "iso": "haddu",
+    "phonetic": "haddu",
+    "english": "eagle",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-868",
+    "native": "ಬಾವಲಿ",
+    "iso": "bāvali",
+    "phonetic": "baavali",
+    "english": "bat",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-869",
+    "native": "ನವಿಲು",
+    "iso": "navilu",
+    "phonetic": "navilu",
+    "english": "peacock",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-870",
+    "native": "ಬಾತುಕೋಳಿ",
+    "iso": "bātukōḷi",
+    "phonetic": "baatukoli",
+    "english": "duck",
+    "category": "animals",
+    "level": 3
+  },
+  {
+    "id": "w-871",
+    "native": "ಹಂಸ",
+    "iso": "haṁsa",
+    "phonetic": "hamsa",
+    "english": "swan",
+    "category": "animals",
+    "level": 1
+  },
+  {
+    "id": "w-872",
+    "native": "ನಾಯಿ",
+    "iso": "nāyi",
+    "phonetic": "naayi",
+    "english": "dog",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-873",
+    "native": "ನರಿ",
+    "iso": "nari",
+    "phonetic": "nari",
+    "english": "fox",
+    "category": "animals",
+    "level": 1
+  },
+  {
+    "id": "w-874",
+    "native": "ಬೆಕ್ಕು",
+    "iso": "bekku",
+    "phonetic": "bekku",
+    "english": "cat",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-875",
+    "native": "ಹಸು",
+    "iso": "hasu",
+    "phonetic": "hasu",
+    "english": "cow",
+    "category": "animals",
+    "level": 1
+  },
+  {
+    "id": "w-876",
+    "native": "ಎಮ್ಮೆ",
+    "iso": "emme",
+    "phonetic": "emme",
+    "english": "buffalo",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-877",
+    "native": "ಮೇಕೆ",
+    "iso": "mēke",
+    "phonetic": "meke",
+    "english": "goat",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-878",
+    "native": "ಕುರಿ",
+    "iso": "kuri",
+    "phonetic": "kuri",
+    "english": "sheep",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-879",
+    "native": "ಕತ್ತೆ",
+    "iso": "katte",
+    "phonetic": "katte",
+    "english": "donkey",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-880",
+    "native": "ಆನೆ",
+    "iso": "āne",
+    "phonetic": "aane",
+    "english": "elephant",
+    "category": "animals",
+    "level": 1
+  },
+  {
+    "id": "w-881",
+    "native": "ಹುಲಿ",
+    "iso": "huli",
+    "phonetic": "huli",
+    "english": "tiger",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-882",
+    "native": "ಸಿಂಹ",
+    "iso": "siṁha",
+    "phonetic": "simha",
+    "english": "lion",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-883",
+    "native": "ಕೋತಿ",
+    "iso": "kōti",
+    "phonetic": "koti",
+    "english": "monkey",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-884",
+    "native": "ಜಿಂಕೆ",
+    "iso": "jiṁke",
+    "phonetic": "jinke",
+    "english": "deer",
+    "category": "animals",
+    "level": 2
+  },
+  {
+    "id": "w-885",
+    "native": "ಒಲೆ",
+    "iso": "ole",
+    "phonetic": "ole",
+    "english": "hearth",
+    "category": "home",
+    "level": 1
+  },
+  {
+    "id": "w-886",
+    "native": "ಸೌಟು",
+    "iso": "sauṭu",
+    "phonetic": "sautu",
+    "english": "ladle",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-887",
+    "native": "ಜರಡಿ",
+    "iso": "jaraḍi",
+    "phonetic": "jaradi",
+    "english": "sieve",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-888",
+    "native": "ಕೇಶಿ",
+    "iso": "kēśi",
+    "phonetic": "keshi",
+    "english": "tongs",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-889",
+    "native": "ತುರಿ",
+    "iso": "turi",
+    "phonetic": "turi",
+    "english": "grater",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-891",
+    "native": "ಪಾತ್ರೆ",
+    "iso": "pātre",
+    "phonetic": "paatre",
+    "english": "vessel",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-892",
+    "native": "ಬೆಂಕಿಪೆಟ್ಟಿಗೆ",
+    "iso": "beṁkipeṭṭige",
+    "phonetic": "benkipettige",
+    "english": "match box",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-894",
+    "native": "ಕವಲುಚಮಚ",
+    "iso": "kavalucamaca",
+    "phonetic": "kavaluchamacha",
+    "english": "fork",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-895",
+    "native": "ಜಾಡಿ",
+    "iso": "jāḍi",
+    "phonetic": "jaadi",
+    "english": "jar",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-896",
+    "native": "ಚಮಚ",
+    "iso": "camaca",
+    "phonetic": "chamacha",
+    "english": "spoon",
+    "category": "home",
+    "level": 1
+  },
+  {
+    "id": "w-897",
+    "native": "ಚಿಮಣಿ",
+    "iso": "cimaṇi",
+    "phonetic": "chimani",
+    "english": "chimney",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-898",
+    "native": "ಬ್ರೂಮ್",
+    "iso": "brūm",
+    "phonetic": "broom",
+    "english": "broom",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-899",
+    "native": "ತಟ್ಟೆ",
+    "iso": "taṭṭe",
+    "phonetic": "tatte",
+    "english": "plate",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-900",
+    "native": "ನಲ್ಲಿ",
+    "iso": "nalli",
+    "phonetic": "nalli",
+    "english": "tap",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-901",
+    "native": "ಒನಕೆ",
+    "iso": "onake",
+    "phonetic": "onake",
+    "english": "pounder",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-902",
+    "native": "ಕೂಜಾ",
+    "iso": "kūjā",
+    "phonetic": "koojaa",
+    "english": "flagon",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-903",
+    "native": "ಪುರಿ ರೋಲಿಂಗ್ ಪಿನ್",
+    "iso": "puri rōliṁg pin",
+    "phonetic": "puri roling pin",
+    "english": "rolling pin",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-904",
+    "native": "ಮಂತು",
+    "iso": "maṁtu",
+    "phonetic": "mantu",
+    "english": "churner",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-905",
+    "native": "ಮೇಜು",
+    "iso": "mēju",
+    "phonetic": "meju",
+    "english": "table",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-906",
+    "native": "ಕಸದ ಬುಟ್ಟಿ",
+    "iso": "kasada buṭṭi",
+    "phonetic": "kasada butti",
+    "english": "dustbin",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-907",
+    "native": "ಚಿನ್ನ",
+    "iso": "cinna",
+    "phonetic": "chinna",
+    "english": "gold",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-908",
+    "native": "ಬೆಳ್ಳಿ",
+    "iso": "beḷḷi",
+    "phonetic": "belli",
+    "english": "silver",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-909",
+    "native": "ಹಿತ್ತಾಳೆ",
+    "iso": "hittāḷe",
+    "phonetic": "hittaale",
+    "english": "brass",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-910",
+    "native": "ತಾಮ್ರ",
+    "iso": "tāmra",
+    "phonetic": "taamra",
+    "english": "copper",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-911",
+    "native": "ಉಕ್ಕು",
+    "iso": "ukku",
+    "phonetic": "ukku",
+    "english": "steel",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-912",
+    "native": "ಕಬ್ಬಿಣ",
+    "iso": "kabbiṇa",
+    "phonetic": "kabbina",
+    "english": "iron",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-913",
+    "native": "ತವರ",
+    "iso": "tavara",
+    "phonetic": "tavara",
+    "english": "tin",
+    "category": "objects",
+    "level": 1
+  },
+  {
+    "id": "w-914",
+    "native": "ಸೀಸ",
+    "iso": "sīsa",
+    "phonetic": "seesa",
+    "english": "lead",
+    "category": "objects",
+    "level": 1
+  },
+  {
+    "id": "w-915",
+    "native": "ಅರಿಶಿನ",
+    "iso": "ariśina",
+    "phonetic": "arishina",
+    "english": "turmeric",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-916",
+    "native": "ಮೆಣಸಿನಕಾಯಿ",
+    "iso": "meṇasinakāyi",
+    "phonetic": "menasinakaayi",
+    "english": "chilli",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-917",
+    "native": "ಕೊತ್ತಂಬರಿ",
+    "iso": "kottaṁbari",
+    "phonetic": "kottambari",
+    "english": "coriander",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-918",
+    "native": "ಸಾಸಿವೆ",
+    "iso": "sāsive",
+    "phonetic": "saasive",
+    "english": "mustard",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-919",
+    "native": "ಜೀರಿಗೆ",
+    "iso": "jīrige",
+    "phonetic": "jeerige",
+    "english": "cumin seeds",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-920",
+    "native": "ಖಸಖಸ",
+    "iso": "khasakhasa",
+    "phonetic": "khasakhasa",
+    "english": "poppy plant seeds",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-921",
+    "native": "ಇಂಗು",
+    "iso": "iṁgu",
+    "phonetic": "ingu",
+    "english": "asafoetida",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-922",
+    "native": "ಮೆಂತ್ಯ",
+    "iso": "meṁtya",
+    "phonetic": "mentya",
+    "english": "fenugreek",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-923",
+    "native": "ಲವಂಗ",
+    "iso": "lavaṁga",
+    "phonetic": "lavanga",
+    "english": "cloves",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-924",
+    "native": "ಏಲಕ್ಕಿ",
+    "iso": "ēlakki",
+    "phonetic": "elakki",
+    "english": "cardamom",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-925",
+    "native": "ಮೆಣಸು",
+    "iso": "meṇasu",
+    "phonetic": "menasu",
+    "english": "pepper",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-926",
+    "native": "ಹುಣಸೆಹಣ್ಣು",
+    "iso": "huṇasehaṇṇu",
+    "phonetic": "hunasehannu",
+    "english": "tamarind",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-927",
+    "native": "ಉಪ್ಪು",
+    "iso": "uppu",
+    "phonetic": "uppu",
+    "english": "salt",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-928",
+    "native": "ಖಾರದ ಪುಡಿ",
+    "iso": "khārada puḍi",
+    "phonetic": "khaarada pudi",
+    "english": "chilli powder",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-929",
+    "native": "ಬೆಲ್ಲ",
+    "iso": "bella",
+    "phonetic": "bella",
+    "english": "jaggery",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-930",
+    "native": "ಸಕ್ಕರೆ",
+    "iso": "sakkare",
+    "phonetic": "sakkare",
+    "english": "sugar",
+    "category": "food",
+    "level": 2
+  },
+  {
+    "id": "w-931",
+    "native": "ತೊಗರಿ ಬೇಳೆ",
+    "iso": "togari bēḷe",
+    "phonetic": "togari bele",
+    "english": "red gram dal",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-932",
+    "native": "ಉದ್ದಿನ ಬೇಳೆ",
+    "iso": "uddina bēḷe",
+    "phonetic": "uddina bele",
+    "english": "black gram dal",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-933",
+    "native": "ಕಡಲೆ ಬೇಳೆ",
+    "iso": "kaḍale bēḷe",
+    "phonetic": "kadale bele",
+    "english": "Bengal gram dal",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-934",
+    "native": "ಹೆಸರು ಬೇಳೆ",
+    "iso": "hesaru bēḷe",
+    "phonetic": "hesaru bele",
+    "english": "green gram dal",
+    "category": "food",
+    "level": 3
+  },
+  {
+    "id": "w-935",
+    "native": "ಉಂಗುರ",
+    "iso": "uṁgura",
+    "phonetic": "ungura",
+    "english": "ring",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-936",
+    "native": "ಕಂಕಣ",
+    "iso": "kaṁkaṇa",
+    "phonetic": "kankana",
+    "english": "bracelet",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-937",
+    "native": "ಸರಪಳಿ",
+    "iso": "sarapaḷi",
+    "phonetic": "sarapali",
+    "english": "chain",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-938",
+    "native": "ಬ್ರೋಚ್",
+    "iso": "brōc",
+    "phonetic": "broch",
+    "english": "brooch",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-939",
+    "native": "ಮೂಗುತಿ",
+    "iso": "mūguti",
+    "phonetic": "mooguti",
+    "english": "nose-ring",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-940",
+    "native": "ಕಿವಿ ಓಲೆ",
+    "iso": "kivi ōle",
+    "phonetic": "kivi ole",
+    "english": "earrings (tops)",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-941",
+    "native": "ಕೂದಲು ಕ್ಲಿಪ್",
+    "iso": "kūdalu klip",
+    "phonetic": "koodalu klip",
+    "english": "hair clip",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-942",
+    "native": "ಸೈಡ್ ಪಿನ್",
+    "iso": "saiḍ pin",
+    "phonetic": "said pin",
+    "english": "side pin",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-943",
+    "native": "ಬಳೆಗಳು",
+    "iso": "baḷegaḷu",
+    "phonetic": "balegalu",
+    "english": "bangle",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-944",
+    "native": "ಆಭರಣಗಳು",
+    "iso": "ābharaṇagaḷu",
+    "phonetic": "aabharanagalu",
+    "english": "jewelry",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-945",
+    "native": "ತಲೆ ಲಾಕೆಟ್",
+    "iso": "tale lākeṭ",
+    "phonetic": "tale laaket",
+    "english": "head locket",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-946",
+    "native": "ಪದಕ",
+    "iso": "padaka",
+    "phonetic": "padaka",
+    "english": "medal",
+    "category": "objects",
+    "level": 1
+  },
+  {
+    "id": "w-947",
+    "native": "ಕಿವಿಯೋಲೆಗಳು",
+    "iso": "kiviyōlegaḷu",
+    "phonetic": "kiviyolegalu",
+    "english": "ear studs",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-948",
+    "native": "ಕಿರೀಟ",
+    "iso": "kirīṭa",
+    "phonetic": "kireeta",
+    "english": "crown",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-949",
+    "native": "ವಂಕಿ",
+    "iso": "vaṁki",
+    "phonetic": "vanki",
+    "english": "armlet",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-950",
+    "native": "ಹಾರ",
+    "iso": "hāra",
+    "phonetic": "haara",
+    "english": "necklace",
+    "category": "objects",
+    "level": 1
+  },
+  {
+    "id": "w-951",
+    "native": "ಪಾದದ ಕಡಗ",
+    "iso": "pādada kaḍaga",
+    "phonetic": "paadada kadaga",
+    "english": "anklets",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-953",
+    "native": "ತೂಗಾಡುವಿಕೆಗಳು",
+    "iso": "tūgāḍuvikegaḷu",
+    "phonetic": "toogaaduvikegalu",
+    "english": "hangings",
+    "category": "objects",
+    "level": 3
+  },
+  {
+    "id": "w-954",
+    "native": "ಒಡ್ಯಾಣ",
+    "iso": "oḍyāṇa",
+    "phonetic": "odyaana",
+    "english": "waist ornament",
+    "category": "objects",
+    "level": 2
+  },
+  {
+    "id": "w-955",
+    "native": "ಅಗಲ",
+    "iso": "agala",
+    "phonetic": "agala",
+    "english": "width",
+    "category": "adjectives",
+    "level": 1
+  },
+  {
+    "id": "w-956",
+    "native": "ಉದ್ದ",
+    "iso": "udda",
+    "phonetic": "udda",
+    "english": "length",
+    "category": "adjectives",
+    "level": 2
+  },
+  {
+    "id": "w-957",
+    "native": "ಎತ್ತರ",
+    "iso": "ettara",
+    "phonetic": "ettara",
+    "english": "height",
+    "category": "adjectives",
+    "level": 2
+  },
+  {
+    "id": "w-958",
+    "native": "ಕುಳ್ಳ",
+    "iso": "kuḷḷa",
+    "phonetic": "kulla",
+    "english": "short",
+    "category": "adjectives",
+    "level": 2
+  },
+  {
+    "id": "w-959",
+    "native": "ದೊಡ್ಡ",
+    "iso": "doḍḍa",
+    "phonetic": "dodda",
+    "english": "big",
+    "category": "adjectives",
+    "level": 2
+  },
+  {
+    "id": "w-960",
+    "native": "ಚಿಕ್ಕ",
+    "iso": "cikka",
+    "phonetic": "chikka",
+    "english": "small",
+    "category": "adjectives",
+    "level": 2
+  },
+  {
+    "id": "w-961",
+    "native": "ಭಾರ",
+    "iso": "bhāra",
+    "phonetic": "bhaara",
+    "english": "heavy",
+    "category": "adjectives",
+    "level": 1
+  },
+  {
+    "id": "w-962",
+    "native": "ಗುಂಡ",
+    "iso": "guṁḍa",
+    "phonetic": "gunda",
+    "english": "round",
+    "category": "adjectives",
+    "level": 2
+  },
+  {
+    "id": "w-963",
+    "native": "ಬಾಗಿಲುಗಳು",
+    "iso": "bāgilugaḷu",
+    "phonetic": "baagilugalu",
+    "english": "doors",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-964",
+    "native": "ಪ್ರವೇಶ ದ್ವಾರ",
+    "iso": "pravēśa dvāra",
+    "phonetic": "pravesha dvaara",
+    "english": "entrance",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-965",
+    "native": "ಕಿಟಕಿಗಳು",
+    "iso": "kiṭakigaḷu",
+    "phonetic": "kitakigalu",
+    "english": "windows",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-966",
+    "native": "ಕೋಣೆ",
+    "iso": "kōṇe",
+    "phonetic": "kone",
+    "english": "room",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-967",
+    "native": "ವರಾಂಡ",
+    "iso": "varāṁḍa",
+    "phonetic": "varaanda",
+    "english": "verandah",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-968",
+    "native": "ಅಲಮಾರು",
+    "iso": "alamāru",
+    "phonetic": "alamaaru",
+    "english": "wardrobe (almirah)",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-969",
+    "native": "ಹೊಸ್ತಿಲು",
+    "iso": "hostilu",
+    "phonetic": "hostilu",
+    "english": "threshold",
+    "category": "home",
+    "level": 3
+  },
+  {
+    "id": "w-970",
+    "native": "ಛಾವಣಿ",
+    "iso": "chāvaṇi",
+    "phonetic": "chhaavani",
+    "english": "roof",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-971",
+    "native": "ಗವಾಕ್ಷ",
+    "iso": "gavākṣa",
+    "phonetic": "gavaaksha",
+    "english": "ventilator",
+    "category": "home",
+    "level": 2
+  },
+  {
+    "id": "w-972",
+    "native": "ಮೆಟ್ಟಿಲುಗಳು",
+    "iso": "meṭṭilugaḷu",
+    "phonetic": "mettilugalu",
+    "english": "steps",
+    "category": "home",
+    "level": 3
+  }
+]

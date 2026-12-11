@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# generated per-language corpus JSON (scripts/build-public-data.ts, runs on predev/prebuild)
+/public/data/

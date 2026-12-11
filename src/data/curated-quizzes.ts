@@ -1,19 +1,20 @@
 import type { CuratedQuiz, QuizOption, QuizQuestion, Section } from "@/lib/types";
+import type { LangCode } from "@/lib/languages";
 
 // ---------------------------------------------------------------------------
-// Hand-authored quizzes that test real reading skill — syllable blending,
+// Hand-authored TELUGU quizzes that test real reading skill — syllable blending,
 // matra recognition, odd-one-out, minimal pairs and short comprehension —
 // rather than simple one-to-one field mapping.
 // ---------------------------------------------------------------------------
 
 let counter = 0;
-function opt(label: string, correct = false, isTelugu = false): QuizOption {
-    return { id: `cqo-${counter++}`, label, correct, isTelugu };
+function opt(label: string, correct = false, isNative = false): QuizOption {
+    return { id: `cqo-te-${counter++}`, label, correct, isNative };
 }
 
 interface Q {
     prompt: string;
-    promptIsTelugu?: boolean;
+    promptIsNative?: boolean;
     speak?: string;
     options: QuizOption[];
     explanation?: string;
@@ -21,13 +22,13 @@ interface Q {
 
 function q(item: Q, section: Section, index: number): QuizQuestion {
     return {
-        id: `cq-${section}-${index}`,
-        mode: "te-to-roman",
+        id: `cq-te-${section}-${index}`,
+        mode: "native-to-roman",
         prompt: item.prompt,
-        promptIsTelugu: item.promptIsTelugu ?? false,
+        promptIsNative: item.promptIsNative ?? false,
         speak: item.speak,
         options: item.options,
-        cardId: `curated-${section}-${index}`,
+        cardId: `curated-te-${section}-${index}`,
         explanation: item.explanation,
     };
 }
@@ -37,31 +38,31 @@ function q(item: Q, section: Section, index: number): QuizQuestion {
 const alphabetReading: Q[] = [
     {
         prompt: "కి",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("ki", true), opt("ku"), opt("ka"), opt("kee")],
         explanation: "క (k) + the 'i' sign ి = ki.",
     },
     {
         prompt: "మా",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("maa", true), opt("ma"), opt("mi"), opt("mu")],
         explanation: "మ (ma) + the long 'aa' sign ా = maa.",
     },
     {
         prompt: "తో",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("too", true), opt("ta"), opt("ti"), opt("tu")],
         explanation: "త (ta) + the long 'oo' sign ో = too.",
     },
     {
         prompt: "నే",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("nae", true), opt("na"), opt("ni"), opt("nu")],
         explanation: "న (na) + the long 'ē' sign ే = nae.",
     },
     {
         prompt: "పు",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("pu", true), opt("pa"), opt("po"), opt("pi")],
         explanation: "ప (pa) + the 'u' sign ు = pu.",
     },
@@ -103,13 +104,13 @@ const alphabetSyllables: Q[] = [
 const wordsReading: Q[] = [
     {
         prompt: "నీరు",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("water", true), opt("fire"), opt("tree"), opt("house")],
         explanation: "నీరు (neeru) = water.",
     },
     {
         prompt: "Read it, then pick the meaning: ఇల్లు",
-        promptIsTelugu: true,
+        promptIsNative: true,
         options: [opt("house", true), opt("school"), opt("road"), opt("market")],
         explanation: "ఇల్లు (illu) = house.",
     },
@@ -136,7 +137,7 @@ const wordsReading: Q[] = [
 const sentenceComprehension: Q[] = [
     {
         prompt: "Read: «నా పేరు రవి.» — What is the person's name?",
-        promptIsTelugu: false,
+        promptIsNative: false,
         options: [opt("Ravi", true), opt("Sita"), opt("Kiran"), opt("Anu")],
         explanation: "నా పేరు రవి = “My name is Ravi.”",
     },
@@ -162,37 +163,37 @@ const sentenceComprehension: Q[] = [
     },
 ];
 
-export const CURATED_QUIZZES: CuratedQuiz[] = [
+const TELUGU_CURATED_QUIZZES: CuratedQuiz[] = [
     {
-        id: "cq-alpha-reading",
+        id: "cq-te-alpha-reading",
         section: "alphabet",
         title: "Blend the syllables",
         description: "Combine each consonant with its vowel sign and read it aloud.",
         questions: alphabetReading.map((item, i) => q(item, "alphabet", i)),
     },
     {
-        id: "cq-alpha-odd",
+        id: "cq-te-alpha-odd",
         section: "alphabet",
         title: "Spot the letter",
         description: "Tell vowels from consonants and recognise matras.",
         questions: alphabetOddOne.map((item, i) => q(item, "alphabet", 100 + i)),
     },
     {
-        id: "cq-alpha-syllables",
+        id: "cq-te-alpha-syllables",
         section: "alphabet",
         title: "Count the syllables",
         description: "Break words into their syllable beats.",
         questions: alphabetSyllables.map((item, i) => q(item, "alphabet", 200 + i)),
     },
     {
-        id: "cq-words-reading",
+        id: "cq-te-words-reading",
         section: "words",
         title: "Read & understand words",
         description: "Read the Telugu word, then choose the right meaning.",
         questions: wordsReading.map((item, i) => q(item, "words", i)),
     },
     {
-        id: "cq-sentences-comprehension",
+        id: "cq-te-sentences-comprehension",
         section: "sentences",
         title: "Reading comprehension",
         description: "Read each short sentence and answer the question.",
@@ -200,6 +201,8 @@ export const CURATED_QUIZZES: CuratedQuiz[] = [
     },
 ];
 
-export function curatedForSection(section: Section): CuratedQuiz[] {
-    return CURATED_QUIZZES.filter((q) => q.section === section);
+/** Curated quizzes for a language + section (Telugu only for now). */
+export function curatedFor(lang: LangCode, section: Section): CuratedQuiz[] {
+    if (lang !== "te") return [];
+    return TELUGU_CURATED_QUIZZES.filter((q) => q.section === section);
 }

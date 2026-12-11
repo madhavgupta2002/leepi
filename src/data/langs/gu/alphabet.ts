@@ -1,0 +1,85 @@
+import type { AlphabetData } from "@/lib/alphabet-types";
+
+// Hand-curated Gujarati alphabet (મૂળાક્ષર). Single-letter romanizations are
+// curated, not auto-transliterated. Example-word romanizations follow Gujarati
+// pronunciation (final inherent "a" dropped: કમળ = kamaḷ; final nasal ં written ṁ).
+// Ids follow the shared scheme (v-a, c-ka, mod-anusvara, conj-tra) — do not rename.
+export const ALPHABET: AlphabetData = {
+    // સ્વર — vowels
+    vowels: [
+        { id: "v-a", native: "અ", sign: "", iso: "a", phonetic: "a", example: { native: "અનાનસ", iso: "anānas", phonetic: "anaanas", english: "pineapple" } },
+        { id: "v-aa", native: "આ", sign: "ા", iso: "ā", phonetic: "aa", example: { native: "આંખ", iso: "āṁkh", phonetic: "aankh", english: "eye" } },
+        { id: "v-i", native: "ઇ", sign: "િ", iso: "i", phonetic: "i", example: { native: "ઇમારત", iso: "imārat", phonetic: "imaarat", english: "building" } },
+        { id: "v-ii", native: "ઈ", sign: "ી", iso: "ī", phonetic: "ee", example: { native: "ઈંડું", iso: "īṁḍuṁ", phonetic: "eendu", english: "egg" } },
+        { id: "v-u", native: "ઉ", sign: "ુ", iso: "u", phonetic: "u", example: { native: "ઉંદર", iso: "uṁdar", phonetic: "undar", english: "mouse" } },
+        { id: "v-uu", native: "ઊ", sign: "ૂ", iso: "ū", phonetic: "oo", example: { native: "ઊન", iso: "ūn", phonetic: "oon", english: "wool" } },
+        { id: "v-ru", native: "ઋ", sign: "ૃ", iso: "r̥", phonetic: "ru", example: { native: "ઋષિ", iso: "r̥ṣi", phonetic: "rushi", english: "sage" } },
+        { id: "v-e", native: "એ", sign: "ે", iso: "e", phonetic: "e", example: { native: "એક", iso: "ek", phonetic: "ek", english: "one" } },
+        { id: "v-ai", native: "ઐ", sign: "ૈ", iso: "ai", phonetic: "ai", example: { native: "ઐરાવત", iso: "airāvat", phonetic: "airaavat", english: "Airavata (Indra's elephant)" } },
+        { id: "v-o", native: "ઓ", sign: "ો", iso: "o", phonetic: "o", example: { native: "ઓશીકું", iso: "ośīkuṁ", phonetic: "osheeku", english: "pillow" } },
+        { id: "v-au", native: "ઔ", sign: "ૌ", iso: "au", phonetic: "au", example: { native: "ઔષધ", iso: "auṣadh", phonetic: "aushadh", english: "medicine" } },
+    ],
+    // વ્યંજન — consonants
+    consonants: [
+        { id: "c-ka", native: "ક", onsetIso: "k", onsetPhonetic: "k", group: "Velar", example: { native: "કમળ", iso: "kamaḷ", phonetic: "kamal", english: "lotus" } },
+        { id: "c-kha", native: "ખ", onsetIso: "kh", onsetPhonetic: "kh", group: "Velar", example: { native: "ખુરશી", iso: "khurśī", phonetic: "khurshee", english: "chair" } },
+        { id: "c-ga", native: "ગ", onsetIso: "g", onsetPhonetic: "g", group: "Velar", example: { native: "ગાય", iso: "gāy", phonetic: "gaay", english: "cow" } },
+        { id: "c-gha", native: "ઘ", onsetIso: "gh", onsetPhonetic: "gh", group: "Velar", example: { native: "ઘર", iso: "ghar", phonetic: "ghar", english: "house" } },
+        { id: "c-nga", native: "ઙ", onsetIso: "ṅ", onsetPhonetic: "ng", group: "Velar", example: { native: "વાઙ્મય", iso: "vāṅmay", phonetic: "vaangmay", english: "literature" } },
+        { id: "c-ca", native: "ચ", onsetIso: "c", onsetPhonetic: "ch", group: "Palatal", example: { native: "ચકલી", iso: "caklī", phonetic: "chaklee", english: "sparrow" } },
+        { id: "c-cha", native: "છ", onsetIso: "ch", onsetPhonetic: "chh", group: "Palatal", example: { native: "છત્રી", iso: "chatrī", phonetic: "chhatree", english: "umbrella" } },
+        { id: "c-ja", native: "જ", onsetIso: "j", onsetPhonetic: "j", group: "Palatal", example: { native: "જમરૂખ", iso: "jamrūkh", phonetic: "jamrookh", english: "guava" } },
+        { id: "c-jha", native: "ઝ", onsetIso: "jh", onsetPhonetic: "jh", group: "Palatal", example: { native: "ઝાડ", iso: "jhāḍ", phonetic: "jhaad", english: "tree" } },
+        { id: "c-nya", native: "ઞ", onsetIso: "ñ", onsetPhonetic: "ny", group: "Palatal", example: { native: "વ્યઞ્જન", iso: "vyañjan", phonetic: "vyanjan", english: "consonant" } },
+        { id: "c-tta", native: "ટ", onsetIso: "ṭ", onsetPhonetic: "t", group: "Retroflex", example: { native: "ટમેટું", iso: "ṭameṭuṁ", phonetic: "tametu", english: "tomato" } },
+        { id: "c-ttha", native: "ઠ", onsetIso: "ṭh", onsetPhonetic: "th", group: "Retroflex", example: { native: "ઠંડી", iso: "ṭhaṁḍī", phonetic: "thandee", english: "cold (weather)" } },
+        { id: "c-dda", native: "ડ", onsetIso: "ḍ", onsetPhonetic: "d", group: "Retroflex", example: { native: "ડમરુ", iso: "ḍamru", phonetic: "damru", english: "small hand drum" } },
+        { id: "c-ddha", native: "ઢ", onsetIso: "ḍh", onsetPhonetic: "dh", group: "Retroflex", example: { native: "ઢોલ", iso: "ḍhol", phonetic: "dhol", english: "drum" } },
+        { id: "c-nna", native: "ણ", onsetIso: "ṇ", onsetPhonetic: "n", group: "Retroflex", example: { native: "બાણ", iso: "bāṇ", phonetic: "baan", english: "arrow" } },
+        { id: "c-ta", native: "ત", onsetIso: "t", onsetPhonetic: "t", group: "Dental", example: { native: "તલવાર", iso: "talvār", phonetic: "talvaar", english: "sword" } },
+        { id: "c-tha", native: "થ", onsetIso: "th", onsetPhonetic: "th", group: "Dental", example: { native: "થાળી", iso: "thāḷī", phonetic: "thaalee", english: "plate" } },
+        { id: "c-da", native: "દ", onsetIso: "d", onsetPhonetic: "d", group: "Dental", example: { native: "દાદા", iso: "dādā", phonetic: "daadaa", english: "grandfather" } },
+        { id: "c-dha", native: "ધ", onsetIso: "dh", onsetPhonetic: "dh", group: "Dental", example: { native: "ધજા", iso: "dhajā", phonetic: "dhajaa", english: "flag" } },
+        { id: "c-na", native: "ન", onsetIso: "n", onsetPhonetic: "n", group: "Dental", example: { native: "નળ", iso: "naḷ", phonetic: "nal", english: "tap" } },
+        { id: "c-pa", native: "પ", onsetIso: "p", onsetPhonetic: "p", group: "Labial", example: { native: "પતંગ", iso: "pataṁg", phonetic: "patang", english: "kite" } },
+        { id: "c-pha", native: "ફ", onsetIso: "ph", onsetPhonetic: "ph", group: "Labial", example: { native: "ફળ", iso: "phaḷ", phonetic: "phal", english: "fruit" } },
+        { id: "c-ba", native: "બ", onsetIso: "b", onsetPhonetic: "b", group: "Labial", example: { native: "બતક", iso: "batak", phonetic: "batak", english: "duck" } },
+        { id: "c-bha", native: "ભ", onsetIso: "bh", onsetPhonetic: "bh", group: "Labial", example: { native: "ભમરો", iso: "bhamro", phonetic: "bhamro", english: "bumblebee" } },
+        { id: "c-ma", native: "મ", onsetIso: "m", onsetPhonetic: "m", group: "Labial", example: { native: "મરચું", iso: "marcuṁ", phonetic: "marchu", english: "chilli" } },
+        { id: "c-ya", native: "ય", onsetIso: "y", onsetPhonetic: "y", group: "Approximant", example: { native: "યંત્ર", iso: "yaṁtra", phonetic: "yantra", english: "machine" } },
+        { id: "c-ra", native: "ર", onsetIso: "r", onsetPhonetic: "r", group: "Approximant", example: { native: "રમકડું", iso: "ramakḍuṁ", phonetic: "ramakdu", english: "toy" } },
+        { id: "c-la", native: "લ", onsetIso: "l", onsetPhonetic: "l", group: "Approximant", example: { native: "લસણ", iso: "lasaṇ", phonetic: "lasan", english: "garlic" } },
+        { id: "c-va", native: "વ", onsetIso: "v", onsetPhonetic: "v", group: "Approximant", example: { native: "વહાણ", iso: "vahāṇ", phonetic: "vahaan", english: "ship" } },
+        { id: "c-sha", native: "શ", onsetIso: "ś", onsetPhonetic: "sh", group: "Sibilant", example: { native: "શાક", iso: "śāk", phonetic: "shaak", english: "vegetable" } },
+        { id: "c-ssa", native: "ષ", onsetIso: "ṣ", onsetPhonetic: "sh", group: "Sibilant", example: { native: "ષટ્કોણ", iso: "ṣaṭkoṇ", phonetic: "shatkon", english: "hexagon" } },
+        { id: "c-sa", native: "સ", onsetIso: "s", onsetPhonetic: "s", group: "Sibilant", example: { native: "સસલું", iso: "sasluṁ", phonetic: "saslu", english: "rabbit" } },
+        { id: "c-ha", native: "હ", onsetIso: "h", onsetPhonetic: "h", group: "Sibilant", example: { native: "હરણ", iso: "haraṇ", phonetic: "haran", english: "deer" } },
+        { id: "c-lla", native: "ળ", onsetIso: "ḷ", onsetPhonetic: "l", group: "Other", example: { native: "વાદળ", iso: "vādaḷ", phonetic: "vaadal", english: "cloud" } },
+        { id: "c-ksha", native: "ક્ષ", onsetIso: "kṣ", onsetPhonetic: "ksh", group: "Other", example: { native: "ક્ષમા", iso: "kṣamā", phonetic: "kshamaa", english: "forgiveness" } },
+        { id: "c-jnya", native: "જ્ઞ", onsetIso: "jñ", onsetPhonetic: "gny", group: "Other", example: { native: "જ્ઞાન", iso: "jñān", phonetic: "gnyaan", english: "knowledge" } },
+    ],
+    modifiers: [
+        { id: "mod-anusvara", native: "ં", iso: "ṁ", phonetic: "n", english: "Anusvara (અનુસ્વાર) — nasal 'n'/'m' sound, e.g. અં (an)", example: { native: "અંગૂઠો", iso: "aṁgūṭho", phonetic: "angootho", english: "thumb" } },
+        { id: "mod-visarga", native: "ઃ", iso: "ḥ", phonetic: "h", english: "Visarga (વિસર્ગ) — a breathy 'h', e.g. અઃ (ah)", example: { native: "દુઃખ", iso: "duḥkh", phonetic: "dukh", english: "sorrow" } },
+        { id: "mod-virama", native: "્", iso: "(halant)", phonetic: "(halant)", english: "Halant (હલંત) — removes the inherent 'a'; joins consonants into જોડાક્ષર", example: { native: "અર્થાત્", iso: "arthāt", phonetic: "arthaat", english: "that is to say" } },
+    ],
+    // જોડાક્ષર — conjuncts (ક્ષ and જ્ઞ are listed with the consonants, as in the Gujarati મૂળાક્ષર)
+    conjuncts: [
+        { id: "conj-tra", native: "ત્ર", iso: "tra", phonetic: "tra", english: "t + r (written as one letter)", example: { native: "પત્ર", iso: "patra", phonetic: "patra", english: "letter" } },
+        { id: "conj-shra", native: "શ્ર", iso: "śra", phonetic: "shra", english: "ś + r (written as one letter)", example: { native: "શ્રમ", iso: "śram", phonetic: "shram", english: "labour" } },
+        { id: "conj-pra", native: "પ્ર", iso: "pra", phonetic: "pra", english: "p + r cluster", example: { native: "પ્રકાશ", iso: "prakāś", phonetic: "prakaash", english: "light" } },
+        { id: "conj-sta", native: "સ્ત", iso: "sta", phonetic: "sta", english: "s + t cluster", example: { native: "રસ્તો", iso: "rasto", phonetic: "rasto", english: "road" } },
+        { id: "conj-cca", native: "ચ્ચ", iso: "cca", phonetic: "chcha", english: "double ch", example: { native: "બચ્ચું", iso: "baccuṁ", phonetic: "bachchu", english: "little child" } },
+        { id: "conj-ddha", native: "દ્ધ", iso: "ddha", phonetic: "ddha", english: "d + dh (stacked)", example: { native: "યુદ્ધ", iso: "yuddh", phonetic: "yuddh", english: "war" } },
+        { id: "conj-rya", native: "ર્ય", iso: "rya", phonetic: "rya", english: "r + y — r is written as a hook (reph) on top", example: { native: "સૂર્ય", iso: "sūrya", phonetic: "soorya", english: "sun" } },
+        { id: "conj-gna", native: "ગ્ન", iso: "gna", phonetic: "gna", english: "g + n cluster", example: { native: "લગ્ન", iso: "lagna", phonetic: "lagna", english: "wedding" } },
+    ],
+    comboConsonants: ["c-ka", "c-ga", "c-ca", "c-ja", "c-ta", "c-da", "c-na", "c-pa", "c-ba", "c-ma", "c-ra", "c-la"],
+    labels: {
+        vowels: "સ્વર (Vowels)",
+        consonants: "વ્યંજન (Consonants)",
+        combinations: "બારાખડી (Barakhadi)",
+        conjuncts: "જોડાક્ષર (Conjuncts)",
+        matraExample: "ક",
+    },
+};

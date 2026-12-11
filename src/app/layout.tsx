@@ -1,25 +1,17 @@
 import type { Metadata } from "next";
-import { Geist, Noto_Sans_Telugu } from "next/font/google";
 import "./globals.css";
+import { fontVariables } from "@/app/fonts";
 import { SettingsProvider } from "@/lib/romanization";
 import { AppNav } from "@/components/AppNav";
 import { SiteFooter } from "@/components/SiteFooter";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const notoTelugu = Noto_Sans_Telugu({
-  variable: "--font-telugu",
-  subsets: ["telugu"],
-  weight: ["400", "500", "600", "700"],
-});
-
 export const metadata: Metadata = {
-  title: "Leepi — Learn to read Telugu",
+  title: {
+    default: "Leepi — Learn to read Indian scripts",
+    template: "%s — Leepi",
+  },
   description:
-    "Learn to read written Telugu: alphabet, words and sentences with flashcards, quizzes, audio and progress tracking.",
+    "Learn to read Telugu, Hindi, Marathi, Gujarati, Bengali, Punjabi, Tamil, Kannada and Malayalam: alphabet, words and sentences with flashcards, quizzes, audio and progress tracking.",
 };
 
 export default function RootLayout({
@@ -28,10 +20,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${notoTelugu.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${fontVariables} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <SettingsProvider>
           <AppNav />
