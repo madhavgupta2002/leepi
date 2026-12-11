@@ -14,10 +14,9 @@
         "Past tense warm-up: நான் சாப்டேன் (naan saapten) = I ate; நீங்க சாப்டீங்களா? (neenga saapteengala?) = Did you eat?",
         "Negative past: நான் சாப்பிடல (naan saapidala) = I didn't eat; one form for every person.",
         "நீங்க என்ன சாப்டீங்க? (neenga enna saapteenga?) = What did you eat? — enna (what) sits before the verb.",
-        "The previous class (lesson 7) revised lessons 1–6; do the downloadable exercises.",
-        "Finishing these lessons completes level 1: you should introduce yourself confidently.",
-        "Self-introduction lines: என் பேரு… (en peru…) = my name is…, என் அம்மா பேரு… (en amma peru…) = my mother's name is…, என் ஊரு… (en ooru…) = my hometown is…",
-        "Today's main topic: prepositions (location words), then time words and days of the week."
+        "சாப்டீங்களா? / சாப்டேன் / சாப்பிடல covers asking, answering and denying 'did you eat?' in daily conversation.",
+        "With en peru, en amma peru and en ooru you can give a confident basic self-introduction.",
+        "Self-introduction lines: என் பேரு… (en peru…) = my name is…, என் அம்மா பேரு… (en amma peru…) = my mother's name is…, என் ஊரு… (en ooru…) = my hometown is…"
       ],
       "vocab": [
         {
@@ -296,7 +295,7 @@
         "Words ending in -டு double the consonant: veedu → veett-.",
         "Words ending in -ம் change to -த்த-: பழம் (pazham, fruit) → பழத்துல (pazhathula) = in the fruit; maram → marathukku.",
         "Possessive suffix -ஓட (-oda) = 's / of: மாமாவோட பொண்ணு (maamavoda ponnu) = uncle's daughter.",
-        "The full rules are in the downloadable lesson document."
+        "Pattern summary: -kku = to / before ulla-veliya, -la = in / at, -oda = 's (of)."
       ],
       "vocab": [
         {
@@ -343,7 +342,7 @@
         "பொம்மை (bommai) = doll; பந்து (pandhu) = ball; மேசை (mesai) = table; பெட்டி (petti) = box; பூனை / பூன (poonai / poona) = cat.",
         "பொம்மை என் கையில இருக்கு (bommai en kaiyila irukku) = The doll is in my hand.",
         "நான் தமிழ் கிளாஸ்ல இருக்கேன் (naan Tamil class-la irukken) = I am in Tamil class.",
-        "Practise by making your own sentence with each word."
+        "Any object + place word + irukku makes a 'where is it' sentence: பூனை மேசை மேல இருக்கு (poonai mesai mela irukku) = The cat is on the table."
       ],
       "vocab": [
         {
@@ -453,8 +452,8 @@
         "மதியம் (madhiyam) = noon / afternoon: மதியம் எங்க போறீங்க? (madhiyam enga poreenga?) = Where are you going at noon? — போ (po) = go.",
         "Evening = சாயந்திரம் (saayandhiram) or மாலை (maalai).",
         "Night = ராத்திரி (raathiri); midnight = நடு ராத்திரி (nadu raathiri) — நடு (nadu) = middle.",
-        "Yesterday = நேத்து (nethu): நேத்து ஏழாவது கிளாஸ் (nethu ezhaavadhu class) = yesterday was the 7th class.",
-        "Today = இன்னைக்கு (innaikku): இன்னைக்கு எட்டாவது கிளாஸ் (innaikku ettaavadhu class) = today is the 8th class.",
+        "Yesterday = நேத்து (nethu): நேத்து ஞாயிற்றுக் கிழமை (nethu nyaayitru kizhamai) = yesterday was Sunday; ordinals use -aavadhu: ஏழாவது (ezhaavadhu) = seventh.",
+        "Today = இன்னைக்கு (innaikku): இன்னைக்கு திங்கட் கிழமை (innaikku thingat kizhamai) = today is Monday; எட்டாவது (ettaavadhu) = eighth.",
         "Tomorrow = நாளைக்கு (naalaikku).",
         "Day before yesterday = முந்தாநேத்து (mundhaanethu); day after tomorrow = நாளன்னைக்கு (naalannaikku)."
       ],
@@ -1166,7 +1165,7 @@
       "id": "ta-l08-q017",
       "sectionId": "s2",
       "type": "vocab",
-      "prompt": "The teacher gives two words for 'under'. Which pair is it?",
+      "prompt": "Which pair of words both mean 'under'?",
       "options": [
         {
           "text": "மேல / உள்ள",
@@ -2998,9 +2997,9 @@
       "id": "ta-l08-q080",
       "sectionId": "s8",
       "type": "fill-blank",
-      "prompt": "Today is lesson 8. Complete: 'Yesterday was the seventh class.'",
-      "promptNative": "___ ஏழாவது கிளாஸ்",
-      "promptRoman": "___ ezhaavadhu class",
+      "prompt": "Today is Monday. Complete: 'Yesterday was Sunday.'",
+      "promptNative": "___ ஞாயிற்றுக் கிழமை",
+      "promptRoman": "___ nyaayitru kizhamai",
       "options": [
         {
           "text": "நாளைக்கு",
@@ -3022,7 +3021,7 @@
       "answer": 2,
       "solution": {
         "answer": "நேத்து (nethu)",
-        "why": "Lesson 7 was before today → yesterday = nethu.",
+        "why": "The day before today is yesterday = nethu; naalaikku = tomorrow, naalannaikku = day after tomorrow.",
         "remember": "nethu = yesterday."
       }
     },
@@ -3031,27 +3030,27 @@
       "sectionId": "s8",
       "type": "translate-to-english",
       "prompt": "What does this mean?",
-      "promptNative": "இன்னைக்கு எட்டாவது கிளாஸ்",
-      "promptRoman": "innaikku ettaavadhu class",
+      "promptNative": "இன்னைக்கு திங்கட் கிழமை",
+      "promptRoman": "innaikku thingat kizhamai",
       "options": [
         {
-          "text": "Tomorrow is the eighth class."
+          "text": "Tomorrow is Monday."
         },
         {
-          "text": "Yesterday was the eighth class."
+          "text": "Yesterday was Monday."
         },
         {
-          "text": "Today is the eighth class."
+          "text": "Today is Monday."
         },
         {
-          "text": "Today is the seventh class."
+          "text": "Today is Tuesday."
         }
       ],
       "answer": 2,
       "solution": {
-        "answer": "Today is the eighth class.",
-        "why": "innaikku = today; ettaavadhu = eighth (ezhaavadhu = seventh).",
-        "remember": "ettu = 8 → ettaavadhu."
+        "answer": "Today is Monday.",
+        "why": "innaikku = today; thingat kizhamai = Monday (sevvaai kizhamai would be Tuesday).",
+        "remember": "innaikku = today, thingal = Monday."
       }
     },
     {
@@ -3744,7 +3743,7 @@
       "id": "ta-l08-q106",
       "sectionId": "s10",
       "type": "usage",
-      "prompt": "How does the teacher say goodbye at the end of the lesson?",
+      "prompt": "You're leaving a friend you'll meet again the next day. What do you say?",
       "options": [
         {
           "text": "நேத்து பார்க்கலாம்",
@@ -3766,7 +3765,7 @@
       "answer": 3,
       "solution": {
         "answer": "நாளைக்கு பார்க்கலாம் (naalaikku paarkalaam)",
-        "why": "naalaikku = tomorrow + paarkalaam = let's see (each other).",
+        "why": "naalaikku = tomorrow + paarkalaam = let's see (each other); nethu = yesterday doesn't fit.",
         "remember": "paarkalaam = let's meet."
       }
     },

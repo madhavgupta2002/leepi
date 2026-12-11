@@ -6,9 +6,12 @@ import { formatMinutes } from "@/lib/lessons";
 import { VideoEmbed } from "@/components/lessons/VideoEmbed";
 import { LessonRecap } from "@/components/lessons/LessonRecap";
 import { LessonQuiz } from "@/components/lessons/LessonQuiz";
+import { ScriptToggle } from "@/components/lessons/ScriptToggle";
+import { useLessonText } from "@/lib/lesson-script";
 
 export function LessonView({ lesson }: { lesson: Lesson }) {
     const [tab, setTab] = useState<"recap" | "quiz">("recap");
+    const { t } = useLessonText(lesson);
     return (
         <div className="space-y-6">
             <VideoEmbed videoId={lesson.videoId} title={lesson.title} />
@@ -16,16 +19,19 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
                 <p className="text-sm text-muted">
                     {formatMinutes(lesson.durationSec)} · {lesson.sections.length} sections · {lesson.questions.length} questions
                 </p>
-                {lesson.summary && <p className="mt-2">{lesson.summary}</p>}
+                {lesson.summary && <p className="mt-2">{t(lesson.summary)}</p>}
             </div>
 
-            <div className="inline-flex rounded-lg border border-border p-1">
-                <TabButton active={tab === "recap"} onClick={() => setTab("recap")}>
-                    Recap
-                </TabButton>
-                <TabButton active={tab === "quiz"} onClick={() => setTab("quiz")}>
-                    Quiz
-                </TabButton>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="inline-flex rounded-lg border border-border p-1">
+                    <TabButton active={tab === "recap"} onClick={() => setTab("recap")}>
+                        Recap
+                    </TabButton>
+                    <TabButton active={tab === "quiz"} onClick={() => setTab("quiz")}>
+                        Quiz
+                    </TabButton>
+                </div>
+                <ScriptToggle />
             </div>
 
             {tab === "recap" ? (

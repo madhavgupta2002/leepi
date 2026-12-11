@@ -4,17 +4,17 @@
   "title": "Tamil Present Tense, Negatives & Everyday Sentences",
   "videoId": "njk576RExo8",
   "durationSec": 1654,
-  "summary": "After a quick recap of lesson 1 (nouns, pronouns, the -kku form and possessives), this lesson sorts Tamil sentences into belonging, about and action statements. You learn the negatives of non-motion verbs (pidikkaadhu, theriyaadhu, puriyaadhu, vendaam) and how present-tense verbs are built from stem + kir + subject marker, using padi, nada and iru. By the end you can say things like எனக்கு தமிழ் தெரியாது, நான் கதை படிக்கிறேன் and நீ எங்க இருக்க?",
+  "summary": "Tamil sentences fall into belonging, about and action statements. This covers the negatives of non-motion verbs (pidikkaadhu, theriyaadhu, puriyaadhu, vendaam) and how present-tense verbs are built from stem + kir + subject marker, using padi, nada and iru, with a quick revision of basic nouns, pronouns, the -kku form and possessives. You can then say things like எனக்கு தமிழ் தெரியாது, நான் கதை படிக்கிறேன் and நீ எங்க இருக்க?",
   "sections": [
     {
       "id": "s1",
-      "title": "Greeting the class",
+      "title": "Greetings: how are you?",
       "startSec": 7,
       "recap": [
-        "The class opens with எப்படி இருக்கீங்க எல்லாரும்? (eppadi irukkeenga ellaarum?) = How are you all?",
+        "A standard greeting to a group is எப்படி இருக்கீங்க எல்லாரும்? (eppadi irukkeenga ellaarum?) = How are you all?",
         "எல்லாரும் (ellaarum) = all of you / everyone.",
         "Reply: நான் நல்லா இருக்கேன் (naan nallaa irukken) = I am fine / doing well.",
-        "இருக்கீங்க (irukkeenga) is the respectful 'you are' form of இரு (iru, to be), taught properly later in this lesson."
+        "இருக்கீங்க (irukkeenga) is the respectful 'you are' form of இரு (iru, to be); the full present-tense forms of iru are below."
       ],
       "vocab": [
         {
@@ -37,13 +37,13 @@
     },
     {
       "id": "s2",
-      "title": "Recap of lesson 1: nouns, verbs and word order",
+      "title": "Revision: nouns, verbs and word order",
       "startSec": 32,
       "recap": [
-        "Nouns from lesson 1: அருண் (Arun, a name), அம்மா (amma, mother), பேனா (pena, pen), இட்லி (idli), புத்தகம் (puthagam, book), வீடு (veedu, house).",
+        "Basic nouns: அருண் (Arun, a name), அம்மா (amma, mother), பேனா (pena, pen), இட்லி (idli), புத்தகம் (puthagam, book), வீடு (veedu, house).",
         "என்ன (enna) = what; இது (idhu) = this; அது (adhu) = that.",
         "The இ (i) sound = near you, the அ (a) sound = far from you: இது / அது.",
-        "இது என்ன class? = What class is this? The proper Tamil word for class is வகுப்பு (vaguppu), but 'class' is fine for now.",
+        "இது என்ன class? = What class is this? The proper Tamil word for class is வகுப்பு (vaguppu), but spoken Tamil usually just says 'class'.",
         "Verbs: படி (padi) = read; பிடிக்கும் (pidikkum) = like, colloquially pudikkum; இரு (iru) = to be.",
         "Word order is Subject–Object–Verb: the verb always comes at the end, unlike English."
       ],
@@ -119,7 +119,7 @@
     },
     {
       "id": "s3",
-      "title": "Recap: subject pronouns and the -kku form",
+      "title": "Revision: subject pronouns and the -kku form",
       "startSec": 212,
       "recap": [
         "நான் (naan) = I; நாங்க (naanga) = we (listener not included); நாம (naama) = we (listener included).",
@@ -235,7 +235,7 @@
     },
     {
       "id": "s4",
-      "title": "Recap: possessives and uses of the -kku suffix",
+      "title": "Revision: possessives and uses of the -kku suffix",
       "startSec": 422,
       "recap": [
         "Possessives: a short form or the same word + ஓட (oda), which marks possession: என் / என்னோட (en / ennoda) = my.",
@@ -334,7 +334,7 @@
       "title": "Three kinds of statements",
       "startSec": 662,
       "recap": [
-        "Tamil sentences in this course come in three kinds: belonging statements, about statements and action statements.",
+        "Tamil sentences fall into three kinds: belonging statements, about statements and action statements.",
         "Belonging statements say who owns something, using ஓட (oda): என்னோட புத்தகம் (ennoda puthagam) = my book.",
         "Raj's house = ராஜோட வீடு (Raajoda veedu): name + ஓட.",
         "About statements use a non-motion verb (pidikkum, theriyum, puriyum, venum) with a -kku pronoun: எனக்கு தெரியும் (enakku theriyum) = I know.",
@@ -865,7 +865,7 @@
       "answer": 1,
       "solution": {
         "answer": "எல்லாரும் (ellaarum) = all of you, everyone",
-        "why": "The teacher asks எப்படி இருக்கீங்க எல்லாரும்? to the whole class; the others are pronouns.",
+        "why": "எப்படி இருக்கீங்க எல்லாரும்? greets a whole group of people; the other options are pronouns.",
         "remember": "ellaarum = 'all' + -um."
       }
     },
@@ -903,7 +903,7 @@
       "id": "ta-l02-q004",
       "sectionId": "s1",
       "type": "usage",
-      "prompt": "The teacher asks the class எப்படி இருக்கீங்க எல்லாரும்? Which reply fits for the whole group?",
+      "prompt": "A friend asks you and your group எப்படி இருக்கீங்க எல்லாரும்? Which reply fits when you answer for your own group?",
       "options": [
         {
           "text": "நீங்க எங்க இருக்கீங்க?",
@@ -925,7 +925,7 @@
       "answer": 2,
       "solution": {
         "answer": "நாங்க நல்லா இருக்கோம் (naanga nallaa irukkom) = We are fine",
-        "why": "A group answering uses naanga + -om ending; the teacher (listener) is not included.",
+        "why": "A group answering uses naanga + the -om ending; the person asking is not included.",
         "remember": "Asked as a group? Answer with naanga ... -om."
       }
     },
@@ -955,7 +955,7 @@
       "answer": 1,
       "solution": {
         "answer": "பேனா (pena) = pen",
-        "why": "Lesson 1's list: pena pen, puthagam book, veedu house, idli food.",
+        "why": "Basic nouns: pena = pen, puthagam = book, veedu = house, idli = food.",
         "remember": "pena ≈ 'pen' + a."
       }
     },
@@ -1020,29 +1020,33 @@
     {
       "id": "ta-l02-q008",
       "sectionId": "s2",
-      "type": "meaning",
-      "prompt": "In the lesson's noun list, what is அருண் (Arun)?",
+      "type": "usage",
+      "prompt": "How do you say \"Arun likes idli\"?",
       "promptNative": "அருண்",
       "promptRoman": "Arun",
       "options": [
         {
-          "text": "a person's name"
+          "text": "அருண் இட்லி பிடிக்கும்",
+          "roman": "Arun idli pidikkum"
         },
         {
-          "text": "a pen"
+          "text": "அருணுக்கு இட்லி பிடிக்கும்",
+          "roman": "Arunukku idli pidikkum"
         },
         {
-          "text": "a house"
+          "text": "அருணோட இட்லி பிடிக்கும்",
+          "roman": "Arunoda idli pidikkum"
         },
         {
-          "text": "a breakfast dish"
+          "text": "அருணுக்கு இட்லி பிடிக்காது",
+          "roman": "Arunukku idli pidikkaadhu"
         }
       ],
-      "answer": 0,
+      "answer": 1,
       "solution": {
-        "answer": "அருண் (Arun) = a person's name",
-        "why": "It is used as the sample subject, e.g. Arun-ukku idli pidikkum.",
-        "remember": "Arun = our sample person."
+        "answer": "அருணுக்கு இட்லி பிடிக்கும் (Arunukku idli pidikkum)",
+        "why": "Like is a non-motion verb, so the person takes -kku (Arun → Arunukku); -oda means possession and pidikkaadhu is negative.",
+        "remember": "Names take -kku too: Arunukku ... pidikkum."
       }
     },
     {
@@ -1111,7 +1115,7 @@
       "id": "ta-l02-q011",
       "sectionId": "s2",
       "type": "vocab",
-      "prompt": "What is the proper Tamil word for \"class\" (which beginners can replace with the English word)?",
+      "prompt": "What is the proper Tamil word for \"class\", which spoken Tamil often replaces with the English word?",
       "options": [
         {
           "text": "சாப்பாடு",
@@ -1133,7 +1137,7 @@
       "answer": 3,
       "solution": {
         "answer": "வகுப்பு (vaguppu) = class",
-        "why": "The teacher says the right word is vaguppu, but 'class' is fine for now.",
+        "why": "The proper word is vaguppu, but in speech people just say 'class'.",
         "remember": "Tamil vaguppu = Tamil class."
       }
     },
@@ -1161,7 +1165,7 @@
       "answer": 2,
       "solution": {
         "answer": "pidikkum is colloquially said pudikkum",
-        "why": "The teacher notes the right word is pidikkum, but people say pudikkum; pidikkaadhu is its negative.",
+        "why": "The proper form is pidikkum, but in speech people say pudikkum; pidikkaadhu is its negative.",
         "remember": "Spoken Tamil rounds pi- to pu-."
       }
     },
@@ -1225,7 +1229,7 @@
       "id": "ta-l02-q015",
       "sectionId": "s3",
       "type": "usage",
-      "prompt": "You are speaking to your teacher. Which word for \"you\" should you use?",
+      "prompt": "You are speaking to an elder or a respected person. Which word for \"you\" should you use?",
       "options": [
         {
           "text": "நீங்க",
@@ -1247,7 +1251,7 @@
       "answer": 0,
       "solution": {
         "answer": "நீங்க (neenga) = you (respectful)",
-        "why": "nee would sound rude to an elder or teacher.",
+        "why": "nee would sound rude to an elder or someone you should respect.",
         "remember": "-nga adds respect: nee → neenga."
       }
     },
@@ -1876,28 +1880,34 @@
     {
       "id": "ta-l02-q037",
       "sectionId": "s5",
-      "type": "grammar",
-      "prompt": "What are the three kinds of statements taught in lesson 2?",
+      "type": "fill-blank",
+      "prompt": "Complete \"I am reading a book.\" (an action statement)",
       "options": [
         {
-          "text": "Past, present and future statements"
+          "text": "எனக்கு",
+          "roman": "enakku"
         },
         {
-          "text": "Belonging, about and action statements"
+          "text": "என்",
+          "roman": "en"
         },
         {
-          "text": "Formal, informal and plural statements"
+          "text": "நான்",
+          "roman": "naan"
         },
         {
-          "text": "Question, answer and command statements"
+          "text": "என்னோட",
+          "roman": "ennoda"
         }
       ],
-      "answer": 1,
+      "answer": 2,
       "solution": {
-        "answer": "Belonging, about (non-motion) and action statements",
-        "why": "Belonging uses -oda, about uses -kku + non-motion verb, action uses a conjugated verb.",
-        "remember": "Own it, feel it, do it."
-      }
+        "answer": "நான் புத்தகம் படிக்கிறேன் (naan puthagam padikkiren)",
+        "why": "படிக்கிறேன் is an action verb, so the subject stays naan; enakku is only for non-motion verbs like pidikkum, and en / ennoda mean \"my\".",
+        "remember": "Action verb → naan; feeling verb → enakku."
+      },
+      "promptNative": "___ புத்தகம் படிக்கிறேன்",
+      "promptRoman": "___ puthagam padikkiren"
     },
     {
       "id": "ta-l02-q038",
@@ -2283,7 +2293,7 @@
       "id": "ta-l02-q051",
       "sectionId": "s6",
       "type": "grammar",
-      "prompt": "The negative of வேணும் (want) is \"slightly different\". What is it?",
+      "prompt": "The negative of வேணும் (want) does not follow the -um → -aadhu pattern. What is it?",
       "options": [
         {
           "text": "வேண்டாம்",
@@ -2893,7 +2903,7 @@
       "answer": 1,
       "solution": {
         "answer": "படிக்குது (padikkudhu) is the colloquial form",
-        "why": "படிக்கிறது (padikkiradhu) is the proper form; the teacher notes people say padikkudhu.",
+        "why": "படிக்கிறது (padikkiradhu) is the formal form; in speech people say padikkudhu.",
         "remember": "Spoken 'it' verbs end in -kudhu."
       }
     },
@@ -3655,7 +3665,7 @@
       "answer": 2,
       "solution": {
         "answer": "வீட்டுல இருக்கேன் is the colloquial short form",
-        "why": "The teacher gives veettil irukkiren as the proper form and veettula irukken as the short one.",
+        "why": "வீட்டில் இருக்கிறேன் (veettil irukkiren) is the proper form; veettula irukken is the short spoken form.",
         "remember": "Spoken Tamil clips: -il → -la, -kkiren → -kken."
       }
     },

@@ -4,18 +4,18 @@
   "title": "How to Introduce Yourself in Tamil + Everyday Phrases",
   "videoId": "98ps267Mzi0",
   "durationSec": 1904,
-  "summary": "After a quick revision of lesson 5 (இது / அது, yes/no questions with -ஆ, and body parts), this lesson teaches the forms of \"I\" (நான், எனக்கு, என், என்னை, என்னோடது) and six sentences to introduce yourself: your name, where you study or work, your father, your city and what you like. It ends with everyday phrases (I want / know / understand and their negatives), polite and informal pronouns, and commands like வாங்க, போங்க, தாங்க and போதும்.",
+  "summary": "Review of இது / அது, yes/no questions with -ஆ and body parts, then the forms of \"I\" (நான், எனக்கு, என், என்னை, என்னோடது) and six sentences to introduce yourself: your name, where you study or work, your father, your city and what you like. It ends with everyday phrases (I want / know / understand and their negatives), polite and informal pronouns, and commands like வாங்க, போங்க, தாங்க and போதும்.",
   "sections": [
     {
       "id": "s1",
-      "title": "Revision: இது / அது and everyday objects",
+      "title": "Review: இது / அது and everyday objects",
       "startSec": 61,
       "recap": [
         "இது (idhu) = this (near you); அது (adhu) = that (away from you).",
         "Near/far is shown by the first sound: இ (i) for near, அ (a) for far — இது / அது.",
         "Ask \"what is this?\" with இது என்ன? (idhu enna?) and \"what is that?\" with அது என்ன? (adhu enna?).",
         "Answer by naming the object: இது மரம் (idhu maram) = This is a tree. No word for \"is\" is needed.",
-        "Objects revised: பள்ளிக்கூடம் school, மேசை table, சாவி key, வீடு house, மரம் tree.",
+        "Objects: பள்ளிக்கூடம் school, மேசை table, சாவி key, வீடு house, மரம் tree.",
         "More: யானை elephant, பந்து ball, மலை mountain, சிங்கம் lion, பேனா pen, புத்தகம் book, பட்டம் kite."
       ],
       "vocab": [
@@ -99,7 +99,7 @@
     },
     {
       "id": "s2",
-      "title": "Revision: yes/no questions with -ஆ (-aa)",
+      "title": "Review: yes/no questions with -ஆ (-aa)",
       "startSec": 255,
       "recap": [
         "Turn a statement into a yes/no question by adding the sound ஆ (aa) at the end: இது மரம் → இது மரமா? (idhu maramaa?).",
@@ -156,7 +156,7 @@
     },
     {
       "id": "s3",
-      "title": "Revision: body parts — head and face",
+      "title": "Review: body parts — head and face",
       "startSec": 495,
       "recap": [
         "தலை (thalai) = head; முடி / தலைமுடி (mudi / thalaimudi) = hair.",
@@ -232,7 +232,7 @@
     },
     {
       "id": "s4",
-      "title": "Revision: body parts — body, arms and legs",
+      "title": "Review: body parts — body, arms and legs",
       "startSec": 545,
       "recap": [
         "நெஞ்சு (nenju) = chest; வயிறு (vayiru) = stomach; முதுகு (mudhugu) = back.",
@@ -532,7 +532,7 @@
         "Fill-in drill: என் பேர் சுதா (en per sudhaa) = My name is Sudha; நான் பெங்களூர்ல இருக்கேன் = I live in Bangalore.",
         "For \"doctor\" you can say டாக்டர் (doctor) or the pure Tamil மருத்துவர் (maruththuvar).",
         "Teacher: டீச்சர் (teacher) or ஆசிரியர் (aasiriyar) — என் அம்மா ஒரு டீச்சர் = My mother is a teacher.",
-        "The worksheet blanks are numbered; read the numbers in Tamil: பத்து 10, பதினெட்டு 18, முப்பத்தெட்டு 38.",
+        "Numbers in Tamil: பத்து 10, பதினெட்டு 18, முப்பத்தெட்டு 38.",
         "More numbers: ஐம்பத்தொன்பது 59, எழுபத்தஞ்சு 75, எண்பது 80, நூறு 100."
       ],
       "vocab": [
@@ -3062,7 +3062,7 @@
       "answer": 2,
       "solution": {
         "answer": "கால் (kaal) = quarter (also leg)",
-        "why": "The video points out கால் is used for \"quarter\" too (e.g. ¼).",
+        "why": "கால் is also used for \"quarter\" (e.g. ¼).",
         "remember": "kaal = leg = ¼."
       }
     },
@@ -3420,7 +3420,7 @@
       "id": "ta-l06-q091",
       "sectionId": "s10",
       "type": "usage",
-      "prompt": "The teacher explains too fast and you are lost. What do you say?",
+      "prompt": "Someone is explaining something too fast and you are lost. What do you say?",
       "options": [
         {
           "text": "எனக்கு புரியுது",
@@ -3468,7 +3468,7 @@
       "answer": 3,
       "solution": {
         "answer": "பிடிக்காது = general dislike; பிடிக்கல = at that moment",
-        "why": "The video separates \"I won't like\" (general) from \"I don't like\" (present moment).",
+        "why": "பிடிக்காது is a general \"I won't like\"; பிடிக்கல is \"I don't like\" at this moment.",
         "remember": "-aadhu = always; -ala = now."
       }
     },

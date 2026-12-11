@@ -3,12 +3,14 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { Lesson, LessonOption, LessonQuestion } from "@/lib/lessons";
 import { useLessonProgress } from "@/lib/lesson-progress";
-import { useSettings } from "@/lib/romanization";
+import { useLessonText } from "@/lib/lesson-script";
 import { NativeText } from "@/components/NativeText";
 import { FitNativeText } from "@/components/Flashcard";
 import { SpeakButton } from "@/components/SpeakButton";
 import { ProgressBar } from "@/components/ProgressBar";
 import { ComingSoon } from "@/components/lessons/LessonRecap";
+import { ScriptToggle } from "@/components/lessons/ScriptToggle";
+import { SolutionTable } from "@/components/lessons/SolutionTable";
 
 const LETTERS = ["A", "B", "C", "D"];
 const RANDOM_COUNT = 20;
@@ -39,6 +41,7 @@ function shuffled<T>(items: T[]): T[] {
 
 export function LessonQuiz({ lesson }: { lesson: Lesson }) {
     const { state } = useLessonProgress();
+    const { t } = useLessonText(lesson);
     const [scope, setScope] = useState<Scope>("all");
     const [sectionId, setSectionId] = useState(lesson.sections[0]?.id ?? "");
     const [run, setRun] = useState<Run | null>(null);
@@ -127,7 +130,7 @@ export function LessonQuiz({ lesson }: { lesson: Lesson }) {
                     >
                         {lesson.sections.map((s, i) => (
                             <option key={s.id} value={s.id}>
-                                {i + 1}. {s.title} ({all.filter((q) => q.sectionId === s.id).length})
+                                {i + 1}. {t(s.title)} ({all.filter((q) => q.sectionId === s.id).length})
                             </option>
                         ))}
                     </select>
@@ -188,13 +191,31 @@ function Roman({ text, className = "" }: { text?: string | null; className?: str
     return <span className={`text-sm text-amber-700 dark:text-amber-300 ${className}`}>{text}</span>;
 }
 
-function OptionText({ option, showRoman }: { option: LessonOption; showRoman: boolean }) {
-    if (!option.roman) return <span className="min-w-0 flex-1 text-base font-medium wrap-break-word">{option.text}</span>;
+function OptionText({ option, showScript, t }: { option: LessonOption; showScript: boolean; t: (s: string) => string }) {
+    if (!option.roman) return <span className="min-w-0 flex-1 text-base font-medium wrap-break-word">{t(option.text)}</span>;
+    if (!showScript) {
+        return <span className="min-w-0 flex-1 text-lg font-semibold wrap-break-word">{option.roman}</span>;
+    }
     return (
         <span className="min-w-0 flex-1">
             <FitNativeText as="div" className="text-2xl">{option.text}</FitNativeText>
-            {showRoman && <Roman text={option.roman} className="block wrap-break-word" />}
+            <Roman text={option.roman} className="block wrap-break-word" />
         </span>
+    );
+}
+
+/** The Tamil prompt: roman only (large) when script is off; script + roman when on. */
+function PromptNative({ native, roman, showScript, className = "" }: { native: string; roman?: string | null; showScript: boolean; className?: string }) {
+    if (!showScript) {
+        const text = roman ?? native;
+        return <div className={`max-w-full text-2xl font-semibold wrap-break-word sm:text-3xl ${className}`}>{text}</div>;
+    }
+    return (
+        <>
+            <FitNativeText as="div" className={`max-w-full text-3xl sm:text-4xl ${className}`}>
+                {native}
+            </FitNativeText>
+        </>
     );
 }
 
@@ -210,8 +231,7 @@ function QuizRun({
     onQuit: () => void;
 }) {
     const { recordAnswer, recordRun } = useLessonProgress();
-    const { globalReveal } = useSettings();
-    const [romanPref, setRomanPref] = useState<boolean | null>(null);
+    const { showScript, t } = useLessonText(lesson);
     const [index, setIndex] = useState(0);
     const [answers, setAnswers] = useState<(number | null)[]>(() => run.questions.map(() => null));
 
@@ -221,7 +241,6 @@ function QuizRun({
     const chosen = answers[index];
     const answered = chosen !== null;
     const score = useMemo(() => questions.reduce((n, qq, i) => n + (answers[i] === qq.answer ? 1 : 0), 0), [questions, answers]);
-    const showRoman = (romanPref ?? globalReveal) || answered;
 
     const choose = useCallback(
         (i: number) => {
@@ -262,7 +281,7 @@ function QuizRun({
         <div>
             <div className="mb-4">
                 <div className="mb-1 flex items-center justify-between gap-2 text-xs text-muted">
-                    <span className="truncate">{run.label}</span>
+                    <span className="truncate">{t(run.label)}</span>
                     <span className="shrink-0">
                         Question {index + 1} / {total} · Score {score}
                     </span>
@@ -274,27 +293,18 @@ function QuizRun({
                 <button onClick={onQuit} className="text-sm text-muted hover:text-foreground">
                     ← Quit
                 </button>
-                <button
-                    type="button"
-                    onClick={() => setRomanPref(!showRoman)}
-                    aria-pressed={showRoman}
-                    className={`rounded-lg border px-2.5 py-1 text-xs font-medium transition ${showRoman ? "border-accent bg-accent/10" : "border-border hover:bg-accent/10"}`}
-                >
-                    👁 Romanization {showRoman ? "on" : "off"}
-                </button>
+                <ScriptToggle />
             </div>
 
             <div className="mb-4 rounded-2xl border border-border bg-card p-5 text-center">
-                <p className="text-lg font-medium wrap-break-word">{q.prompt}</p>
+                <p className="text-lg font-medium wrap-break-word">{t(q.prompt)}</p>
                 {q.promptNative && (
                     <div className="mt-3 flex flex-col items-center gap-1">
                         <div className="flex items-center gap-2">
-                            <FitNativeText as="div" className="max-w-full text-3xl sm:text-4xl">
-                                {q.promptNative}
-                            </FitNativeText>
+                            <PromptNative native={q.promptNative} roman={q.promptRoman} showScript={showScript} />
                             <SpeakButton text={q.promptNative.replace(/_+/g, " ")} size="sm" />
                         </div>
-                        {showRoman && <Roman text={q.promptRoman} className="wrap-break-word" />}
+                        {showScript && <Roman text={q.promptRoman} className="wrap-break-word" />}
                     </div>
                 )}
             </div>
@@ -328,7 +338,7 @@ function QuizRun({
                             >
                                 {LETTERS[i]}
                             </span>
-                            <OptionText option={opt} showRoman={showRoman} />
+                            <OptionText option={opt} showScript={showScript} t={t} />
                             {answered && i === q.answer && <span aria-hidden>✓</span>}
                             {answered && isChosen && i !== q.answer && <span aria-hidden>✕</span>}
                         </button>
@@ -337,13 +347,11 @@ function QuizRun({
             </div>
 
             {answered && (
-                <div className="mt-4 space-y-2 rounded-xl border border-border bg-card p-4 text-sm">
-                    <p className={`font-semibold ${chosen === q.answer ? "text-green-600" : "text-red-600"}`}>
+                <div className="mt-4 rounded-xl border border-border bg-card p-4 text-sm">
+                    <p className={`mb-2 font-semibold ${chosen === q.answer ? "text-green-600" : "text-red-600"}`}>
                         {chosen === q.answer ? "Correct!" : "Not quite."}
                     </p>
-                    <SolutionRow label="✓ Answer" text={q.solution.answer} strong />
-                    <SolutionRow label="Why" text={q.solution.why} />
-                    <SolutionRow label="Remember" text={q.solution.remember} />
+                    <SolutionTable solution={q.solution} t={t} />
                 </div>
             )}
 
@@ -359,15 +367,6 @@ function QuizRun({
     );
 }
 
-function SolutionRow({ label, text, strong }: { label: string; text: string; strong?: boolean }) {
-    return (
-        <p className="wrap-break-word">
-            <span className="mr-2 inline-block min-w-20 text-xs font-bold uppercase tracking-wide text-accent">{label}</span>
-            <span className={strong ? "font-semibold" : ""}>{text}</span>
-        </p>
-    );
-}
-
 function Results({
     lesson,
     finished,
@@ -380,6 +379,7 @@ function Results({
     onAgain: () => void;
 }) {
     const { run, answers } = finished;
+    const { showScript, t } = useLessonText(lesson);
     const total = run.questions.length;
     const wrong = run.questions.filter((q, i) => answers[i] !== q.answer);
     const score = total - wrong.length;
@@ -398,7 +398,7 @@ function Results({
             <div className="rounded-2xl border border-border bg-card p-6 text-center">
                 <div className="text-5xl">{pct >= 80 ? "🎉" : pct >= 50 ? "👍" : "📚"}</div>
                 <h3 className="mt-2 text-xl font-bold">Quiz complete!</h3>
-                <p className="mt-1 text-sm text-muted">{run.label}</p>
+                <p className="mt-1 text-sm text-muted">{t(run.label)}</p>
                 <div className="my-3 text-4xl font-extrabold text-accent">
                     {score} / {total}
                 </div>
@@ -423,7 +423,7 @@ function Results({
                 {bySection.map((s) => (
                     <li key={s.id} className="rounded-xl border border-border bg-card p-3">
                         <div className="mb-1 flex justify-between gap-2 text-sm">
-                            <span className="min-w-0 wrap-break-word">{s.title}</span>
+                            <span className="min-w-0 wrap-break-word">{t(s.title)}</span>
                             <span className="shrink-0 font-medium">
                                 {s.ok} / {s.total}
                             </span>
@@ -441,16 +441,21 @@ function Results({
                             if (answers[i] === q.answer) return null;
                             return (
                                 <li key={q.id} className="rounded-xl border border-border bg-card p-4 text-sm">
-                                    <p className="font-medium wrap-break-word">{q.prompt}</p>
+                                    <p className="font-medium wrap-break-word">{t(q.prompt)}</p>
                                     {q.promptNative && (
-                                        <NativeText as="p" className="no-word-split mt-1 text-xl">
-                                            {q.promptNative}
-                                        </NativeText>
+                                        <div className="mt-1">
+                                            {showScript ? (
+                                                <NativeText as="p" className="no-word-split text-xl">
+                                                    {q.promptNative}
+                                                </NativeText>
+                                            ) : (
+                                                <p className="text-lg font-semibold">{q.promptRoman ?? t(q.promptNative)}</p>
+                                            )}
+                                            {showScript && <Roman text={q.promptRoman} />}
+                                        </div>
                                     )}
-                                    <div className="mt-2 space-y-1">
-                                        <SolutionRow label="✓ Answer" text={q.solution.answer} strong />
-                                        <SolutionRow label="Why" text={q.solution.why} />
-                                        <SolutionRow label="Remember" text={q.solution.remember} />
+                                    <div className="mt-2">
+                                        <SolutionTable solution={q.solution} t={t} />
                                     </div>
                                 </li>
                             );

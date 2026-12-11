@@ -4,7 +4,7 @@
   "title": "Family Relations, Question Words & Tamil Numbers",
   "videoId": "UMIhBNtdv8M",
   "durationSec": 1576,
-  "summary": "After a quick revision of lesson 2 (belonging with -oda, \"about\" statements with enakku and their negatives, and present-tense verb endings), this lesson teaches the vanakkam greeting and the names for family members on both sides of the family. It then covers the question words (who, when, where, which, why, what) and the spoken numbers 1–20 plus the tens up to 100. Afterwards you can introduce your family (\"ivar en appa\"), ask simple questions, and count.",
+  "summary": "Spoken Tamil basics: asking and answering \"how are you\", the -oda belonging pattern, enakku-type \"about\" statements and their negatives, and present-tense verb endings. Then the vanakkam greeting and the names for family members on both sides of the family, the question words (who, when, where, which, why, what) and the spoken numbers 1–20 plus the tens up to 100. You can introduce your family (\"ivar en appa\"), ask simple questions, and count.",
   "sections": [
     {
       "id": "s1",
@@ -56,7 +56,7 @@
       "title": "Revision: belonging statements with -oda",
       "startSec": 61,
       "recap": [
-        "Lesson 2 had three kinds of statements: belonging, \"about\" (feelings/states), and action statements.",
+        "Tamil has three kinds of statements: belonging, \"about\" (feelings/states), and action statements.",
         "Belonging (my, your, his…) = pronoun + -oda (-ோட).",
         "என்னோட (ennoda) = my; என்னோட பேனா (ennoda pena) = my pen; என்னோட புத்தகம் (ennoda puththagam) = my book.",
         "உன்னோட (unnoda) = your (informal); உங்களோட (ungaloda) = your (plural or respectful).",
@@ -219,7 +219,7 @@
         "அவன் படிக்கிறான் (avan padikkiraan), அவர் படிக்கிறார் (avar padikkiraar), அவ படிக்கிறா (ava padikkiraa), அவங்க படிக்கிறாங்க (avanga padikkiraanga).",
         "அது: formal படிக்கிறது (padikkiradhu) becomes spoken படிக்குது (padikkudhu).",
         "Same pattern for இரு (iru): இருக்கேன், இருக்கோம், இருக்க, இருக்கீங்க, இருக்கான், இருக்கார்…",
-        "Practise the same endings on நட (nada, walk). So far only the present-tense marker -kkir- has been taught."
+        "The same endings work for நட (nada, walk). Only the present-tense marker -kkir- is used here; past and future markers are different."
       ],
       "vocab": [
         {
@@ -316,7 +316,7 @@
       "recap": [
         "குடும்பம் (kudumbam) = family; உறவுகள் (uravugal) = relations; குடும்ப உறவுகள் (kudumba uravugal) = family relations.",
         "அப்பா (appa) = father: இவர் என் அப்பா (ivar en appa) = He is my father.",
-        "அம்மா (amma) = mother: இவங்க என் அம்மா (ivanga en amma) = She is my mother.",
+        "அம்மா (amma) = mother: இவங்க என் அம்மா (ivanga en amma) = This is my mother.",
         "Son: மகன் (magan) is formal; colloquially பையன் (paiyan, also \"boy\"): இவன் என் பையன்.",
         "Daughter: மகள் (magal) is formal; colloquially பொண்ணு (ponnu, also \"girl\"): இவ என் பொண்ணு.",
         "In speech இவள் (ival) drops the final -l → இவ (iva).",
@@ -587,7 +587,7 @@
         "மருமகன் (marumagan) = son-in-law; மருமகள் (marumagal) = daughter-in-law.",
         "Tip: maru- + magan/magal (son/daughter) gives the in-law words.",
         "மச்சினன் (machinan) = brother-in-law; மச்சினி (machini) = sister-in-law.",
-        "More relation names are in the lesson's downloadable document."
+        "There are many more relation names beyond these (e.g. other in-laws and cousins)."
       ],
       "vocab": [
         {
@@ -629,8 +629,8 @@
       "recap": [
         "எப்படி (eppadi) how · யாரு (yaaru) who · எப்போ (eppo) when · எங்க (enga) where.",
         "இவர் யாரு? (ivar yaaru?) = Who is he? → இவர் என் அப்பா. If he is far away: அவர் என் அப்பா.",
-        "எப்போ தமிழ் class? / தமிழ் class எத்தனை மணிக்கு? (ethana manikku) = at what time? → ஆறு மணிக்கு (aaru manikku) = at six.",
-        "எங்க தமிழ் class? → ஆன்லைன்ல (onlinela); -ல (-la) = in / at.",
+        "எப்போ தமிழ் class? (when is the Tamil class?) / தமிழ் class எத்தனை மணிக்கு? (ethana manikku) = at what time? → ஆறு மணிக்கு (aaru manikku) = at six.",
+        "எங்க தமிழ் class? (where is the Tamil class?) → ஆன்லைன்ல (onlinela); -ல (-la) = in / at.",
         "Which: எந்த (endha) before a noun — எந்த பேனா? (endha pena?); எது (edhu) on its own — உன் வீடு எது? (un veedu edhu?).",
         "Why: ஏன் (yen) — ஏன் அப்படி சொன்ன? (yen appadi sonna?) = Why did you say that?",
         "எதுக்கு (edhukku) = for what, used like \"why\": எதுக்கு இப்படி சொன்ன?",
@@ -744,7 +744,7 @@
         "12 is irregular: பன்னெண்டு (pannendu). 19 is also different: பத்தொம்பது (patthombadhu).",
         "20 = இருபது (irubadhu).",
         "Tens: முப்பது (muppadhu) 30, நாப்பது (naappadhu) 40, அம்பது (ambadhu) 50, அறுபது (arubadhu) 60, எழுபது (ezhubadhu) 70, எம்பது (embadhu) 80, தொண்ணூறு (thonnooru) 90, நூறு (nooru) 100.",
-        "Homework: learn 1–10 and the tens; then every number up to 100 is easy."
+        "Learn 1–10 and the tens well; then every number up to 100 is easy to build."
       ],
       "vocab": [
         {
@@ -926,7 +926,7 @@
       "solution": {
         "answer": "நீங்க எப்படி இருக்கீங்க? = How are you?",
         "why": "எப்படி (eppadi) = how; இருக்கீங்க = (you) are.",
-        "remember": "eppadi = how — the opening line of every class."
+        "remember": "eppadi = how — the usual opening question when you meet someone."
       }
     },
     {
@@ -1589,7 +1589,7 @@
       "id": "ta-l03-q025",
       "sectionId": "s4",
       "type": "translate-to-tamil",
-      "prompt": "How do you say \"We are studying\" (as taught)?",
+      "prompt": "How do you say \"We are studying\"?",
       "options": [
         {
           "text": "நாங்க படிக்கிறாங்க",
@@ -1769,7 +1769,7 @@
       "id": "ta-l03-q031",
       "sectionId": "s4",
       "type": "vocab",
-      "prompt": "What does the base verb \"nada\", given for self-practice, mean?",
+      "prompt": "What does the base verb \"nada\" mean?",
       "options": [
         {
           "text": "read"
@@ -1843,7 +1843,7 @@
       "answer": 0,
       "solution": {
         "answer": "வணக்கம் (vanakkam)",
-        "why": "It is the greeting taught here; eppadi means how.",
+        "why": "vanakkam is the standard Tamil greeting; eppadi means how.",
         "remember": "Vanakkam + joined palms."
       }
     },
@@ -1895,7 +1895,7 @@
       "answer": 1,
       "solution": {
         "answer": "Palms joined together",
-        "why": "The video says vanakkam is said with folded hands.",
+        "why": "Vanakkam is said with folded hands.",
         "remember": "Say it and fold your hands."
       }
     },
@@ -2673,7 +2673,7 @@
       "answer": 0,
       "solution": {
         "answer": "சித்தப்பா (chittappa)",
-        "why": "The video warns: it is not \"chinnappa\".",
+        "why": "The word is chittappa, not \"chinnappa\".",
         "remember": "chinnamma ↔ chittappa."
       }
     },
@@ -3992,27 +3992,31 @@
     {
       "id": "ta-l03-q109",
       "sectionId": "s12",
-      "type": "usage",
-      "prompt": "What homework does the teacher set for the next class?",
+      "type": "vocab",
+      "prompt": "Which is \"thirteen\" in spoken Tamil?",
       "options": [
         {
-          "text": "Learn the past tense"
+          "text": "பன்னெண்டு",
+          "roman": "pannendu"
         },
         {
-          "text": "Learn all relation names by heart"
+          "text": "பதினொன்னு",
+          "roman": "padhinonnu"
         },
         {
-          "text": "Learn 1–10 and the multiples of ten"
+          "text": "பதிமூணு",
+          "roman": "padhimoonu"
         },
         {
-          "text": "Write the numbers in the formal style"
+          "text": "பதினெட்டு",
+          "roman": "padhinettu"
         }
       ],
       "answer": 2,
       "solution": {
-        "answer": "Learn 1–10 and the tens (up to 100)",
-        "why": "With these, every number up to 100 can be built.",
-        "remember": "1–10 + tens = all of 1–100."
+        "answer": "பதிமூணு (padhimoonu) = 13",
+        "why": "padhi- + moonu (3) = 13; pannendu is 12, padhinonnu is 11, padhinettu is 18.",
+        "remember": "padhi- + unit: padhi + moonu = 13."
       }
     }
   ]

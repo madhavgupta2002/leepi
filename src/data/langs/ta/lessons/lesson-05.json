@@ -4,7 +4,7 @@
   "title": "Yes/No Questions & Body Parts in Tamil",
   "videoId": "Ck-XIihQ6Wc",
   "durationSec": 1617,
-  "summary": "After a quick revision of lesson 4 (fractions and time, shopping quantities, question words, numbers, relations and everyday phrases), this lesson teaches how to ask \"what is this / what is that?\" with new nouns and how to make yes/no questions by adding -ஆ (-aa). It ends with the parts of the body, so you can point, name and ask \"is this a …?\" in spoken Tamil.",
+  "summary": "Covers fractions and telling time, shopping quantities, question words, numbers, family relations and everyday phrases, then how to ask \"what is this / what is that?\" with new nouns and make yes/no questions by adding -ஆ (-aa). Ends with the parts of the body, so you can point, name and ask \"is this a …?\" in spoken Tamil.",
   "sections": [
     {
       "id": "s1",
@@ -95,7 +95,7 @@
         "அரை கிலோ பருப்பு (arai kilo paruppu) = half a kilo of lentils.",
         "முக்கால் கிலோ சக்கரை (mukkaal kilo sakkarai) = three-quarters of a kilo of sugar.",
         "அரை லிட்டர் பால் (arai littar paal) = half a litre of milk.",
-        "Grocery words from lesson 4: அரிசி rice, சக்கரை sugar, பால் milk, பருப்பு lentils."
+        "Grocery words: அரிசி rice, சக்கரை sugar, பால் milk, பருப்பு lentils."
       ],
       "vocab": [
         {
@@ -274,7 +274,7 @@
       "title": "Revision: family relations",
       "startSec": 540,
       "recap": [
-        "Pattern from lesson 4: \"Dad's dad, in Tamil — தாத்தா (thaathaa)\".",
+        "Relations are built on the parent: \"dad's dad\" = தாத்தா (thaathaa).",
         "அப்பாவோட அப்பா = தாத்தா (thaathaa) grandfather; அப்பாவோட அம்மா = பாட்டி (paatti) grandmother.",
         "Mom's brother = மாமா (maamaa); dad's sister = அத்தை (aththai).",
         "Dad's elder brother = பெரியப்பா (periyappa), his wife = பெரியம்மா (periyamma).",
@@ -662,7 +662,7 @@
         "Mouth: வாய் mouth, உதடு lips, பல் tooth/teeth, நாக்கு tongue.",
         "Upper body: கழுத்து neck, தோள் shoulder, நெஞ்சு chest, வயிறு stomach, முதுகு back.",
         "Limbs: கை hand/arm, விரல் finger, கால் leg, கால் விரல் toe, தொடை thigh, முட்டி knee, பாதம் foot.",
-        "கால் (kaal) has two meanings: \"leg\" and \"quarter\" (from the time lesson).",
+        "கால் (kaal) has two meanings: \"leg\" and \"quarter\" (as in பத்தேகால், 10:15).",
         "Don't mix பல் (pal) tooth with பால் (paal) milk — vowel length changes the word."
       ],
       "vocab": [
@@ -881,7 +881,7 @@
       "answer": 0,
       "solution": {
         "answer": "மூ + கால் = three quarters",
-        "why": "The teacher splits it: \"mu\" from three + kaal (quarter).",
+        "why": "முக்கால் = மூணு (three) + கால் (quarter), so \"mu\" comes from three.",
         "remember": "mu-kaal = three kaals."
       }
     },
@@ -1579,7 +1579,7 @@
       "id": "ta-l05-q027",
       "sectionId": "s4",
       "type": "meaning",
-      "prompt": "The teacher shows a number and asks this. What does she want?",
+      "prompt": "A friend is reading out numbers and asks you this. What do they want?",
       "promptNative": "அடுத்த நம்பர் என்ன?",
       "promptRoman": "adutha nambar enna?",
       "options": [
@@ -1587,7 +1587,7 @@
           "text": "How many numbers there are"
         },
         {
-          "text": "The number written on the board"
+          "text": "The biggest number"
         },
         {
           "text": "The number that comes next"
@@ -1891,7 +1891,7 @@
       "answer": 3,
       "solution": {
         "answer": "அத்தை (aththai) = dad's sister",
-        "why": "The video says dad's sister is \"auntie\" — அத்தை; மாமா is mom's brother.",
+        "why": "Dad's sister is அத்தை (\"auntie\"); மாமா is mom's brother.",
         "remember": "aththai ↔ maamaa are cross-side."
       }
     },
@@ -2181,7 +2181,7 @@
       "answer": 0,
       "solution": {
         "answer": "நேரம் = duration, மணி = hour / o'clock",
-        "why": "The teacher: \"neram is like a duration, mani is a time\".",
+        "why": "நேரம் is time as a duration (a long time, free time); மணி is the time on the clock.",
         "remember": "mani = what the clock says."
       }
     },
@@ -2709,7 +2709,7 @@
       "answer": 0,
       "solution": {
         "answer": "இ (i) = near",
-        "why": "The video: e/i sound = near, a = far, e (எ) = question.",
+        "why": "இ/இந்த = near, அ/அந்த = far, எ/எந்த = question.",
         "remember": "i = in here."
       }
     },
@@ -3493,7 +3493,7 @@
       "answer": 1,
       "solution": {
         "answer": "உதடு (udhadu) = lips",
-        "why": "The video also says வாய் for the mouth itself.",
+        "why": "வாய் is the mouth itself; உதடு is the lips around it.",
         "remember": "udhadu = outside of vaai."
       }
     },
@@ -3759,7 +3759,7 @@
       "id": "ta-l05-q102",
       "sectionId": "s10",
       "type": "grammar",
-      "prompt": "கால் (kaal) appeared earlier in this lesson too. What are its two meanings?",
+      "prompt": "The word கால் (kaal) is used for both a body part and a fraction (as in பத்தேகால் = 10:15). What are its two meanings?",
       "options": [
         {
           "text": "Foot and knee"
@@ -3777,8 +3777,8 @@
       "answer": 1,
       "solution": {
         "answer": "கால் = leg / quarter",
-        "why": "Same word in body parts and in fractions (பத்தேகால்).",
-        "remember": "kaal: a leg is a quarter of the body's limbs."
+        "why": "Same word in body parts (leg) and in fractions (பத்தேகால், கால் கிலோ).",
+        "remember": "kaal = leg and quarter."
       }
     },
     {
@@ -3959,7 +3959,7 @@
       "id": "ta-l05-q109",
       "sectionId": "s11",
       "type": "usage",
-      "prompt": "How do you say \"See you tomorrow\" at the end of class?",
+      "prompt": "You are saying goodbye to a friend you will meet again the next day. What do you say?",
       "options": [
         {
           "text": "போயிட்டு வரேன்",
@@ -4009,7 +4009,7 @@
       "answer": 0,
       "solution": {
         "answer": "நன்றி (nandri) = thank you",
-        "why": "The teacher ends with நன்றி, வணக்கம்.",
+        "why": "நன்றி is the polite way to say thanks, often said when parting: நன்றி, வணக்கம்.",
         "remember": "nandri = thanks."
       }
     }

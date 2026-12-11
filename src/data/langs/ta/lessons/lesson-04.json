@@ -4,7 +4,7 @@
   "title": "Numbers 1–100, Telling Time & Shopping in Tamil",
   "videoId": "rXmVHbN7xDY",
   "durationSec": 2098,
-  "summary": "A quick revision of the question words (eppadi, yaaru, eppo, enga, yen, ethukku, enna, entha/ethu), then counting from 1 to 100 and beyond, the fractions kaal, arai and mukkaal, and how to tell the time with them. After this lesson you can ask and tell the time, read a grocery list (¼ kg rice, ½ litre milk), name extended family members, ask \"enna aachu?\" (what happened?) and use everyday phrases like saapteengala?, poyittu varen and mannichukkonga.",
+  "summary": "Tamil question words (eppadi, yaaru, eppo, enga, yen, ethukku, enna, entha/ethu), counting from 1 to 100 and beyond, the fractions kaal, arai and mukkaal, and telling the time with them. With these you can ask and tell the time, read a grocery list (¼ kg rice, ½ litre milk), name extended family members, ask \"enna aachu?\" (what happened?) and use everyday phrases like saapteengala?, poyittu varen and mannichukkonga.",
   "sections": [
     {
       "id": "s1",
@@ -477,7 +477,7 @@
         "அரை கிலோ பருப்பு (arai kilo paruppu) = ½ kg lentils.",
         "முக்கால் கிலோ சக்கரை (mukkaal kilo sakkarai) = ¾ kg sugar.",
         "அரை லிட்டர் பால் (arai littar paal) = ½ litre milk.",
-        "Kilo and litre stay as English loanwords; if you forget an item name, say it in English first and swap in Tamil later."
+        "Kilo and litre stay as English loanwords, and spoken Tamil happily mixes in an English item name: அரை கிலோ sugar (arai kilo sugar) works until you know சக்கரை."
       ],
       "vocab": [
         {
@@ -1046,7 +1046,7 @@
       "answer": 2,
       "solution": {
         "answer": "எங்க (enga) = where; நடக்குது (nadakkuthu) = is happening",
-        "why": "எங்க asks for a place; the answer was ஆன்லைன்ல (online).",
+        "why": "எங்க asks for a place; a typical answer is ஆன்லைன்ல (online).",
         "remember": "enga → \"where\" — both have a place in mind."
       }
     },
@@ -1168,7 +1168,7 @@
       "answer": 0,
       "solution": {
         "answer": "ஏன் (yen) and எதுக்கு (ethukku) both ask for a reason",
-        "why": "The video uses both in நீங்க ஏன் / எதுக்கு தமிழ் படிக்கிறீங்க?",
+        "why": "Both fit the same question: நீங்க ஏன் / எதுக்கு தமிழ் படிக்கிறீங்க? = Why are you studying Tamil?",
         "remember": "yen = why, ethukku = for-what — same reason question."
       }
     },
@@ -1344,8 +1344,8 @@
       "answer": 1,
       "solution": {
         "answer": "ஆசிரியர் (aasiriyar) = teacher",
-        "why": "The teacher introduces herself this way (female: ஆசிரியை).",
-        "remember": "aasiriyar — the one who teaches in the class."
+        "why": "You introduce your job as நான் + job: நான் தமிழ் ஆசிரியர் (female: ஆசிரியை).",
+        "remember": "aasiriyar — the one who teaches."
       }
     },
     {
@@ -2054,7 +2054,7 @@
       "answer": 1,
       "solution": {
         "answer": "முக்கால் = மு (three) + கால் (quarter)",
-        "why": "The teacher explains it as three kaals put together.",
+        "why": "Three kaals (¼ each) put together make ¾.",
         "remember": "mu-kkaal = 3 × kaal."
       }
     },
@@ -2208,7 +2208,7 @@
       "id": "ta-l04-q043",
       "sectionId": "s5",
       "type": "grammar",
-      "prompt": "How does the video say 10:45 (quarter to eleven)?",
+      "prompt": "How do you say 10:45 (quarter to eleven) the traditional fraction way?",
       "options": [
         {
           "text": "பதினொண்ணே கால்",
@@ -2442,7 +2442,7 @@
       "id": "ta-l04-q051",
       "sectionId": "s5",
       "type": "usage",
-      "prompt": "The clock shows 9:45. Which is the video's way to say it?",
+      "prompt": "The clock shows 9:45. How do you say it the traditional fraction way?",
       "options": [
         {
           "text": "பத்தே கால்",
@@ -2465,7 +2465,7 @@
       "solution": {
         "answer": "ஒம்பதே முக்கால் (ombathe mukkaal) = 9:45",
         "why": "Count forward from 9; பத்தே முக்கால் would be 10:45.",
-        "remember": "We are not referring to 10 here — stay on 9."
+        "remember": "Stay on the current hour: 9 + mukkaal, not 10."
       }
     },
     {
@@ -2680,26 +2680,30 @@
       "id": "ta-l04-q059",
       "sectionId": "s6",
       "type": "usage",
-      "prompt": "You can't remember the Tamil word for sugar yet. What does the teacher suggest?",
+      "prompt": "At a shop you want ½ kg sugar but don't know the Tamil word for sugar yet. Which sentence still works?",
       "options": [
         {
-          "text": "Say it in English first (\"½ kg sugar\") and swap in Tamil later"
+          "text": "அரை கிலோ sugar",
+          "roman": "arai kilo sugar"
         },
         {
-          "text": "Skip that item"
+          "text": "கால் கிலோ sugar",
+          "roman": "kaal kilo sugar"
         },
         {
-          "text": "Use the word for rice instead"
+          "text": "அரை லிட்டர் sugar",
+          "roman": "arai littar sugar"
         },
         {
-          "text": "Point and stay silent"
+          "text": "sugar கிலோ அரை",
+          "roman": "sugar kilo arai"
         }
       ],
       "answer": 0,
       "solution": {
-        "answer": "Mix English and Tamil to start, replace later",
-        "why": "The aim is to start speaking confidently; vocabulary fills in over time.",
-        "remember": "Speak first, perfect later."
+        "answer": "அரை கிலோ sugar (arai kilo sugar) — later அரை கிலோ சக்கரை",
+        "why": "Fraction + unit + item; an English item name is fine in spoken Tamil. கால் is ¼, and sugar is weighed in kilo, not litre.",
+        "remember": "Speak first, swap in சக்கரை later."
       }
     },
     {
@@ -2912,7 +2916,7 @@
       "id": "ta-l04-q067",
       "sectionId": "s7",
       "type": "usage",
-      "prompt": "You want to ask WHY something happened. Which is the word the teacher says is right?",
+      "prompt": "You want to ask WHY something happened. What do you say?",
       "options": [
         {
           "text": "யாரு ஆச்சு?",
@@ -3830,7 +3834,7 @@
       "id": "ta-l04-q098",
       "sectionId": "s11",
       "type": "grammar",
-      "prompt": "The teacher says இருக்கேன் is the spoken form. What is its written form?",
+      "prompt": "இருக்கேன் (irukken) is the spoken form. What is its written form?",
       "promptNative": "நான் நல்லா இருக்கேன்",
       "promptRoman": "naan nalla irukken",
       "options": [
@@ -4056,7 +4060,7 @@
       "answer": 2,
       "solution": {
         "answer": "நேரம் (neram) duration · மணி (mani) clock time",
-        "why": "The teacher: \"neram is like a duration, mani is a time\".",
+        "why": "நேரம் is time as a duration (how long); மணி is the time on the clock.",
         "remember": "mani on the clock, neram passing by."
       }
     },
@@ -4152,7 +4156,7 @@
       "id": "ta-l04-q109",
       "sectionId": "s11",
       "type": "usage",
-      "prompt": "How does the teacher close the lesson (\"thank you … see you tomorrow\")?",
+      "prompt": "Saying goodbye: \"Thank you … see you tomorrow.\" What do you say?",
       "options": [
         {
           "text": "நன்றி, நாளைக்கு பாக்கலாம்",

@@ -11,10 +11,10 @@
       "title": "Welcome: spoken Tamil for beginners",
       "startSec": 4,
       "recap": [
-        "வணக்கம் (vanakkam) opens the class (hello / greetings); நன்றி (nandri) = thank you closes it.",
-        "This course teaches spoken (colloquial) Tamil as it is spoken in Tamil Nadu, not formal written Tamil.",
+        "வணக்கம் (vanakkam) = hello / greetings when you meet someone; நன்றி (nandri) = thank you.",
+        "Everyday spoken (colloquial) Tamil, as used in Tamil Nadu, differs from formal written Tamil.",
         "Spoken Tamil is a simpler, shortened version of written Tamil and mixes in many English words.",
-        "Level one tip: use English words for nouns (class, student, apple) to start, and swap in Tamil words as you learn them.",
+        "Use English words for nouns (class, student, apple) to start — இது apple (idhu apple) = This is an apple — and swap in Tamil words as you learn them.",
         "Words are the building blocks: learn words first, then build sentences."
       ],
       "vocab": [
@@ -35,7 +35,7 @@
       "title": "First nouns",
       "startSec": 120,
       "recap": [
-        "அருண் (Arun) = a person's name, used in the example sentences.",
+        "அருண் (Arun) = a man's name: நான் அருண் (naan Arun) = I am Arun.",
         "அம்மா (amma) = mother.",
         "பேனா (pena) = pen.",
         "இட்லி (idli) = a popular South Indian breakfast item (steamed rice cake).",
@@ -112,7 +112,7 @@
         "படி (padi) = read (also the command \"read!\").",
         "பிடிக்கும் (pidikkum) = like (literally \"is liked\"); in everyday speech it is pronounced புடிக்கும் (pudikkum).",
         "இரு (iru) = to be.",
-        "Revision: 6 nouns (Arun, amma, pena, idli, puththagam, veedu), 3 question/pointing words (enna, idhu, adhu), 3 verbs."
+        "Core words: nouns (Arun, amma, pena, idli, puththagam, veedu), question/pointing words (enna, idhu, adhu), verbs (padi, pidikkum, iru)."
       ],
       "vocab": [
         {
@@ -635,7 +635,7 @@
       "answer": 0,
       "solution": {
         "answer": "வணக்கம் (vanakkam) = hello / greetings",
-        "why": "The teacher opens the class with it; nandri is the \"thank you\" at the end.",
+        "why": "Vanakkam is the greeting for meeting someone; nandri means \"thank you\".",
         "remember": "Vanakkam to begin, nandri to finish."
       }
     },
@@ -643,7 +643,7 @@
       "id": "ta-l01-q002",
       "sectionId": "s1",
       "type": "meaning",
-      "prompt": "What does the teacher say at the very end of the class?",
+      "prompt": "What does this word mean?",
       "promptNative": "நன்றி",
       "promptRoman": "nandri",
       "options": [
@@ -663,7 +663,7 @@
       "answer": 1,
       "solution": {
         "answer": "நன்றி (nandri) = thank you",
-        "why": "She signs off with \"nandri, vanakkam\" — thanks, then goodbye greeting.",
+        "why": "Nandri is said to thank someone; vanakkam is the greeting.",
         "remember": "Nandri = thanks."
       }
     },
@@ -671,53 +671,59 @@
       "id": "ta-l01-q003",
       "sectionId": "s1",
       "type": "usage",
-      "prompt": "Which kind of Tamil does this course teach?",
+      "prompt": "You meet an elderly neighbour and want to greet them. What do you say?",
       "options": [
         {
-          "text": "Formal written (literary) Tamil"
+          "text": "நன்றி",
+          "roman": "nandri"
         },
         {
-          "text": "Classical poetry Tamil"
+          "text": "என்ன",
+          "roman": "enna"
         },
         {
-          "text": "Newsreader Tamil only"
+          "text": "யாரு",
+          "roman": "yaaru"
         },
         {
-          "text": "Spoken Tamil as used in Tamil Nadu"
+          "text": "வணக்கம்",
+          "roman": "vanakkam"
         }
       ],
       "answer": 3,
       "solution": {
-        "answer": "Spoken (colloquial) Tamil, as people speak in Tamil Nadu",
-        "why": "The teacher says spoken Tamil differs from written Tamil and is the easier version.",
-        "remember": "Learn to speak first; written forms appear only as notes."
+        "answer": "வணக்கம் (vanakkam) = hello / greetings",
+        "why": "Vanakkam greets; nandri thanks, enna asks \"what\", yaaru asks \"who\".",
+        "remember": "Meeting someone → vanakkam."
       }
     },
     {
       "id": "ta-l01-q004",
       "sectionId": "s1",
-      "type": "usage",
-      "prompt": "At beginner level, what does the teacher suggest for nouns you don't know yet?",
+      "type": "translate-to-english",
+      "prompt": "Translate:",
       "options": [
         {
-          "text": "Skip the sentence entirely"
+          "text": "That is an apple."
         },
         {
-          "text": "Always use the formal written noun"
+          "text": "What apple?"
         },
         {
-          "text": "Use the English word for now and swap in Tamil later"
+          "text": "This is an apple."
         },
         {
-          "text": "Put the noun after the verb"
+          "text": "I eat an apple."
         }
       ],
       "answer": 2,
       "solution": {
-        "answer": "Use English nouns to start (e.g. \"naanga friends\")",
-        "why": "Spoken Tamil in Tamil Nadu already mixes in many English words.",
+        "answer": "இது apple (idhu apple) = This is an apple.",
+        "why": "Spoken Tamil freely uses English nouns; idhu = this, and no word for \"is\" is needed.",
         "remember": "English noun now, Tamil noun later."
-      }
+      },
+      "promptNative": "இது apple",
+      "promptRoman": "idhu apple"
     },
     {
       "id": "ta-l01-q005",
@@ -745,7 +751,7 @@
       "answer": 1,
       "solution": {
         "answer": "அம்மா (amma) = mother",
-        "why": "It is the second noun taught; pena is pen, veedu is house.",
+        "why": "Pena is pen, veedu is house, idli is food.",
         "remember": "Amma = mother, the same in many Indian languages."
       }
     },
@@ -773,7 +779,7 @@
       "answer": 0,
       "solution": {
         "answer": "பேனா (pena) = pen",
-        "why": "It is the third noun in the list; book is puththagam.",
+        "why": "Book is puththagam, house is veedu, mother is amma.",
         "remember": "Pena sounds like \"pen-a\"."
       }
     },
@@ -831,7 +837,7 @@
       "answer": 3,
       "solution": {
         "answer": "வீடு (veedu) = house",
-        "why": "It is the last of the six nouns.",
+        "why": "Puththagam is book, pena is pen, idli is breakfast food.",
         "remember": "Veedu = home sweet home."
       }
     },
@@ -857,34 +863,38 @@
       "answer": 0,
       "solution": {
         "answer": "இட்லி (idli) = South Indian breakfast item (steamed rice cake)",
-        "why": "The teacher calls it a popular South Indian breakfast item and uses it in every \"like\" sentence.",
+        "why": "Idli is a popular South Indian breakfast item, as in enakku idli pidikkum (I like idli).",
         "remember": "Idli is the star of \"enakku idli pidikkum\"."
       }
     },
     {
       "id": "ta-l01-q010",
       "sectionId": "s2",
-      "type": "meaning",
-      "prompt": "In this lesson, what is அருண் (Arun)?",
+      "type": "vocab",
+      "prompt": "Which of these is a person's name?",
       "options": [
         {
-          "text": "Mother"
+          "text": "அம்மா",
+          "roman": "amma"
         },
         {
-          "text": "A person's name"
+          "text": "அருண்",
+          "roman": "Arun"
         },
         {
-          "text": "A house"
+          "text": "வீடு",
+          "roman": "veedu"
         },
         {
-          "text": "A book"
+          "text": "பேனா",
+          "roman": "pena"
         }
       ],
       "answer": 1,
       "solution": {
-        "answer": "அருண் (Arun) = a person's name",
-        "why": "It is the first noun, used in sentences like \"naan Arun\" / \"ivar Arun\".",
-        "remember": "Arun = our example man."
+        "answer": "அருண் (Arun) = a man's name",
+        "why": "Used as in naan Arun (I am Arun) / ivar Arun (this is Arun); amma is mother.",
+        "remember": "Arun = a name, like in \"naan Arun\"."
       }
     },
     {
@@ -1199,7 +1209,7 @@
       "answer": 3,
       "solution": {
         "answer": "இரு (iru) = to be",
-        "why": "It is the third verb taught, after padi and pidikkum.",
+        "why": "Padi = read and pidikkum = like; iru = to be.",
         "remember": "Iru = be (here, exist)."
       }
     },
@@ -1235,7 +1245,7 @@
       "id": "ta-l01-q023",
       "sectionId": "s4",
       "type": "usage",
-      "prompt": "How does the teacher say பிடிக்கும் is usually pronounced in everyday speech?",
+      "prompt": "In everyday speech, பிடிக்கும் (pidikkum) is usually pronounced…",
       "options": [
         {
           "text": "புடிக்கும்",
@@ -1265,7 +1275,7 @@
       "id": "ta-l01-q024",
       "sectionId": "s4",
       "type": "grammar",
-      "prompt": "Which group lists only the three verbs from this part of the lesson?",
+      "prompt": "Which group contains only verbs?",
       "options": [
         {
           "text": "enna, idhu, adhu"
@@ -1335,7 +1345,7 @@
       "answer": 2,
       "solution": {
         "answer": "At the end of the sentence",
-        "why": "The teacher stresses the verb always comes last, unlike English.",
+        "why": "The verb always comes last in Tamil, unlike English.",
         "remember": "Verb = full stop of the sentence."
       }
     },
@@ -1581,7 +1591,7 @@
       "id": "ta-l01-q035",
       "sectionId": "s6",
       "type": "translate-to-english",
-      "prompt": "What does the teacher mean by this?",
+      "prompt": "What does this sentence mean?",
       "promptNative": "நாம படிப்போம்",
       "promptRoman": "naama padippom",
       "options": [
@@ -1601,7 +1611,7 @@
       "answer": 1,
       "solution": {
         "answer": "நாம படிப்போம் = let's study together",
-        "why": "Naama includes the listener, so the teacher and student study together.",
+        "why": "Naama includes the listener, so the speaker and listener study together.",
         "remember": "Naama = you + me."
       }
     },
@@ -1687,7 +1697,7 @@
       "answer": 1,
       "solution": {
         "answer": "நண்பர்கள் (nanbargal) = friends",
-        "why": "The teacher gives it as the Tamil for the English \"friends\".",
+        "why": "Nanbargal is the Tamil for \"friends\": avanga nanbargal = they are friends.",
         "remember": "Nanbargal: -gal marks plural, \"friends\"."
       }
     },
@@ -1865,8 +1875,8 @@
       "answer": 3,
       "solution": {
         "answer": "மாணவி (maanavi) = (female) student",
-        "why": "The teacher gives it as the Tamil for \"student\": ival oru maanavi.",
-        "remember": "Maanavi = the student in the classroom."
+        "why": "Maanavi is a female student: ival oru maanavi = she is a student.",
+        "remember": "Maanavi = a girl student."
       }
     },
     {
@@ -2223,25 +2233,29 @@
       "id": "ta-l01-q057",
       "sectionId": "s7",
       "type": "grammar",
-      "prompt": "What is a \"non-motion\" verb in this lesson?",
+      "prompt": "Which of these is a non-motion verb (a feeling or state, not an action)?",
       "options": [
         {
-          "text": "Any verb of moving, like \"go\""
+          "text": "போ",
+          "roman": "po"
         },
         {
-          "text": "A verb in the past tense"
+          "text": "குடு",
+          "roman": "kudu"
         },
         {
-          "text": "A verb expressing a feeling or state (like, know, need)"
+          "text": "பிடிக்கும்",
+          "roman": "pidikkum"
         },
         {
-          "text": "A command such as \"read!\""
+          "text": "படி",
+          "roman": "padi"
         }
       ],
       "answer": 2,
       "solution": {
-        "answer": "Non-motion verbs express feelings / states, not actions",
-        "why": "The teacher's examples: I like, I know, I need.",
+        "answer": "பிடிக்கும் (pidikkum) = like — a feeling, not an action",
+        "why": "Po (go), kudu (give) and padi (read) are actions; feeling verbs take enakku-type forms.",
         "remember": "No action, just a feeling → non-motion."
       }
     },
@@ -2773,7 +2787,7 @@
       "answer": 3,
       "solution": {
         "answer": "-ஓட (-oda) marks a possessive",
-        "why": "The teacher: \"oda denotes it's a possessive adjective — something you possess\".",
+        "why": "-oda marks a possessive adjective: ennoda pena = my pen.",
         "remember": "-oda = owned."
       }
     },
@@ -3619,7 +3633,7 @@
       "id": "ta-l01-q105",
       "sectionId": "s11",
       "type": "fill-blank",
-      "prompt": "Practice: which word fits the blank?",
+      "prompt": "Respectfully, about a man standing next to you: which word fits the blank?",
       "promptNative": "___ அருண்",
       "promptRoman": "___ Arun",
       "options": [
@@ -3651,7 +3665,7 @@
       "id": "ta-l01-q106",
       "sectionId": "s11",
       "type": "fill-blank",
-      "prompt": "Practice: which word fits \"___ friends\"?",
+      "prompt": "Which word fits \"___ friends\" (We are friends)?",
       "options": [
         {
           "text": "நாங்க",
@@ -3681,7 +3695,7 @@
       "id": "ta-l01-q107",
       "sectionId": "s11",
       "type": "grammar",
-      "prompt": "Practice: which is correct for \"She is a student\"?",
+      "prompt": "Which is correct for \"She is a student\"?",
       "options": [
         {
           "text": "இது student",
@@ -3711,7 +3725,7 @@
       "id": "ta-l01-q108",
       "sectionId": "s11",
       "type": "fill-blank",
-      "prompt": "Practice: choose the right word for \"I like idli\".",
+      "prompt": "Choose the right word for \"I like idli\".",
       "promptNative": "___ இட்லி பிடிக்கும்",
       "promptRoman": "___ idli pidikkum",
       "options": [
@@ -3743,7 +3757,7 @@
       "id": "ta-l01-q109",
       "sectionId": "s11",
       "type": "fill-blank",
-      "prompt": "Practice: complete \"Amma likes ___\".",
+      "prompt": "Complete \"Amma likes ___\".",
       "promptNative": "அம்மாவுக்கு ___ பிடிக்கும்",
       "promptRoman": "ammavukku ___ pidikkum",
       "options": [
@@ -3767,7 +3781,7 @@
       "answer": 3,
       "solution": {
         "answer": "அம்மாவுக்கு தோசை பிடிக்கும் (ammavukku dosai pidikkum)",
-        "why": "The blank is the object (the thing liked); Amma is already the subject.",
+        "why": "The blank is the object (the thing liked); தோசை (dosai) = dosa, and Amma is already the liker.",
         "remember": "Liker-kku + thing + pidikkum."
       }
     },

@@ -4,7 +4,7 @@
   "title": "Real Tamil Conversation, Directions & Useful Phrases",
   "videoId": "TAAgbW5RVeY",
   "durationSec": 2649,
-  "summary": "Revises prepositions, where/here/there, time words and weekdays, then walks through a real conversation where Arun introduces his friend Vinay to Anil. It adds essential words (they, me, your, much/less, the four directions, front/behind), \"have to\" with -ணும், பண்ணு with English verbs and the fruit names. Afterwards you can greet, introduce a friend, ask the time and day, say what you must do and describe where things are.",
+  "summary": "Covers prepositions (in, inside, outside, above, below), where/here/there, time words and weekdays, and a real conversation in which a friend introduces another friend: greetings, \"happy to see you\", job, home town, invitation and goodbye. Also adds essential words (they, me, your, much/less, the four directions, front/behind), \"have to\" with -ணும், பண்ணு with English verbs and the fruit names. You can greet, introduce a friend, ask the time and day, say what you must do and describe where things are.",
   "sections": [
     {
       "id": "s1",
@@ -12,7 +12,7 @@
       "startSec": 5,
       "recap": [
         "போ (po) = go; போகலாம் (pogalaam) = we shall / may go; add -ஆ to ask: போகலாமா? (pogalaamaa?) = shall we go?",
-        "In fast everyday speech போகலாமா shrinks to போலாமா? (polaamaa?) — \"Lesson polaamaa?\" = shall we go to the lesson?",
+        "In fast everyday speech போகலாமா shrinks to போலாமா? (polaamaa?) = shall we go?",
         "Formal இல் (il) \"in / at\" becomes ல (la) in speech: வீட்டுல (veettula) = at home → நான் வீட்டுல இருக்கேன் (naan veettula irukken) = I am at home.",
         "Inside: written உள்ளே (ulle) → spoken உள்ள (ulla): வீட்டுக்கு உள்ள இருக்கேன் (veettukku ulla irukken) = I am inside the house.",
         "Outside = வெளியே (veliye): வீட்டுக்கு வெளியே இருக்கேன் (veettukku veliye irukken) = I am outside the house.",
@@ -545,10 +545,10 @@
     },
     {
       "id": "s7",
-      "title": "Conversation revision & key words",
+      "title": "Key words from the conversation",
       "startSec": 1170,
       "recap": [
-        "The whole dialogue is replayed: greeting → \"how are you?\" → introducing a friend → \"happy to see you\" → job, home town, where you live → invitation → goodbye.",
+        "Key conversation flow: greeting → \"how are you?\" → introducing a friend → \"happy to see you\" → job, home town, where you live → invitation → goodbye.",
         "Welcome a guest with வாங்க (vaanga) = come in / welcome.",
         "சந்தோஷம் (santhosham) = happy / delighted.",
         "சந்தி (sandhi) = meet; சந்திச்சது (sandhichchadhu) = having met → உங்களைச் சந்திச்சதுல சந்தோஷம் = happy to have met you.",
@@ -611,14 +611,14 @@
     },
     {
       "id": "s8",
-      "title": "Exercises: build sentences & describe the pictures",
+      "title": "Building sentences & describing scenes",
       "startSec": 1412,
       "recap": [
-        "Re-make the model sentences: பந்து பெட்டிக்கு உள்ள இருக்கு = the ball is inside the box.",
+        "Model sentence to reuse: பந்து பெட்டிக்கு உள்ள இருக்கு = the ball is inside the box.",
         "பை (pai) = bag; plural பைகள் (paigal) → அவ கையில பைகள் இருக்கு (ava kaiyila paigal irukku) = there are bags in her hand.",
         "நான் தமிழ் கத்துக்கிறேன் (naan thamizh kaththukkiren) = I am learning Tamil; மறுபடியும் சந்திப்போம் (marupadiyum sandhippom) = we will meet again; பார்க்கலாம் (paakkalaam) = see you.",
         "செய்தி (seidhi) = news + தாள் (thaal) = paper → செய்தித்தாள் (seidhiththaal) = newspaper.",
-        "Picture words: கூடை (koodai) basket, பழங்கள் (pazhangal) fruits, பூச்சாடி (poochchaadi) flower vase, புத்தகம் (puththagam) book, coffee mug.",
+        "Object words: கூடை (koodai) basket, பழங்கள் (pazhangal) fruits, பூச்சாடி (poochchaadi) flower vase, புத்தகம் (puththagam) book, coffee mug.",
         "Describe with இது / அது: அது ஒரு மரம் (adhu oru maram) = that is a tree; என் வீட்டுல ஒரு மரம் இருக்கு = there is a tree in my house.",
         "இது ஒரு பொண்ணு (idhu oru ponnu) = this is a girl; அவ தலை மேல கண்ணாடி இருக்கு (ava thalai mela kannaadi irukku) = there are spectacles on her head.",
         "அவன் ஜான் (avan John) = he is John — no word for \"is\" is needed."
@@ -1519,7 +1519,7 @@
       "id": "ta-l09-q016",
       "sectionId": "s3",
       "type": "usage",
-      "prompt": "Asked பந்து எங்க இருக்கு? (where is the ball?), what is the right answer from the lesson?",
+      "prompt": "Asked பந்து எங்க இருக்கு? (where is the ball?), what is the right answer?",
       "options": [
         {
           "text": "பெட்டிக்கு உள்ள என்ன இருக்கு?",
@@ -1579,7 +1579,7 @@
       "id": "ta-l09-q018",
       "sectionId": "s3",
       "type": "vocab",
-      "prompt": "What is the Tamil word for \"computer\" taught here?",
+      "prompt": "What is the Tamil word for \"computer\"?",
       "options": [
         {
           "text": "கணினி",
@@ -2387,7 +2387,7 @@
       "answer": 1,
       "solution": {
         "answer": "பார் = see; பார்த்தது = having seen",
-        "why": "The video explains: having seen you gives me happiness — பார்த்தது works like a participle.",
+        "why": "பார்த்தது (having seen) works like a participle: having seen you gives me happiness.",
         "remember": "paar → paarththadhu (having seen) → paarththadhula (in having seen)."
       }
     },
@@ -2623,7 +2623,7 @@
       "answer": 2,
       "solution": {
         "answer": "வா = come (informal); வாங்க = come (respectful)",
-        "why": "The video notes the invitation without respect would use வா; -ங்க adds respect.",
+        "why": "Inviting without respect uses வா; adding -ங்க makes it respectful.",
         "remember": "-nga = respect (vaanga, irunga, pannunga)."
       }
     },
@@ -2939,7 +2939,7 @@
       "answer": 3,
       "solution": {
         "answer": "செய்தி + தாள் = செய்தித்தாள்",
-        "why": "The video breaks it down: செய்தி = news, தாள் = paper.",
+        "why": "செய்தி = news and தாள் = paper, joined as செய்தித்தாள்.",
         "remember": "news + paper = newspaper, same as English."
       }
     },
@@ -2947,7 +2947,7 @@
       "id": "ta-l09-q065",
       "sectionId": "s8",
       "type": "meaning",
-      "prompt": "In the picture exercise, what is பூச்சாடி (poochchaadi)?",
+      "prompt": "What is பூச்சாடி (poochchaadi)?",
       "options": [
         {
           "text": "flower vase"
@@ -3878,26 +3878,30 @@
     {
       "id": "ta-l09-q097",
       "sectionId": "s12",
-      "type": "grammar",
-      "prompt": "Why is apple just ஆப்பிள் பழம் (aappil pazham) in this lesson?",
+      "type": "usage",
+      "prompt": "At a fruit stall you want apples. What do you call them in everyday spoken Tamil?",
       "options": [
         {
-          "text": "Tamil has no word for apple at all"
+          "text": "ஆப்பிள் காய்",
+          "roman": "aappil kaai"
         },
         {
-          "text": "Apples are never eaten in Tamil Nadu"
+          "text": "ஆப்பிள் மரம்",
+          "roman": "aappil maram"
         },
         {
-          "text": "pazham is only used for imported fruit"
+          "text": "ஆப்பிள் பெட்டி",
+          "roman": "aappil petti"
         },
         {
-          "text": "Tamil has a native name, but it is hardly used in speech"
+          "text": "ஆப்பிள் பழம்",
+          "roman": "aappil pazham"
         }
       ],
       "answer": 3,
       "solution": {
-        "answer": "Spoken Tamil uses ஆப்பிள் பழம்",
-        "why": "The teacher says a specific Tamil name exists but people hardly use it.",
+        "answer": "ஆப்பிள் பழம் (aappil pazham) = apple",
+        "why": "Apple has a native Tamil name that is hardly used in speech; people say the English name + பழம் (fruit).",
         "remember": "Spoken: English name + pazham."
       }
     },

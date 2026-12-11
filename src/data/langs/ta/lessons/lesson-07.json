@@ -4,7 +4,7 @@
   "title": "Complete Revision of Lessons 1–6 with Practice",
   "videoId": "ah0YOWsV5hI",
   "durationSec": 2371,
-  "summary": "A full revision of lessons 1–6: greetings and self-introduction, pronouns and SOV word order, the three statement types (-oda, -kku, conjugated action verbs), negatives, family words, question words, numbers, time and measures, yes/no questions and body parts. It ends with translation practice so you can build everyday spoken Tamil sentences on your own.",
+  "summary": "Covers the core of beginner spoken Tamil: greetings and self-introduction, pronouns and SOV word order, the three statement types (-oda, -kku, conjugated action verbs), negatives, family words, question words, numbers, time and measures, yes/no questions and body parts. Practice sentences let you build everyday spoken Tamil on your own.",
   "sections": [
     {
       "id": "s1",
@@ -78,10 +78,10 @@
     },
     {
       "id": "s2",
-      "title": "Lesson 1 words and subject pronouns",
+      "title": "Basic nouns and subject pronouns",
       "startSec": 200,
       "recap": [
-        "Lesson 1 nouns: அருண் (Arun, a name), அம்மா (amma) mother, பேனா (pena) pen, இட்லி (idli), புத்தகம் (puthagam) book, வீடு (veedu) house.",
+        "Basic nouns: அருண் (Arun, a name), அம்மா (amma) mother, பேனா (pena) pen, இட்லி (idli), புத்தகம் (puthagam) book, வீடு (veedu) house.",
         "Pronouns: என்ன (enna) what, இது (idhu) this, அது (adhu) that — இது என்ன கிளாஸ்? இது தமிழ் கிளாஸ்.",
         "Verbs: படி (padi) read, பிடிக்கும் (pidikkum) like, இரு (iru) to be.",
         "I = நான் (naan); we = நாங்க (naanga, listener not included) or நாம (naama, listener included): நாங்க ஃப்ரெண்ட்ஸ்.",
@@ -308,7 +308,7 @@
         "my = என்னோட (ennoda); our = எங்களோட (engaloda, listener not included) / நம்மளோட (nammaloda, listener included).",
         "your = உன்னோட (unnoda, informal) / உங்களோட (ungaloda, respectful).",
         "his = அவனோட / அவரோட (avanoda / avaroda); her = அவளோட / அவங்களோட (avaloda / avangaloda); its = அதோட (adhoda).",
-        "Examples: இது எங்களோட கார் (idhu engaloda car); இது நம்மளோட தமிழ் கிளாஸ் (idhu nammaloda Tamil class); அம்மாவோட பேனா (ammavoda pena).",
+        "Examples: இது எங்களோட கார் (idhu engaloda car); இது நம்மளோட வீடு (idhu nammaloda veedu); அம்மாவோட பேனா (ammavoda pena).",
         "Action verbs = verb stem + tense marker + subject marker (covered again below)."
       ],
       "vocab": [
@@ -1111,7 +1111,7 @@
         "Greet with a relation: வணக்கம் மாமா (vanakkam maama); வணக்கம் அத்தை, எப்படி இருக்கீங்க? (vanakkam athai, eppadi irukkeenga?).",
         "Belonging: அண்ணா, இது என்னோட புத்தகம்; அது என் தாத்தாவோட வீடு (adhu en thaathaavoda veedu) = That is my grandfather's house.",
         "Feeling verbs with names/relations take -க்கு: என் அம்மாவுக்கு இட்லி பிடிக்கும் (en ammaavukku idli pidikkum).",
-        "Numbers & time in sentences: எனக்கு பதிமூணு இட்லி வேணும் = I want 13 idlis; கிளாஸ் மூணரை மணிக்கு (class moonarai manikku) = The class is at 3:30.",
+        "Numbers & time in sentences: எனக்கு பதிமூணு இட்லி வேணும் = I want 13 idlis; மீட்டிங் மூணரை மணிக்கு (meeting moonarai manikku) = The meeting is at 3:30.",
         "என் மாமாவோட கார் பெருசு (en maamaavoda car perusu) = My uncle's car is big — பெருசு = big.",
         "But = ஆனா (aanaa, written ஆனால்): எனக்கு இட்லி பிடிக்கும், ஆனா சாம்பார் பிடிக்காது.",
         "வணக்கம் மாமா, உங்க வீடு எங்க? = Hello uncle, where is your house? என் அம்மாவுக்கு அரை லிட்டர் பால் வேணும் = My mother wants half a litre of milk.",
@@ -1966,26 +1966,26 @@
       "sectionId": "s4",
       "type": "translate-to-english",
       "prompt": "Translate this sentence.",
-      "promptNative": "இது நம்மளோட தமிழ் கிளாஸ்",
-      "promptRoman": "idhu nammaloda Tamil class",
+      "promptNative": "இது நம்மளோட வீடு",
+      "promptRoman": "idhu nammaloda veedu",
       "options": [
         {
-          "text": "This is your Tamil class."
+          "text": "This is your house."
         },
         {
-          "text": "This is their Tamil class."
+          "text": "This is their house."
         },
         {
-          "text": "This is our Tamil class (yours and mine)."
+          "text": "This is our house (yours and mine)."
         },
         {
-          "text": "This is my Tamil class."
+          "text": "This is my house."
         }
       ],
       "answer": 2,
       "solution": {
-        "answer": "இது நம்மளோட தமிழ் கிளாஸ் = This is our (inclusive) Tamil class",
-        "why": "நம்மளோட = our, including the listener.",
+        "answer": "இது நம்மளோட வீடு = This is our (inclusive) house",
+        "why": "நம்மளோட = our, including the listener; எங்களோட would leave the listener out.",
         "remember": "nammaloda = ours together."
       }
     },
@@ -3347,7 +3347,7 @@
           "text": "How much money is it?"
         },
         {
-          "text": "When is the class?"
+          "text": "When is the meeting?"
         }
       ],
       "answer": 1,
@@ -3859,7 +3859,7 @@
       "id": "ta-l07-q093",
       "sectionId": "s11",
       "type": "grammar",
-      "prompt": "கால் (kaal) has two meanings in these lessons. Which pair?",
+      "prompt": "கால் (kaal) is both a body part and a fraction word. Which pair of meanings is right?",
       "options": [
         {
           "text": "leg and quarter (¼)"
@@ -4098,25 +4098,25 @@
       "sectionId": "s12",
       "type": "translate-to-english",
       "prompt": "Translate this sentence.",
-      "promptNative": "கிளாஸ் மூணரை மணிக்கு",
-      "promptRoman": "class moonarai manikku",
+      "promptNative": "மீட்டிங் மூணரை மணிக்கு",
+      "promptRoman": "meeting moonarai manikku",
       "options": [
         {
-          "text": "There are three classes."
+          "text": "There are three meetings."
         },
         {
-          "text": "The class is at 3:15."
+          "text": "The meeting is at 3:15."
         },
         {
-          "text": "The class is at 3:30."
+          "text": "The meeting is at 3:30."
         },
         {
-          "text": "The class is at 3:45."
+          "text": "The meeting is at 3:45."
         }
       ],
       "answer": 2,
       "solution": {
-        "answer": "கிளாஸ் மூணரை மணிக்கு = The class is at 3:30",
+        "answer": "மீட்டிங் மூணரை மணிக்கு = The meeting is at 3:30",
         "why": "மூணு + அரை = மூணரை (3:30); மணிக்கு = at … o'clock.",
         "remember": "moonarai manikku = at half past three."
       }
